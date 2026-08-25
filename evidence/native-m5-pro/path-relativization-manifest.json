@@ -1,0 +1,960 @@
+{
+  "schema": "spruce.path-relativized-lifecycle-evidence",
+  "version": 1,
+  "accepted_json_sha256": "7b4d8cd95cc8ceda8b6f2dac5456354b2e67e42a04396873f46c57c0c82a7577",
+  "timing_boundary_supplement_sha256": "2b9cc56b5be3040a84765d8ce87091c771dc117068e2e87b097eafa849a0f0a8",
+  "source_commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
+  "campaign_id": "publication-native-leaf-m5-pro-a9f8754",
+  "campaign_manifest": {
+    "path": "measurement-campaign.json",
+    "sha256": "8bae902c9b24a33ce236c54f0af4a9a76c5d0c2177ace38529c695a7be695b14"
+  },
+  "measurement_reports_status": "original-byte-identical",
+  "lifecycle_reports_status": "path-relativized-derivatives",
+  "transformation": {
+    "kind": "absolute-campaign-root-to-relative",
+    "base": "campaign-root",
+    "description": "Each listed string is the original absolute path expressed relative to the campaign root with '/' separators.",
+    "json_pointers": [
+      "/result/artifacts/b_matrix",
+      "/result/artifacts/commit_request",
+      "/result/artifacts/holder_nonce_usage",
+      "/result/artifacts/holder_secret",
+      "/result/artifacts/params",
+      "/result/artifacts/presentation",
+      "/result/artifacts/private_key",
+      "/result/artifacts/public_key",
+      "/result/artifacts/public_params",
+      "/result/artifacts/response",
+      "/result/artifacts/signature",
+      "/result/artifacts/state",
+      "/result/artifacts/submission",
+      "/result/artifacts/verifier_key",
+      "/result/artifacts/verifier_state",
+      "/result/output_dir",
+      "/result/report"
+    ]
+  },
+  "measurement_reports": [
+    {
+      "profile_id": "bq96-32-size",
+      "path": "workspaces/01-bq96-32-size/attempt-1/reports/measurement.json",
+      "sha256": "b1ada56bd38c45eaa1221173f5d12439a87d11acaecc428f9aba4ddfa0d50774"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/reports/measurement.json",
+      "sha256": "dfd4975cd9694a8e250e69f306de0f6613cb28ff44e625279597ce6eca3d6c94"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "path": "workspaces/03-bq96-32-speed/attempt-1/reports/measurement.json",
+      "sha256": "48c4501a37f48a5c6f2bba57cc7f7b7f564604694c2413f57525cf813f4b628f"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/reports/measurement.json",
+      "sha256": "363f5cc9b75ddf1da3f5af4b22cea978cbd9fcb15b7990096b58383a33cbbf07"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "path": "workspaces/05-bq96-96-size/attempt-1/reports/measurement.json",
+      "sha256": "fcaa97904bb189ba2239939a75abb5588cf05191f1b218fdf55bca0c28c88cb4"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/reports/measurement.json",
+      "sha256": "2896e4fbe59d883e02bc16c09d5a2ffbd63c56327abed36d6d29e5af2fd00e17"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "path": "workspaces/07-bq96-96-speed/attempt-1/reports/measurement.json",
+      "sha256": "1c211b41e546df1b54af81ce59dae7e722c67ef38215f0d302602334076332e0"
+    },
+    {
+      "profile_id": "wf128-size",
+      "path": "workspaces/08-wf128-size/attempt-1/reports/measurement.json",
+      "sha256": "e89ca2297ba4f4c4ae6bd4aca841f7cacce6184521f0989e8d4a00be5536949a"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "path": "workspaces/09-wf128-balanced/attempt-1/reports/measurement.json",
+      "sha256": "f4897409059ac6663ff54697ebc85a052c3fefb7ef622e72eabbcf0c4d28967e"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "path": "workspaces/10-wf128-speed/attempt-1/reports/measurement.json",
+      "sha256": "b4033a1f2d742ba7144423fdd6102715f14c5cea02ddb271814d4efb2293a0cd"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/reports/measurement.json",
+      "sha256": "d5b8954a6f100ade81727ad059ae18c022e0e4b406080452dde3529cd0a1c2cb"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "path": "workspaces/12-bq128-64-size/attempt-1/reports/measurement.json",
+      "sha256": "01ba042628f655f196bf90d8fb9859f334e98f9116205543f4bc630a1dce224a"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/reports/measurement.json",
+      "sha256": "84c84de1a6abb3d42468722162e8b84738170665f6c89fa2d00f65aed4bebbb4"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "path": "workspaces/14-bq128-64-speed/attempt-1/reports/measurement.json",
+      "sha256": "f15b15a608eadd367bbea2281e0e453fde99b53b831c50f317f536f219fbbc5f"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "path": "workspaces/15-bq128-128-size/attempt-1/reports/measurement.json",
+      "sha256": "8bc4ee1232d3bc81f034699bed6fc1694346f3fe4f885504353fdf284db623ba"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/reports/measurement.json",
+      "sha256": "eeee74b982454ccece9542cf3e560f851e81f77ad78352f5a97c73bbbbfdb042"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "path": "workspaces/17-bq128-128-speed/attempt-1/reports/measurement.json",
+      "sha256": "967ffb4ceb9357ffe2371f59ec647e242ad0d103432fe4ab62482b0efc963057"
+    }
+  ],
+  "lifecycle_reports": [
+    {
+      "profile_id": "bq96-32-size",
+      "run": 1,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "40f26523daffc553a351059b06c4394d86ed45bfa2e418fe17f69616844c8386",
+      "published_sha256": "1f015542ad2a354a22f6824e81b5561b5ac605f901fcb52ab0cd970f3f994b8f"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 2,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "3f02c659780aee5a3859eaa5b5b8c6e6e674de0cbd98d1e2c6163925582ae394",
+      "published_sha256": "00c48c2894430b2bf0e347e72d62fe0aed9cf2058fce8ffeee21544436eb94d8"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 3,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "a9f8e20f23c24c9c6bd54a7c85544458a8ab6834a1af87838440357bb5bbfd96",
+      "published_sha256": "10beef2571900188d6f38c857caa7ca74bc64d3bcfc355c6dd5c57dfafee8b29"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 4,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "f7aeccb92f3602f45f3a905c3c03cae58ea1144eaad90273e2f3db338c6be091",
+      "published_sha256": "77ad9926e2c98fd36887ae42c60b32becc222d90f5dbc7c211ff3a77430f85e5"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 5,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "9f8e474bcb534c1c98c0f968286a529f04e6d66a0b3748e89eb25330c0f4f7a2",
+      "published_sha256": "db86d1293f3cb504b3917819d4fc2f1dd68b35caa3d6f88fd93c324bc2876e9c"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 6,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "0ea15cef23fa0eae5b005825ce1dc09c95e0ebf53989134a3572458dcff94b0a",
+      "published_sha256": "f55cbcc97520dce79f1e7ceafb6bb8a2bebda9a5a1659eae4b65b789ada22d71"
+    },
+    {
+      "profile_id": "bq96-32-size",
+      "run": 7,
+      "path": "workspaces/01-bq96-32-size/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "75ffae58136a624ed18591055840d163dbeff5d362a78c561b1409de2e1186fb",
+      "published_sha256": "d96cb342b1ca56143d5b894c4c689ea0e332731363561e1403fcae4e26b96ee1"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 1,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "370ba61ec777482e1d153cc06e287443e61bbb842e8395e963ea60bb8af56845",
+      "published_sha256": "dc4890e8f8f7f1958b77f33a75550107095fa4f5c2b81665ddc1a3cc5ea96935"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 2,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "acb0878dbfe211d899158be70d26ea81abccd25e27a34c544fec8c5301ff198c",
+      "published_sha256": "8312f6db3990724967338e1d96aa576ffecee01777e02a7873ad3484b428df24"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 3,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "79b24aad1a80c40ca965ef785cd807941c70590ff6026b401bd330d0810370ab",
+      "published_sha256": "3f67c56cb0ab956be9af02ace306848c5e6b6c0c10af6c76b33f8f98ee5c0e62"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 4,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "3dadbf9a5f6c060390211bf4a53c9d909b886b57a6bedcd2e56e327d41f62fb8",
+      "published_sha256": "bfce55da47f199efaf467d2cf0e69f3d2c5f95d068ab5d3efed3f4ef2bcda10c"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 5,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "0d40d43d0c15bdccdd86812253a7957c0f1f2e4a088d6e9d350d11529564550a",
+      "published_sha256": "1dc522f03326940cbe98f71be4d1d31ba41330ce4a3de095b6a4192a5b18418b"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 6,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "7e94f6700f8726a2bd2e80d9e2ec163fd04f3a1242bc02381c17be0471b68ad4",
+      "published_sha256": "a924be2738f67ef1dde6ee11555e1a210cea0f50b67bb00698d425711a5daa4b"
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "run": 7,
+      "path": "workspaces/02-bq96-32-balanced/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "130cabcb784a2af7493b166e6b82c191f729596b0a1a0beff1f1304188557fd0",
+      "published_sha256": "370980e9f063419c5d33b83456bb763e39e84b05e77a5fd4af2ddefea9bd0cd1"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 1,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "edcf3fbd1c6df965ecac6c35b4a6927b9da556e6056c069958aa5bc3f92a7ccd",
+      "published_sha256": "0fc1dfb1ca46e604172d6f9cd53ec8c790052e1a5deeb21304ead308c5d2a33d"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 2,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "0829b710deb60dfb92d8dbf26c14bd42aaf03a55d9a718dc621ceb931b297a89",
+      "published_sha256": "878dfdaaf045c3c795cedf01b03e38c9fb1054fd3cade9c1a5e0cbcbadfd8937"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 3,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "c0b711318db20ec1a7e825b38d63687bc3236ef7a98f6419f0ffee1754ee83d5",
+      "published_sha256": "47e4906639fac7ea6a7524f0b9536ce70e366893005d758f0459394036d2a063"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 4,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "c203ecb641601cc7a5ed95def01bcf14e920adcf7f38bc3d0156920db6898468",
+      "published_sha256": "3ce50148ac188541756f22bc472f579ec4d14527202731f32f35d59695a366e3"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 5,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "f29ce307dba7348ce2a337b67141b21295f7fa168fda47fbd11bd28091bd8da6",
+      "published_sha256": "2535e3360efa9a3191b7ec7b8dd476b88b9389dcec3459031224bddebcdbc3e1"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 6,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "0bb55da673df8155db80cc2b5bbc4053487b27a89aae88f28295e4744ec3d4e1",
+      "published_sha256": "6359b04d364a8c4e15c688da36688a0e18e1dabb35e03d6bfbafc59177b95abe"
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "run": 7,
+      "path": "workspaces/03-bq96-32-speed/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "26add858f39a29e1c1a2ff9dcc83938d855cb561e274e0b271eb80ef8614b541",
+      "published_sha256": "d31b1e4c1d89d2a66455eca56c01fd027b9906f306af2c5d84420035fb9eccd6"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 1,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "b7c7b7800e482980cbf2627f56c90c0d4567653b837d35ae1231bd6c4a296eea",
+      "published_sha256": "ffb3321b3d0051b10e3e91075b0397f7d7ab179db579545bff03828256d63ad0"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 2,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "2c5b8e58417425ac38d48f322a15224e9b027aaff19c4e24b28eb1c28d36d89f",
+      "published_sha256": "c6f7cde5e354aa4465281b9b49ba51375fd39de32f69eb2ea4b15eb2e0d6ecdf"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 3,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "dba3be6a4687a24f26948d23357902f0fee7aef42f28335efcf7460223ff42cb",
+      "published_sha256": "b53adb98127a91905478ca58314030d1136f9dfa0ff87e0fe1040390e13aa94c"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 4,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "cc48ca9294e554ebe91f7d2559e9899fa1e3fe06ebef5a6e8a00d3f613339725",
+      "published_sha256": "7a918a2934255630d832c093ce3fe7fbf907f6ef8c2a6afca464b9d38018416f"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 5,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "7d9adfe463de1821641e677d7fdb38471530fc6466e0e864c1bd6c97193e72fe",
+      "published_sha256": "5d27de17f1b03583bb1e187eabd36c6d328cff3608a558f28f00581ba9b8e593"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 6,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "3d9598fbe984f583b2dbebee1e261c1493b08be6d031fbb91e0e7762cdeafaa8",
+      "published_sha256": "386c47e3bc8d94875111e1b0995e64c4a9e8ef70d63ba937bedbdb7dbe369eca"
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "run": 7,
+      "path": "workspaces/04-bq96-32-high-grinding/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "3ebb1b9fe632fa736db1185fc2f3086db3d8f5df90135a4518424fe8b9047d2f",
+      "published_sha256": "ad29b2d5cb19d7d4d4eed95721d4645e2633997c2d1b8951393614250de63077"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 1,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "b5407e8ecd8f8b04d3f1b9480f451a55a4a1afff8edbe6f4b5f2a23832d3571a",
+      "published_sha256": "d868eef26070cbc983b9d5470bbd7c5f7bb4fbf29b79f94df3520a8fcadc582c"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 2,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "e86aba320dc381c890828445212bc16c680f356a10b02869cece0f52775eca5f",
+      "published_sha256": "a348d14d94289cb9e31bca79f001d30dc340954c28634d7c6d5e941780abfbf8"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 3,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "eb1690b5da586fa11898361674a223d7d044d87d927ed86fcf5c23e944277319",
+      "published_sha256": "12211c2c10b821f4af1305647fbdda2cbf4685b77ac1c1a84dc531e7df458f51"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 4,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "20782dbb22db678a1a811d1c69f5456c26d34ca99ce45838b0e43d4197d13bba",
+      "published_sha256": "f6993702ec8341ab61fc1fc362315a07018df6ed10fbd22bcda2df9e7b95569c"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 5,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "caefbaba830213483acb91c0b12d1e7f35f10f5a4554e8a08a6afdaa7bd107ab",
+      "published_sha256": "efaf232160d8858d3c36685f3d527f7db4e6a65220bc210be04704cb7b9a625a"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 6,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "df8596821bd6fee5f832a0ac4c89f286223cbcf181afaa98888a0b0955581a7a",
+      "published_sha256": "e4ccafdfce261dcf8bb41ddc2329087e188636178a770dbc0deb246fbdea7183"
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "run": 7,
+      "path": "workspaces/05-bq96-96-size/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "fe5802135f16e56b39361972b2ee49bebb8757d7591eac2a4113cf6a956646b5",
+      "published_sha256": "313fb620d4b677e17ce27d00c48dc7658f2c5af6d59978991f9a2ed55201d42f"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 1,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "adc129754ee1d5d7fb2578a0f48ca478ada8eb7303199a577b6fc2823b890b4b",
+      "published_sha256": "686df191ac4ea4d9f44c2b0f52730165fa36ad6399b1f2ecaa4a7db0b8c4966e"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 2,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "596b4489cd9c8d56df10f14360e79999e55670e880bbaec5969b1e497eadfe00",
+      "published_sha256": "ff0854f42924e3efc5e3354b17d157597a06de076408873f5e92e8d984e2537c"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 3,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "923b99f2f57d4c2b4b53dd041e38cf09d321788a7ae4a5958df46d2c6ef1c9fc",
+      "published_sha256": "62d58eaf27c7b7420651bfd0f0d9572a85f27053fc3d85bbbaf3f7c249b8dc2d"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 4,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "73592644b835c6ea9a6f03d0ada2dd434404d28991257e2efe45bb582e837a64",
+      "published_sha256": "cf00a345c16bfc6d85a9873202418e6bdb937d9daf256cfade94dd4efa7080f8"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 5,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "f8eb827126f0c2d302a6decc2dfbac45b1b080a9b889ae58bf90bdc422cbc4ad",
+      "published_sha256": "54187d4cda3b19c1f69449f9752aef8414c291068bc9cb82c9e5ee8007664dbc"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 6,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "9c579ccfae3bdb2810b7087291a72c8f7afdab3eccbc92bde60bbc33c054bf0f",
+      "published_sha256": "986aabb80a2ffc06142f2f5f4dedae2d0b0d3c2b8179c9be0ddb879ec30e11d6"
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "run": 7,
+      "path": "workspaces/06-bq96-96-balanced/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "a021603ba6a40e0af9c58614514998a5a2bbc71afec63cec1d1749b4ec6d69ac",
+      "published_sha256": "04f841858ed2dd8c8335bc1f3ff49063d3abe64025e7676f68580e20844bb6e2"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 1,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "f5cf8a4242f8c8b271ee0126662527a4264dd06515cdf7a06fbc58b259e7f194",
+      "published_sha256": "66b6cbfd2966d50bdf8ecc11ee74bf2b2b40f92c9f581c11a7eb1283a4e7b6c7"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 2,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "8a37e3572a91377b7c33f8438d9c90e80e9ec41b8d532a37489ed952dc4a49cc",
+      "published_sha256": "7f962ddeb563f58406eafa2a814871c3d6a7032e004d9629b2a4d83d02a5db8e"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 3,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "59053864b126c31805941c53a53811f8ec324cfe7b34931c4606f50edfaa83ae",
+      "published_sha256": "69a89a013bb17820c344d9097850c465bff1c5eca68d25dee2c52676e9d71fb9"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 4,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "f3b465b1ddafacbd4c40fc37428d9422991d469bb11b42cf728583241fdcbbad",
+      "published_sha256": "b18bb03436c9260faf86b643d747f588055b5b457bb9c2c8aef767919127d2fe"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 5,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "d178518ba0c08707fcd296fc762ec54dd7767a80eeb25b53429b72a06577cb13",
+      "published_sha256": "5a15e1413bb234e5d4349aa451fbab514bb2d9f1f12389f33fbf6cd9775ff36f"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 6,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "44bffa3dfe67518aa0af102fa5fd958f8028e59938b4557836c11928da1bad3c",
+      "published_sha256": "add005cce75feefc102f45852666d97611d727b83f4035176361fbced7b4ac7f"
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "run": 7,
+      "path": "workspaces/07-bq96-96-speed/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "15fd432a4f034c28b8b19acfd6579888eebd8293cafac5cdfac299948f0ab049",
+      "published_sha256": "908a7bbe3f574ef066fb716abf9d57556d3b05281e71a7cc8477313b1981191f"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 1,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "bde461f85d4437d26e617711a908029898a91f4f21cce5e82bb3b37a827a8d07",
+      "published_sha256": "af84b8be179a163e1f02c07ca61b2f0591aea604fea23715db9c2043602cb39d"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 2,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "f932318ac06d4a3ff636310b14510d2eda8e7381ca51d1ece8b1280c28cb1a32",
+      "published_sha256": "45843e70dfb0f73b7ea4363c47d4063619a1055ecbd7a54706c84afe2b2c3a26"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 3,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "6c612112183b3d96f70d37e2b5372eb15e74cd548032ff99cc9a290ed1997ef4",
+      "published_sha256": "4e1aea6264cfa5e816f79fb7f47e080fb206564e44377bd6b503b5b113b12817"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 4,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "8e3afc144e7ddeb29163df88f96471bfc577bcb7541ed35ee8da19dca9f7c9cb",
+      "published_sha256": "6171c2fa2ba89bbf8e46638be1980ae70085c4641798b7c5682a7668184f6d87"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 5,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "e4daac97aa081694dabccb082a49310f3b8bf2856642aaf70eab0fbee25d3ae5",
+      "published_sha256": "ee4aca761f3c863014602e4ea61eca5c842c0b7a2b33dc6d765ac2a255310a75"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 6,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "da97ea26b1fbd7edffd3c06c653ccc9334dfbbc6e7eca0b8b4233043fd8c7f37",
+      "published_sha256": "e6089d954f6e2bde29042d714a39a337afe7b9c36f794f92d79838aa6c4468ba"
+    },
+    {
+      "profile_id": "wf128-size",
+      "run": 7,
+      "path": "workspaces/08-wf128-size/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "bc075f31b480362a216b43e61ee7c9c674fb84a052fa8086920372b23636a07c",
+      "published_sha256": "e0484e51fea3f64ebb4dae3ecac1d79cafb16c6745e31948399cde6834a96346"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 1,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "14e83542e1c793a9a661c2fef30117c603530c5d190e951b170dfd60b327868c",
+      "published_sha256": "cb6ac636594754bc3ff39dd2c204c43a2547b915f4c0c3e2665f08e641aeb6d3"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 2,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "1b3c2edaa91f372aaf33b667d9a5b0a761091d970aba06d6ff1085c6ab341daa",
+      "published_sha256": "9c69ddf32454ec0cd046deda306f32ab68d9c3735d8006dc563fce07083130cd"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 3,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "c94cedabc4e773b8aa31c89592a3b67b0cd3320922d2452dc71336a70d3e475d",
+      "published_sha256": "99b9bb72ed272a6f09b517df6e43c439ed9022b0e552fa91b1e616c59c9291d9"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 4,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "f92b4f5d9c9b8234b406f085e20284a96158d9a6be813ce77c71acaf651ee956",
+      "published_sha256": "f66665fcf8bcea35a7722f11eda8f9c9b491f8087631729a5469654501ed5cdb"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 5,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "bfc3f9232f8813746a21977400759947223221e5f7ad2faa0645b1bcfd52e3d2",
+      "published_sha256": "f6afbf419c0dcdf3c0827afadd67ecbd2449b83fcd749c71d08d7a59d86a461b"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 6,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "84cf8cfcba30c707c37b6c0c1ff393cde632de4ddf8b73b3a5bf8c00ba5945dd",
+      "published_sha256": "dea2a5e7a1cd5ea78d142572b6d8b558bb2dc930aea0ac055afd1ea47d70aeb1"
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "run": 7,
+      "path": "workspaces/09-wf128-balanced/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "07811231593ff9f7c7b02f26fdaf294563b97d27e395464fc76fac7e5384b952",
+      "published_sha256": "a6fd885277b36b2b6835ca70d1c3a59c63a9b20c7508a37cfbefc143b0c9ae76"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 1,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "f5b5f2991d726795b2e429dc321742fcc37194d33de33e50b7ff673a7c2f61f7",
+      "published_sha256": "c7c99a837b92d4c2761e3b5eb9f4c443c660f44c6546769b59fff6a2a4629b1f"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 2,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "fa521662d1ab3b41682aa668b6dcd290eda3f1c64924e0c45ecc4df98be4c2e2",
+      "published_sha256": "6db9fa16a230b750c1dcb1e3a74bd642110b9cc33c58c653411e886870de1ea6"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 3,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "a1dab7e48c44dae392e27d83854a7dc51c3647c34824b6f4d4d0d21a79644b1e",
+      "published_sha256": "d29fac32d2619c4f4ab2d4f90aea0a29a6bf8ec06d5014847724c64fa6a1fad7"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 4,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "976a00d98717d68b792b5212411022d583d9be3f26a6e6129f03f68c82ff6531",
+      "published_sha256": "a262be074d042ed5075309a6f7dbcb8b73ae5728a432d0ae0043eae87244f19d"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 5,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "8c57ab9cabe3400441c62a90052bed68de5a65e42ae760d3f6472ecf388ffccf",
+      "published_sha256": "749c7099880c8b4b691f8a53277b1dd5bd313646bb61524c1aa03a55e7718a22"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 6,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "88287c77ce8c8d63c30dcb9169778091c646b895e4bd134bf93f58ba8c7cf18c",
+      "published_sha256": "d0ed197c26c0218b76b2bd20b895e0a419100fc99dd1c3ea503c7d76c84644b1"
+    },
+    {
+      "profile_id": "wf128-speed",
+      "run": 7,
+      "path": "workspaces/10-wf128-speed/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "c1f2809df4205755104cc83ae4de1b5d5d65625e5dbd650c6df4a48034c83f9f",
+      "published_sha256": "78c9333083574f2d7a1cbc87ec18c339892053e16f57509b0829b0b42f0008db"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 1,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "6d25f98b2980480e102f1c0b40605708486f63a5f3eadd5895d64b7bf9a87c3c",
+      "published_sha256": "aa20f17326d67e4c09a6a66eea025891175f997e06a345267223ed70aacf8605"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 2,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "8605e98c85b683d40cee7df588a8db34fb5f58d69c0c1e2f2841e52023491fda",
+      "published_sha256": "e3215ecd369a48122064eacace8d5ce8ae871a1db7f7d194b50acef99cec1f6a"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 3,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "05f8e9d66ab9149a88a2b77b45af727a4efb4e423765634b7ff7579cad804c56",
+      "published_sha256": "62a92226326c7ef40cbb1b75635cdd8018d142a0051d4c1f8b1a175b97871aee"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 4,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "fa4889b9b1dda98ae58a7366197fe786d75d6a958ced6d1737ba366af188a445",
+      "published_sha256": "50679d504828d32eb85f9ee72f187fd0d3bcba39553a013055c15ba1c71c4b3a"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 5,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "9c48b6093be494c8708978cc8a98590a15f620eccf760b8faff8beb3791cb98c",
+      "published_sha256": "4545773d1c3af7dd93040aec58301050381ab003bb83541bd5a9bd0e4015abc0"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 6,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "f68d1279feaaa26aa57e5cbd0209f95c9ad0ca8ccf0a34a75aa0036bfd0719d3",
+      "published_sha256": "5f6610b3202350e4bda394488f124373915e93163524acc0a949b749422b9fc7"
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "run": 7,
+      "path": "workspaces/11-wf128-high-grinding/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "b6a617767eacf03d81742711657e1326ede5634b56816ba97f1e65cd30bbd546",
+      "published_sha256": "c5ff8f84da3fd1044b71b5d9122c08700d02e9b61c9da8c76b715b9fbcea4cf9"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 1,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "bbb43655a2856361bbcb2069d747a3569123cd2236de084a8e05fa5075770f6c",
+      "published_sha256": "1204807f18d3a6149d4148cda93e827b37c1b831d8cec62c151f0914b84394af"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 2,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "b68885cc8020dabecde2b625d549fccfe69d98319733f76c8fef672066e86800",
+      "published_sha256": "26cfe0cb538ae9cdb24518f8d5b14f182a742197997344b1287f9db8798200f0"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 3,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "8fba442fe43ccf94bf94dba3aeaee26f8a224d0c2dac0f191a6fd974801e9e0d",
+      "published_sha256": "d1a900259d6b7524d1d788d387032852344e827f37e7829fe8f7bbfb02b98ad9"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 4,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "67abb8d5060beeadb8d31b38905216052b99ea2027b954ef099221ee23053a0c",
+      "published_sha256": "615826acfe8f105a8f7c46dfc85d6c7b80167f3c7b52636b10f95c009506a140"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 5,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "e280752b44bb60a0cebc71d2d1af1eff27b078e6774223c95d202a9738e61839",
+      "published_sha256": "872844f75824a822c5392eb4f501da3aed8c28a740ee620935d970e399b07921"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 6,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "eadcc6375d1b9e6c2377cf857d088a737d7a7a68233ca8e42aaa14720e1b845d",
+      "published_sha256": "28c01284babfd78f9906102463eaa143353ed9f617b37c8e4aed775fb54e6aa6"
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "run": 7,
+      "path": "workspaces/12-bq128-64-size/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "1b66387a7d94197e6ecbff50b4bce92474432e4012773bd13f95298abbccba1c",
+      "published_sha256": "53835a3a9a37b2d3fcdb99a16fda8e7d4c6f6ed1c13bc3b6d611fa08c5cd2e2b"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 1,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "a3c6dea4454aba05f739de0cb1066b293d007c0fbfe0517dbc1210f15b55fe71",
+      "published_sha256": "cc57b9b67f892567e521bb447a937ae04602a716a0c8f011bb55ad9bde5849bc"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 2,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "1abfddafe7ae322300af28e7097dedbfae6cdc902a9f9c9fa521c7f8f259f8f2",
+      "published_sha256": "9489dc236dc369579718f4c5f1c8abb6f7cc7aae27948599289c1362ac9d44aa"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 3,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "62a943b1fbf91c46104d0558276e114ceb38e131d61418e9550803e425c2550e",
+      "published_sha256": "05b07eab64d27275922b3c1f5d06281d87894d9c3a5f25342b08ee1fd977bffe"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 4,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "506f4eb1bbafcbc2bdc7de4e16ce7c3e4ebdad5ff5155bb59bf486db5a141a1a",
+      "published_sha256": "12b5554da53dd57b67ca08014bb5b428b7e2183969fc0566c4850eaaf8c8f41e"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 5,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "b138492a5b2174b77c7fb9f36ac42a6fa3bf6e8baf1cbb0cdb33df5b5cb26343",
+      "published_sha256": "6eec394de9c67458dfa5d674c9bb0687ecc132c0657a9e223582018a3bbb3ea7"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 6,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "c217815ab0a864e4216399f5f3da1681e5224ef4e7e4deca95b0ab75ade8e3be",
+      "published_sha256": "2aee7833510fb0f20bccb8256a13244c5a61a4b4f95c7d1ca272e91550905078"
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "run": 7,
+      "path": "workspaces/13-bq128-64-balanced/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "3368b5e035e048d36eec44b6347f3630ebaf1b8dbcc14534eed65de56126ff15",
+      "published_sha256": "67cea84bb8eaa3a34a98729d44df6bfe6189105c885b326bb207dda52664adf8"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 1,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "f3074313c0b5dddb8667c470b1c8ec18887e1818e7408926b1abd2ee1f621272",
+      "published_sha256": "7c614b83879b7f11b9759ce9cf48a7358f65ef92f9d5214a92968680952e3a63"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 2,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "7656571c90b2b6f0e182d4187d0eceeea073af52d5b80cfa66b9db09f21d38ae",
+      "published_sha256": "9c0e2bca69d05f6b98f73c53b44502e02822a374b8462e02035b3a079f81fe9d"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 3,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "d29ad59c86e9c663577e71be7c30b898bd27ce389f9785c0e6c17f1348ba8076",
+      "published_sha256": "344b5103a6d5eab04285f6b611a826d28ce36286fce1cf647b6059fdf2194693"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 4,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "d9b2b3a3ded919e97e353301efe63453bd4e7cfdc4b558e95f26c6b94d7626aa",
+      "published_sha256": "500a93cfb9b1689bfee829bc4febb0415fed87e417f4cec43d1235d23e580eae"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 5,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "fcec07642795a7fcac233dc58fa14f011790031dcc0d567c134feb704ca841e2",
+      "published_sha256": "e3b00a0fc2eff5db65f614357d0657c30e31ff8728eb53c56c3cf077ef33d682"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 6,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "b848b08e74fd0e2c9369b4a8413a396fff5144e395fc3d818be9de9918ce389f",
+      "published_sha256": "2fa116daf4476084d1da8ee281a14ce0be6e2071d37f1ff67ab8e845cd005e94"
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "run": 7,
+      "path": "workspaces/14-bq128-64-speed/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "efedd21a6352d62843242a33eaeaab6d8f127a3515f86537b5d4712e4e45a39c",
+      "published_sha256": "849ac489390355fa94ef243e2826ed5e0bf6a49298d86a554e931e5196df1ffa"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 1,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "c86bd2553098883cceac81eb51892e2a6618f7bb94821e65f01365d07e55f2f3",
+      "published_sha256": "8dd691beaee9cd6dca826e538e0788c9ab364477a211ef65f01a90a6d7bc01a0"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 2,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "75b9067729a82b8c70aeddb97c0099f9f7ff4f58cef47ea44c5c44bc372441f5",
+      "published_sha256": "f27f81854ff89ba19a69ac910865b49034781f5668d90b8d9605fab4c3e8d6f6"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 3,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "8866818964235ced53cef8909c5bb9f000f7b821fe5abd87bb83d087182f4c11",
+      "published_sha256": "f63c093910fa08615913139b5f4844bcc025c851e743d70e392e57a73ecbaabd"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 4,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "75f6a40510a0ed5a1ea9f5c57fe5cc97bf004031ecb289b6cae39262646dd3c5",
+      "published_sha256": "7b6b6311611d07f6e5719452586e70c7e27e61912c13f3bbe00e4adc58719ad5"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 5,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "0f0790ab5c526b7fc745265744202144b7b9aa4a67873cb3671e66a6d496306e",
+      "published_sha256": "6b8427a65c1df435c8c42d291bf6f4ff5e3be9b06a083f763103fbcaf767fc31"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 6,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "db8ff1fbabd03753450dc983828e6729fbbf7dee8fd826696aa0f121721dfb16",
+      "published_sha256": "bd694ba0962149460922595346632072ec5567783873b3907bc3e7c51d98bc2f"
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "run": 7,
+      "path": "workspaces/15-bq128-128-size/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "12725f63a550a0a4e0a93e31d7e296a24b5fee229c5eeb6af665b42d20105a34",
+      "published_sha256": "139cfb9bf29d71b0f1eb0cafaa43b85f14fd342286e013058f408118522381e8"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 1,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "d5a1bf67995a7a3ca3343a7edf41285a1675035f2d5415db242822a3ec3ae756",
+      "published_sha256": "a77e21dd79d39c4f0c7004f575fe56f8f780410c1e6ab744cdf2205dc9c4fa14"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 2,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "8e514360095bff6406fcbcb89d05900086144679794ca6d06381eea7f7633c07",
+      "published_sha256": "52e70eaaa382aa90486e681897487c2f2582bcc0f8df3056ace95d6759243d83"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 3,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "1e8e594714c3a884619bb781eebafa433eb1bd323071f6cb7f1138f25807a7e0",
+      "published_sha256": "b0b6a9c136f1a3841f1a70f78002c006233e2f6d20ef31c540a43054877068b2"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 4,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "d5456864df4a149b7e1477069e95ce21d1ad41a8aca3a54e29a2101697c43f61",
+      "published_sha256": "3aa044b30e6cbd107b9e7ef0e090098f7f1cea50775f3267653545e9be0f1ebe"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 5,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "b1a0bb398f93b5cb11051742517cc00ed9157db3f643866ce004eb775c33c8f3",
+      "published_sha256": "c462a5e37aa025abbbd723a51ae4bc6b55cfd7be23e2305e3eabc8f5912d6be6"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 6,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "d88a057c3aebc750e758a716faf16eee188c6efcee1dbbf8354b961f2dcf94a9",
+      "published_sha256": "e2f753e5cc3f80335a92441bb44135787a217f71c8e1376715d0b8448e6989b6"
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "run": 7,
+      "path": "workspaces/16-bq128-128-balanced/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "cfc01c2a9b6a322982c14dbb3daf5127a7c532fa3306c77d7601007b4c5307b7",
+      "published_sha256": "35715d8fe019fb1b4572677c0cf3d47bf352b2b69bb34e9851d7bdfc45a31789"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 1,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-01-attempt-001/reports/profile-run.json",
+      "original_sha256": "bc03b8a4d885da4682140542f9e478ca13a13a92fa01836d54c3f2a5289a3b34",
+      "published_sha256": "13e63b38d1db5860329159bf5769ab059e1773bf8a36ef353321145dc611b7c7"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 2,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-02-attempt-001/reports/profile-run.json",
+      "original_sha256": "cbeaa4e71ba4594321b0b28994610d272889fae647b370aa56a93d52b4ef1c6d",
+      "published_sha256": "b912058c21f86b07511254e9f01faaadf1f8594bb48d2e387f6f1478a3ae016f"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 3,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-03-attempt-001/reports/profile-run.json",
+      "original_sha256": "3ac56c6d7d8d0af2608df7dd870a5766126e3d1ac385f76e9c62a4b062529d05",
+      "published_sha256": "36e5fa94198b2b66deb1e0fc9aea4b007cd10959aaf5c4ed6c870a00ce7c392f"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 4,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-04-attempt-001/reports/profile-run.json",
+      "original_sha256": "a9d2b0eebae46af99b46a5f042dea093eadd5b7bc59a945cb455323808a7225c",
+      "published_sha256": "d00c08336f8c7601aec92c02b65fa41b0cbb5f1808795d67eeabb29986eb3b80"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 5,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-05-attempt-001/reports/profile-run.json",
+      "original_sha256": "25f939a7870635c4f741d9413c0b7706e8faa34b75e35c9c88915246666d9753",
+      "published_sha256": "71871f4e2380485ead0b80617457d327593d193ec56943e616d28e16f08ff13b"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 6,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-06-attempt-001/reports/profile-run.json",
+      "original_sha256": "42bc215accaed51ded1a282b64b4d203cd34b5f9b249082dcb4267acb84d6b1d",
+      "published_sha256": "05ecd565a1fae906ef5967c754335a45aba9223d0b72e0d84cb26d1112523cc1"
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "run": 7,
+      "path": "workspaces/17-bq128-128-speed/attempt-1/measurement-runs/run-07-attempt-001/reports/profile-run.json",
+      "original_sha256": "d070ef2e68fb643abdfb5a734f6516a2d855581fa78e5d2592552754148dca06",
+      "published_sha256": "2c7db429d4745f85b85ba50199bab5d22aabf13217fac74a06ba1b596e59cc93"
+    }
+  ]
+}

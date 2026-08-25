@@ -1,0 +1,9 @@
+{
+  "schema": "spruce.ntru-parameters",
+  "params_digest": "d5432779bcc6b36757a5647f293b9429030d4b1c7956bff88ae547e6b06f69d4",
+  "n": 1024,
+  "q": 1017857,
+  "k": 20,
+  "beta": 6142,
+  "bound": 6142
+}

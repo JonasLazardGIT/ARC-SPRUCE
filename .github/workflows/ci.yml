@@ -1,0 +1,107 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - run: make check
+      - name: Cross-build portable binaries
+        run: |
+          CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o /tmp/spruce-linux-amd64 ./cmd/spruce
+          CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -o /tmp/spruce-linux-arm64 ./cmd/spruce
+          CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -o /tmp/spruce-darwin-arm64 ./cmd/spruce
+      - name: Portable Docker smoke
+        run: |
+          set -euo pipefail
+          make docker
+          docker run --rm spruce:portable >/dev/null
+
+          version_json="$(docker run --rm spruce:portable --version --format json)"
+          printf '%s\n' "$version_json" | jq -e '
+            .status == "pass" and
+            .data.build_mode == "portable" and
+            .data.formal_evaluation_backend == "scalar-u64" and
+            .data.decs_leaf_hash_backend == "go-scalar-shake256"
+          ' >/dev/null
+
+          profiles_json="$(docker run --rm spruce:portable profiles list --format json)"
+          printf '%s\n' "$profiles_json" | jq -e '
+            .status == "pass" and
+            (.data.profiles | length) == 17
+          ' >/dev/null
+
+          test "$(docker image inspect spruce:portable --format '{{.Config.User}}')" = "65532:65532"
+
+          workspace_volume="spruce-ci-workspace-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          docker volume create "$workspace_volume" >/dev/null
+          trap 'docker volume rm "$workspace_volume" >/dev/null' EXIT
+          lifecycle_json="$(docker run --rm \
+            -v "$workspace_volume:/workspace" \
+            spruce:portable profiles run \
+            --profile wf128-speed --workspace /workspace/run --format json)"
+          printf '%s\n' "$lifecycle_json" | jq -e '
+            .status == "pass" and
+            .data.lifecycle.issuance.status == "pass" and
+            .data.lifecycle.showing.status == "pass" and
+            .data.lifecycle.security.replay_rejected == true and
+            .data.lifecycle.security.tamper_rejected == true and
+            .data.build.build_mode == "portable" and
+            .data.build.formal_evaluation_backend == "scalar-u64" and
+            .data.build.decs_leaf_hash_backend == "go-scalar-shake256"
+          ' >/dev/null
+
+      - name: Build portable Docker image for both Linux architectures
+        run: |
+          set -euo pipefail
+          metadata="$(CGO_ENABLED=0 go run ./cmd/spruce --version --format json)"
+          commit="$(printf '%s\n' "$metadata" | jq -er '.data.release_commit')"
+          digest="$(printf '%s\n' "$metadata" | jq -er '.data.source_digest')"
+          dirty="$(printf '%s\n' "$metadata" | jq -r '.data.dirty')"
+          test "$dirty" = false
+          builder="spruce-portable-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          docker buildx create --name "$builder" --driver docker-container --use
+          trap 'docker buildx rm "$builder" >/dev/null 2>&1 || true' EXIT
+
+          docker buildx build \
+            --platform linux/amd64,linux/arm64 \
+            --build-arg VCS_REF="$commit" \
+            --build-arg SOURCE_DIGEST="$digest" \
+            --build-arg GIT_MODIFIED="$dirty" \
+            --output=type=oci,dest=/tmp/spruce-portable.oci .
+          test -s /tmp/spruce-portable.oci
+
+  native-arm64:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - run: CGO_ENABLED=1 go test -tags spruce_arm64_native ./...
+      - run: make native
+      - name: Check native identity
+        run: |
+          file bin/spruce-native | grep arm64
+          bin/spruce-native --version --format json | grep '"build_mode":"native-arm64"'
+          bin/spruce-native --version --format json | grep '"formal_evaluation_backend":"arm64-neon-u32x4"'
+          bin/spruce-native --version --format json | grep '"decs_leaf_hash_backend":"arm64-neon+xkcp-shake256x4"'

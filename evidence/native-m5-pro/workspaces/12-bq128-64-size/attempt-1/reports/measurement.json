@@ -1,0 +1,326 @@
+{
+  "schema": "spruce.measurement-report",
+  "profile_id": "bq128-64-size",
+  "security_target": "BQ128-64",
+  "optimization_goal": "size",
+  "manifest_digest": "e1a7a3f85eaf089e523695d432c60a7c3750e3a414108c8444dac91abfb19e26",
+  "recorded_at": "2026-08-23T22:24:01.695271Z",
+  "source": {
+    "commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
+    "digest": "6af571a6e2015fcff7b057612090fd835f23e31858f43c126855a85f041028cd",
+    "git_modified": false
+  },
+  "build_digest": "7aa3ec279dfc5b7443f66df4f70b5f8e768c9d6a2428268063bf035b3282d339",
+  "machine": {
+    "digest": "e0722b98f0a3911473719bd6af4f05b6dea1c26d51c504f4bf9a216ae63bc733",
+    "description": "darwin/arm64 · 15 CPUs · GOMAXPROCS=15"
+  },
+  "go_version": "go1.26.5",
+  "backend": "sha3=arm64-sha3;formal=arm64-neon-u32x4;decs-leaf=arm64-neon+xkcp-shake256x4",
+  "workers": 15,
+  "execution": "optimized",
+  "cache_scope": "lifecycle-start",
+  "cache_state": "cold",
+  "warmup_runs": 0,
+  "runs": [
+    {
+      "run": 1,
+      "setup_ms": 1017.844417,
+      "key_generation_ms": 985.771834,
+      "message_signing_ms": 274.042416,
+      "issuance_proving_ms": 236.880792,
+      "issuance_verification_ms": 182.329958,
+      "showing_proving_ms": 896.009875,
+      "showing_verification_ms": 103.202875,
+      "allocated_bytes": 3688919728,
+      "allocations": 105098112,
+      "peak_rss_bytes": 301678592,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27857,
+        "showing_proof_bytes": 53028,
+        "presentation_bytes": 53069
+      },
+      "artifact_hashes": {
+        "b_matrix": "2a3d79a05b58008bf827e9362c0731cb261e1392d437391a8d81644002cc8270",
+        "commit_request": "f1748dc7208805caf63f40a01a159e33353619f9798bdf3ee7ea59d74bbf9452",
+        "holder_nonce_usage": "e0c946a544d1c16ac500b2884c9674e88e44879b52bc694595eb482843e4cd02",
+        "holder_secret": "f027a645b83b08099084adc336bbe58b4be3c37677f970f49b7b886104b2d7fe",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "0dc8cd7652d0daa4dccdd5f7e6d1d83d423e5a237ebcefe1e09c6b075199eca6",
+        "private_key": "800d5550548355839e8be351f38a007c4815c5b3df1f07f3d587cfa06ed19c2f",
+        "public_key": "7b4101cd34bba5fb79e877a90d46bec2a84bc2c5fa2d5a920440128fd6bce6e2",
+        "public_params": "f302d7be8533a7a26bc657b85ccc4982df95682a05ee754e33ae253b0041a71f",
+        "response": "ad5b94f69a5edb9cfd2c771547b8d5d5169b74772fa0436216424a81852e48d5",
+        "signature": "cdcbc5e3ab9787ebe3ec1161a111346bad88828bea4b4be9b00b1962cb4558e2",
+        "state": "82e696f74592dff9af756d06637346ffb172b6b0b94db65f262be13b99613fac",
+        "submission": "2c3bfe679a6efbf2c2ef1d0ed16a41683b85ccf131b6bcb261ec089b9c1dda87",
+        "verifier_key": "13ccdf425525b0801aa946673f2f1ba20397330934cd4dba8a3f96f235f1cd30",
+        "verifier_state": "4f0715f678b478ba278b0da8e9a13bbd501b1c71bf306127cab312f912ad189c"
+      }
+    },
+    {
+      "run": 2,
+      "setup_ms": 1023.960583,
+      "key_generation_ms": 990.397458,
+      "message_signing_ms": 276.448542,
+      "issuance_proving_ms": 235.292459,
+      "issuance_verification_ms": 181.967834,
+      "showing_proving_ms": 902.100958,
+      "showing_verification_ms": 103.883709,
+      "allocated_bytes": 3687768656,
+      "allocations": 105055369,
+      "peak_rss_bytes": 301350912,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 28021,
+        "showing_proof_bytes": 52598,
+        "presentation_bytes": 52639
+      },
+      "artifact_hashes": {
+        "b_matrix": "c31e3b972f9f7470369eb6385367c209ad050c2495c118c4c880a00b1067236a",
+        "commit_request": "3315902513deb86250a6f09325a1522355a78fd23989820c889a0e3ba0534d39",
+        "holder_nonce_usage": "d75f44e34c81b4315310dde8a0d11d047aa2285c38597792d90969636f5320c7",
+        "holder_secret": "935022e13981d96120b6c775c205376b95ea50ce43ea89f419242737643ce126",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "fb9f50da9a2e6e6fdc56c2a52e8fa5708e78e9a2f6b1887bce2829eac10d752f",
+        "private_key": "6b431f8f01cad44c1bcf336903a5b3554527a00c1c5e7a381ac347c13605db24",
+        "public_key": "e69cf4970418b8abacf87bf6680da2058aa250b27e3bace0587bb28c9b67b889",
+        "public_params": "3f0c718414dd03ae87b963670c011bc2053fef3c52a5c17fdec90316ffd6a3a9",
+        "response": "b0c3c492477123055e6f98feb575a0e3517e20daa07c2eb120f95df6ae64cbff",
+        "signature": "3db6f5ba05cc6a16ce22e5ba45813a61c145eb595f095e7c3428dfb172c8adc1",
+        "state": "c5567f6a43a06cbb5ee51439ff516421762964f3c0ee90389cf67acc652d7442",
+        "submission": "3b63894d06298356b2e924e232c864d344a9ed91054dba1521e47222831e9461",
+        "verifier_key": "fb326ee8906fc03b69ca6e91dff30a12002b17571d7a0f4edeea63d628ca3131",
+        "verifier_state": "7437050902fa599fad1819610cd3394f17801838de37fb8324800ba76f14bb51"
+      }
+    },
+    {
+      "run": 3,
+      "setup_ms": 1028.781625,
+      "key_generation_ms": 994.753125,
+      "message_signing_ms": 277.747,
+      "issuance_proving_ms": 234.797084,
+      "issuance_verification_ms": 183.391083,
+      "showing_proving_ms": 897.292834,
+      "showing_verification_ms": 103.51225,
+      "allocated_bytes": 3684740040,
+      "allocations": 105017413,
+      "peak_rss_bytes": 302383104,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27921,
+        "showing_proof_bytes": 52895,
+        "presentation_bytes": 52936
+      },
+      "artifact_hashes": {
+        "b_matrix": "28a36eeb0fda275ce8507643b0ee1a8832aa7eeab39a51a7820505495c4602c8",
+        "commit_request": "1dcd435e2d3fd2c5e84612591212eea287e44b03d1d5a2f7c0ddf76ba3f96ac6",
+        "holder_nonce_usage": "8f63e39f45b6d071a034d9e4468e0331352e6faa58625a77788984fe3f0dd25c",
+        "holder_secret": "717a97a05965e0dd9e0d1ea5103fc11d060fe4224c01ebe3fa8b26e20240c7bb",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "0d45b4deddea39b9bd805d4094602406e84eb997f05fdd3ceb1105785ad9d6d0",
+        "private_key": "49da31c59e7be72ae6befa0f2caa79e22fdea83f4db95eef3bf2e768d32d8f52",
+        "public_key": "c375fe7035944d33ed7a1271718cff0eadf78465aeb3fa9626746f6ab4dd7994",
+        "public_params": "87ac045b583b1191894a7b3c1f59deb840753325b052881fd0422eee90677e40",
+        "response": "46aa2e84e3ed0a5c86a857d807590d9d190c85bb93d5ead56613ebfe1b78673a",
+        "signature": "afc88d7a4c551f7379b8193a7c5255e2dcc2d08ecd5116cbeb98d260e06a1364",
+        "state": "3f031e428f3ede0d4e2c5bde467a675de3532613cf29d2983d4ba4de002832c1",
+        "submission": "7e952b49ff186bbf785275fe45fd4ed21c71b59e0a3a0f7439f824652bf6a156",
+        "verifier_key": "9c6cf57c72f4d24009d5de8c1a22d2fe4df87bf68f969c53f844067e336183a1",
+        "verifier_state": "8c54f64295e9d1be96961813fc9df0f41577acb5bd925bc74611f2ef065829f7"
+      }
+    },
+    {
+      "run": 4,
+      "setup_ms": 1023.222709,
+      "key_generation_ms": 989.361667,
+      "message_signing_ms": 275.737125,
+      "issuance_proving_ms": 232.05225,
+      "issuance_verification_ms": 183.61525,
+      "showing_proving_ms": 890.897083,
+      "showing_verification_ms": 106.138458,
+      "allocated_bytes": 3690344208,
+      "allocations": 105083611,
+      "peak_rss_bytes": 302563328,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27691,
+        "showing_proof_bytes": 52961,
+        "presentation_bytes": 53002
+      },
+      "artifact_hashes": {
+        "b_matrix": "2c06c5582aa8562b6f067b6c4e304ab1003aa64a81b9c2a30c53d80a7bfff077",
+        "commit_request": "972c2401ad43a538be6e5419d4e705c08b32b9399035fb132f3b2148e8e6d1b2",
+        "holder_nonce_usage": "96fba05628921a9344052b2bf991b8035fee23bab3e56a94adc39fdfe4759264",
+        "holder_secret": "8c2b2d8b5aeb4b22a71a1dab7e3bc63e50da298f02688ac9a2606cf55f2bc7b8",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "2986e7d246c83a66136b72ea006c33669f8d48fb68f6cf91c562ec1ff4bec9bf",
+        "private_key": "aa7faeaed8b78c590a5549e1aa962890a7d2be503b345d6b0b98d61e7019bcd5",
+        "public_key": "3acb43d0c3890f3493ae238621111853a02ef1e67df0a9cc90be931f02a3ff59",
+        "public_params": "6125bb51d40b50a35241ae98aaa483ce14fae59721d1579d0180071650efca50",
+        "response": "3b79381940c59dfbaffd9d2ac94d937636f8b43529e1b3536bda8af6da8d38bd",
+        "signature": "13568739c1fbf941631694b63af97e5c20e5e7ec2f6f0ae7eebf79df97ae43b1",
+        "state": "4043e26fe73f214d782afd65f05280c188717a8eb00dbc5096b7c5fecd0ac63b",
+        "submission": "139e34830f061e5a27b1329d52f7bf420dad33e1136a0aeed76e7b23a16ee155",
+        "verifier_key": "133c3cfc1498e411a8a9d412f49f7b1bd4faebe73faee8e2ebb9b739a881ae8c",
+        "verifier_state": "1f5262399bf74a74a43fc8980c6cd36165a255559e9eff451e35461317b2ced5"
+      }
+    },
+    {
+      "run": 5,
+      "setup_ms": 1279.484708,
+      "key_generation_ms": 1246.490792,
+      "message_signing_ms": 276.419958,
+      "issuance_proving_ms": 236.305959,
+      "issuance_verification_ms": 178.986334,
+      "showing_proving_ms": 897.268083,
+      "showing_verification_ms": 102.913,
+      "allocated_bytes": 4046560776,
+      "allocations": 121932975,
+      "peak_rss_bytes": 301383680,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27592,
+        "showing_proof_bytes": 52664,
+        "presentation_bytes": 52705
+      },
+      "artifact_hashes": {
+        "b_matrix": "2b89b6aeed62a352baacdefb78bc9b6183b37efc731e2c59ff133f6216bbe9d4",
+        "commit_request": "79fd86061a08d44cc1674637e343affbbf0e266d380dd6918bbb97fdf50bdce3",
+        "holder_nonce_usage": "358b984d4ef2362e84f9f37744e7a45537b08c35f3fbdf6aef61dabe6aee0f1f",
+        "holder_secret": "2094fd2dadccec014b3174f3d39365eac4843fa56549dca20ee634cb92c975de",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "667d8fcc31155f55ed6cc7d15494425a0a604c209d1d4939382ea10def94accb",
+        "private_key": "db55bbb4da15c5fd34ecd06545ed0c8d9f11b015e4b2d0416ea4819a4c8b296a",
+        "public_key": "0105e1081508ac4fc0349035dff419cefe13c94cacd7ea8d173b362462a6457d",
+        "public_params": "730c652947b4974068dc6ecd35881e0870f8997721f100a1219160dacaf07ec5",
+        "response": "159815a8916d3acd7ae53f4ddc3e85d099bd38a60fa4cab77f8c1bd3f7d2e398",
+        "signature": "5d7493c8d44953d81d8fa7fd28b9c7b1864cb03cdff9bbbc4528b31612e988c4",
+        "state": "62bc98239916ae7d857df36c46311419bb1d6d51fc12288dcbc04f75f5bc7cff",
+        "submission": "3d2cba872167fb9ee7ac45965ec466298630318a6872c5765babfae5a605fb37",
+        "verifier_key": "ab7687190e76e9a604e6292127628f75e4762efbf57370340fc2743067908c99",
+        "verifier_state": "05791504b2af9ee4ec9143766b075b82d60276760f2bc87684f0ca4e30956ca1"
+      }
+    },
+    {
+      "run": 6,
+      "setup_ms": 1494.509667,
+      "key_generation_ms": 1460.139542,
+      "message_signing_ms": 274.522625,
+      "issuance_proving_ms": 231.547542,
+      "issuance_verification_ms": 181.984,
+      "showing_proving_ms": 909.658875,
+      "showing_verification_ms": 103.016125,
+      "allocated_bytes": 4365907536,
+      "allocations": 138308386,
+      "peak_rss_bytes": 302579712,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27658,
+        "showing_proof_bytes": 52862,
+        "presentation_bytes": 52903
+      },
+      "artifact_hashes": {
+        "b_matrix": "f04485c65ca09f63cc78f63d5ec93a586e388310dd695f7226ab1bdab82ec911",
+        "commit_request": "88d1c5750eef8a86c3b496e16f4ebb5e6d14012c3a76b3a0d081949d30428270",
+        "holder_nonce_usage": "3fc233ef736b521c3e2fd4f6da72afb14e8e7cf4ab09a66c8ae1d430aec2858d",
+        "holder_secret": "5b66980dd24d773125d94389690d23ec49ec0550a6e858edf986ef2b5a2e1102",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "c5bc2e79f5c1ffb429ebf7213e5c14c721a6591e920d589ceae620de7315fde0",
+        "private_key": "3ce7ab21a36af59809ae8f83f9314b9cea6921f8f61d27a8b08015882f2a3d81",
+        "public_key": "b7ccebe543f7a3c4cd991b07681ab2c459e5ea732057a2cc393de653cbe2e4d4",
+        "public_params": "10ea070a9abb52c427129e65421492902ba59a2584552a30173a8157c5b73c05",
+        "response": "396e978b396f4f06d07d455197d2bb4734bd9b99962248289a9dc448b47a6009",
+        "signature": "2369f8f798b2208bbb0cfc55a730a9d4eb221092a46fd9fc4cae025cf0f573c2",
+        "state": "1257b0058db1bb71561f1175d470e1a8daa46e36355017e8fe68d6cc0956d409",
+        "submission": "425d821284ef7e5afd64c2f70d7120c606736aa847413412be79e32e1344ee9b",
+        "verifier_key": "825a4e72baed315d551b3952f25fb9aaecc6fdda268eceb9cd1e5a27c4e1a02a",
+        "verifier_state": "1a1a20204e5aa8aa92108f2fdd3267626f7bd1d9edf633ddd84da75ec926fed2"
+      }
+    },
+    {
+      "run": 7,
+      "setup_ms": 1022.818624,
+      "key_generation_ms": 988.476583,
+      "message_signing_ms": 271.046667,
+      "issuance_proving_ms": 236.483208,
+      "issuance_verification_ms": 183.482084,
+      "showing_proving_ms": 905.441958,
+      "showing_verification_ms": 103.739708,
+      "allocated_bytes": 3684372648,
+      "allocations": 105012513,
+      "peak_rss_bytes": 302202880,
+      "canonical_sizes": {
+        "issuance_proof_bytes": 27923,
+        "showing_proof_bytes": 53027,
+        "presentation_bytes": 53068
+      },
+      "artifact_hashes": {
+        "b_matrix": "0ebe0c10889cf8986e1dcd0950f1a3d67746070a637f432b5c9cf63a53c639b4",
+        "commit_request": "44cd3f9df27ab8aae60f0487863eb6db02b772b0518c2325e1674e1744c41478",
+        "holder_nonce_usage": "7bc3da713ff2b7b47c89730fd2c84b3355220b80d8734d5a98efc76ee639cfdd",
+        "holder_secret": "b5b6c495bd3fbf10a7639cdd393f33117b0e70b9af5ac547de3dbb4a896074f4",
+        "params": "3862a456de49067538548768df0d5e25d88259dd591e5043bb2508210ba2a713",
+        "presentation": "495f509f41aa0d6fe176fe6c190ba8c4be36b9895dd2a05956d1df2ea058a090",
+        "private_key": "ce70beabf3ba715abd5f4d51694a2b5efbaa72c8e913c07fe8e9ad96f472403f",
+        "public_key": "c1dc18eb8814b85bc12a0ef3456ce2869b38d640459e447c2f7535689bac8b0f",
+        "public_params": "c9deed3a6a9f05a888d63ac337e874cbb763381528a262214c66cf9f64a367c5",
+        "response": "5ce8ebe62719c572b86f6072cc618b35facca17c4cb500897d37241360bb141a",
+        "signature": "e1720970589ea4d47fda6f48e038492a310994002cd0a5419354e100fbabc8e2",
+        "state": "bed1c528e0cbafd899d9b18e4d895d201a3a899a8890371f9d7eedc897e799e1",
+        "submission": "904966459b835695ac84eed50350b1cf7220277985f57201adf1aa62fec7b306",
+        "verifier_key": "22f2aee7c4521af560219be16b593137435c1b4bbcf4f1b3e6bb90288cc5b158",
+        "verifier_state": "5c88d8c1335509096659576ad7c5c762dacc3d50060c7f48ffdd852815ecfcdf"
+      }
+    }
+  ],
+  "summary": {
+    "setup_ms": {
+      "median": 1023.960583,
+      "mad": 4.821042000000034
+    },
+    "key_generation_ms": {
+      "median": 990.397458,
+      "mad": 4.355666999999926
+    },
+    "message_signing_ms": {
+      "median": 275.737125,
+      "mad": 1.2144999999999868
+    },
+    "issuance_proving_ms": {
+      "median": 235.292459,
+      "mad": 1.1907489999999825
+    },
+    "issuance_verification_ms": {
+      "median": 182.329958,
+      "mad": 1.061125000000004
+    },
+    "showing_proving_ms": {
+      "median": 897.292834,
+      "mad": 4.808124000000021
+    },
+    "showing_verification_ms": {
+      "median": 103.51225,
+      "mad": 0.37145900000000154
+    },
+    "allocated_bytes": {
+      "median": 3688919728,
+      "mad": 4179688
+    },
+    "allocations": {
+      "median": 105083611,
+      "mad": 66198
+    },
+    "peak_rss_bytes": {
+      "median": 302202880,
+      "mad": 376832
+    },
+    "issuance_proof_bytes": {
+      "median": 27857,
+      "mad": 164
+    },
+    "showing_proof_bytes": {
+      "median": 52895,
+      "mad": 132
+    },
+    "presentation_bytes": {
+      "median": 52936,
+      "mad": 132
+    }
+  }
+}

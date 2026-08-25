@@ -1,0 +1,1245 @@
+{
+  "schema": "spruce.accepted-results",
+  "report_kind": "profile-measurement-summary",
+  "status": "accepted",
+  "campaign_manifest": {
+    "schema": "spruce.measurement-campaign",
+    "campaign_id": "publication-native-leaf-m5-pro-a9f8754",
+    "sha256": "8bae902c9b24a33ce236c54f0af4a9a76c5d0c2177ace38529c695a7be695b14",
+    "started_at": "2026-08-23T22:19:37.232432Z",
+    "completed_at": "2026-08-23T22:26:34.525837Z",
+    "host_model": "Apple M5 Pro",
+    "environment_checks": "per-profile-before-and-after",
+    "quiet_workload_attestation": "No intentional competing benchmark workload was active; incidental macOS and endpoint-security services were recorded but were not rejection gates."
+  },
+  "source": {
+    "commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
+    "digest": "6af571a6e2015fcff7b057612090fd835f23e31858f43c126855a85f041028cd",
+    "git_modified": false
+  },
+  "build_digest": "7aa3ec279dfc5b7443f66df4f70b5f8e768c9d6a2428268063bf035b3282d339",
+  "machine": {
+    "digest": "e0722b98f0a3911473719bd6af4f05b6dea1c26d51c504f4bf9a216ae63bc733",
+    "description": "darwin/arm64 · 15 CPUs · GOMAXPROCS=15"
+  },
+  "host_model": "Apple M5 Pro",
+  "go_version": "go1.26.5",
+  "backend": "sha3=arm64-sha3;formal=arm64-neon-u32x4;decs-leaf=arm64-neon+xkcp-shake256x4",
+  "workers": 15,
+  "execution": "optimized",
+  "cache_scope": "lifecycle-start",
+  "cache_state": "cold",
+  "warmup_runs": 0,
+  "runs_per_profile": 7,
+  "total_runs": 119,
+  "reports_digest": "cd6ea652759da00697278c597b3ec62ec51c0047556a69aac338f393a1cd7eab",
+  "profiles": [
+    {
+      "profile_id": "bq96-32-size",
+      "security_target": "BQ96-32",
+      "optimization_goal": "size",
+      "manifest_digest": "4da7176ffe1628774741a7d58b0fb326616f0072ff89c5c91e4e1b4b4a5e6b25",
+      "recorded_at": "2026-08-23T22:19:37.278672Z",
+      "report_sha256": "b1ada56bd38c45eaa1221173f5d12439a87d11acaecc428f9aba4ddfa0d50774",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1025.020916,
+          "mad": 11.706290999999965
+        },
+        "key_generation_ms": {
+          "median": 991.199583,
+          "mad": 10.68120799999997
+        },
+        "message_signing_ms": {
+          "median": 273.533875,
+          "mad": 2.273208000000011
+        },
+        "issuance_proving_ms": {
+          "median": 241.2775,
+          "mad": 2.6054579999999987
+        },
+        "issuance_verification_ms": {
+          "median": 128.841375,
+          "mad": 1.3647090000000048
+        },
+        "showing_proving_ms": {
+          "median": 892.874125,
+          "mad": 4.084542000000056
+        },
+        "showing_verification_ms": {
+          "median": 90.782542,
+          "mad": 0.1958750000000009
+        },
+        "allocated_bytes": {
+          "median": 3703780056,
+          "mad": 5272776
+        },
+        "allocations": {
+          "median": 105061745,
+          "mad": 104905
+        },
+        "peak_rss_bytes": {
+          "median": 318570496,
+          "mad": 540672
+        },
+        "issuance_proof_bytes": {
+          "median": 16737,
+          "mad": 21
+        },
+        "presentation_bytes": {
+          "median": 33732,
+          "mad": 42
+        },
+        "showing_proof_bytes": {
+          "median": 33699,
+          "mad": 42
+        },
+        "proving_total_ms": {
+          "median": 1135.492875,
+          "mad": 2.295708000000104
+        },
+        "lifecycle_total_ms": {
+          "median": 1354.133792,
+          "mad": 2.040292000000136
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-32-balanced",
+      "security_target": "BQ96-32",
+      "optimization_goal": "balanced",
+      "manifest_digest": "3c2525907556c18edd8e2daaad41294d710827f9de2e39839a338583bcb8eab9",
+      "recorded_at": "2026-08-23T22:20:03.752751Z",
+      "report_sha256": "dfd4975cd9694a8e250e69f306de0f6613cb28ff44e625279597ce6eca3d6c94",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1032.573957,
+          "mad": 8.600749000000064
+        },
+        "key_generation_ms": {
+          "median": 999.184042,
+          "mad": 8.10791699999993
+        },
+        "message_signing_ms": {
+          "median": 281.628625,
+          "mad": 0.5157909999999788
+        },
+        "issuance_proving_ms": {
+          "median": 69.016833,
+          "mad": 0.8881240000000048
+        },
+        "issuance_verification_ms": {
+          "median": 128.956542,
+          "mad": 0.45162500000000705
+        },
+        "showing_proving_ms": {
+          "median": 457.503125,
+          "mad": 2.0272919999999885
+        },
+        "showing_verification_ms": {
+          "median": 90.620542,
+          "mad": 0.2912500000000051
+        },
+        "allocated_bytes": {
+          "median": 3392261304,
+          "mad": 23845648
+        },
+        "allocations": {
+          "median": 105314535,
+          "mad": 294907
+        },
+        "peak_rss_bytes": {
+          "median": 176226304,
+          "mad": 4718592
+        },
+        "issuance_proof_bytes": {
+          "median": 17190,
+          "mad": 42
+        },
+        "presentation_bytes": {
+          "median": 34896,
+          "mad": 63
+        },
+        "showing_proof_bytes": {
+          "median": 34863,
+          "mad": 63
+        },
+        "proving_total_ms": {
+          "median": 526.420833,
+          "mad": 1.4854579999999942
+        },
+        "lifecycle_total_ms": {
+          "median": 745.820625,
+          "mad": 0.8128759999998465
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-32-speed",
+      "security_target": "BQ96-32",
+      "optimization_goal": "speed",
+      "manifest_digest": "d833937082d96e1cbbc7885f7f675ae8f48effdd00e69b927e252ec7c6b94b22",
+      "recorded_at": "2026-08-23T22:20:25.360658Z",
+      "report_sha256": "48c4501a37f48a5c6f2bba57cc7f7b7f564604694c2413f57525cf813f4b628f",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1027.552917,
+          "mad": 7.837458000000083
+        },
+        "key_generation_ms": {
+          "median": 993.432959,
+          "mad": 6.331667000000039
+        },
+        "message_signing_ms": {
+          "median": 285.228166,
+          "mad": 1.3529159999999933
+        },
+        "issuance_proving_ms": {
+          "median": 45.28425,
+          "mad": 0.392667000000003
+        },
+        "issuance_verification_ms": {
+          "median": 129.525875,
+          "mad": 0.9519159999999829
+        },
+        "showing_proving_ms": {
+          "median": 286.48925,
+          "mad": 0.6859580000000278
+        },
+        "showing_verification_ms": {
+          "median": 89.297959,
+          "mad": 0.36166800000000876
+        },
+        "allocated_bytes": {
+          "median": 3277129576,
+          "mad": 25440192
+        },
+        "allocations": {
+          "median": 105255733,
+          "mad": 354651
+        },
+        "peak_rss_bytes": {
+          "median": 130465792,
+          "mad": 2670592
+        },
+        "issuance_proof_bytes": {
+          "median": 18310,
+          "mad": 22
+        },
+        "presentation_bytes": {
+          "median": 36378,
+          "mad": 63
+        },
+        "showing_proof_bytes": {
+          "median": 36345,
+          "mad": 63
+        },
+        "proving_total_ms": {
+          "median": 331.655125,
+          "mad": 0.5892920000000004
+        },
+        "lifecycle_total_ms": {
+          "median": 551.143084,
+          "mad": 1.7745409999999993
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-32-high-grinding",
+      "security_target": "BQ96-32",
+      "optimization_goal": "high-grinding",
+      "manifest_digest": "d2cc53dd4c31772e2805a625832c5db4cb3498e2f2cfed2cae1f3cfff0b0fc8a",
+      "recorded_at": "2026-08-23T22:20:46.697774Z",
+      "report_sha256": "363f5cc9b75ddf1da3f5af4b22cea978cbd9fcb15b7990096b58383a33cbbf07",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1021.53475,
+          "mad": 5.710417000000007
+        },
+        "key_generation_ms": {
+          "median": 987.970959,
+          "mad": 5.636458999999945
+        },
+        "message_signing_ms": {
+          "median": 273.931959,
+          "mad": 0.9477909999999952
+        },
+        "issuance_proving_ms": {
+          "median": 217.711458,
+          "mad": 8.565751000000006
+        },
+        "issuance_verification_ms": {
+          "median": 112.375208,
+          "mad": 0.1454169999999948
+        },
+        "showing_proving_ms": {
+          "median": 706.430125,
+          "mad": 15.304583999999977
+        },
+        "showing_verification_ms": {
+          "median": 87.256542,
+          "mad": 0.10558399999999324
+        },
+        "allocated_bytes": {
+          "median": 3559282728,
+          "mad": 6538496
+        },
+        "allocations": {
+          "median": 105052588,
+          "mad": 80856
+        },
+        "peak_rss_bytes": {
+          "median": 234291200,
+          "mad": 344064
+        },
+        "issuance_proof_bytes": {
+          "median": 15219,
+          "mad": 21
+        },
+        "presentation_bytes": {
+          "median": 31023,
+          "mad": 62
+        },
+        "showing_proof_bytes": {
+          "median": 30990,
+          "mad": 62
+        },
+        "proving_total_ms": {
+          "median": 915.97925,
+          "mad": 7.874208999999951
+        },
+        "lifecycle_total_ms": {
+          "median": 1117.148291,
+          "mad": 9.435958000000028
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-96-size",
+      "security_target": "BQ96-96",
+      "optimization_goal": "size",
+      "manifest_digest": "b449ff81bb363b5701fafb895615c9c2e1d34b74c85ffb22dbe4a5a3f782888d",
+      "recorded_at": "2026-08-23T22:21:10.801853Z",
+      "report_sha256": "fcaa97904bb189ba2239939a75abb5588cf05191f1b218fdf55bca0c28c88cb4",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1266.232083,
+          "mad": 225.15991799999983
+        },
+        "key_generation_ms": {
+          "median": 1232.801041,
+          "mad": 226.3631680000001
+        },
+        "message_signing_ms": {
+          "median": 276.459416,
+          "mad": 0.7704989999999725
+        },
+        "issuance_proving_ms": {
+          "median": 232.340791,
+          "mad": 0.9284590000000037
+        },
+        "issuance_verification_ms": {
+          "median": 183.076916,
+          "mad": 0.3677509999999984
+        },
+        "showing_proving_ms": {
+          "median": 890.273542,
+          "mad": 4.626708000000008
+        },
+        "showing_verification_ms": {
+          "median": 102.717917,
+          "mad": 0.21333300000000577
+        },
+        "allocated_bytes": {
+          "median": 4048238968,
+          "mad": 346922000
+        },
+        "allocations": {
+          "median": 121806902,
+          "mad": 16707326
+        },
+        "peak_rss_bytes": {
+          "median": 316243968,
+          "mad": 458752
+        },
+        "issuance_proof_bytes": {
+          "median": 28542,
+          "mad": 111
+        },
+        "presentation_bytes": {
+          "median": 53790,
+          "mad": 37
+        },
+        "showing_proof_bytes": {
+          "median": 53757,
+          "mad": 37
+        },
+        "proving_total_ms": {
+          "median": 1126.595334,
+          "mad": 5.525959000000057
+        },
+        "lifecycle_total_ms": {
+          "median": 1411.872666,
+          "mad": 5.008458000000019
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-96-balanced",
+      "security_target": "BQ96-96",
+      "optimization_goal": "balanced",
+      "manifest_digest": "a1cd2631c373cac1c4f067baab6c27489fbad4bab84b3b1d3505704dfa0e7021",
+      "recorded_at": "2026-08-23T22:21:38.476864Z",
+      "report_sha256": "2896e4fbe59d883e02bc16c09d5a2ffbd63c56327abed36d6d29e5af2fd00e17",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1249.0891669999999,
+          "mad": 20.259209000000055
+        },
+        "key_generation_ms": {
+          "median": 1214.671708,
+          "mad": 20.39691700000003
+        },
+        "message_signing_ms": {
+          "median": 280.289042,
+          "mad": 0.9279169999999795
+        },
+        "issuance_proving_ms": {
+          "median": 101.120667,
+          "mad": 0.8895009999999957
+        },
+        "issuance_verification_ms": {
+          "median": 183.46775,
+          "mad": 0.750124999999997
+        },
+        "showing_proving_ms": {
+          "median": 458.722834,
+          "mad": 1.2095820000000117
+        },
+        "showing_verification_ms": {
+          "median": 104.552375,
+          "mad": 1.1027079999999927
+        },
+        "allocated_bytes": {
+          "median": 3720388688,
+          "mad": 20968248
+        },
+        "allocations": {
+          "median": 121681334,
+          "mad": 269387
+        },
+        "peak_rss_bytes": {
+          "median": 181207040,
+          "mad": 2637824
+        },
+        "issuance_proof_bytes": {
+          "median": 29391,
+          "mad": 112
+        },
+        "presentation_bytes": {
+          "median": 55441,
+          "mad": 74
+        },
+        "showing_proof_bytes": {
+          "median": 55408,
+          "mad": 74
+        },
+        "proving_total_ms": {
+          "median": 560.163582,
+          "mad": 0.95116500000006
+        },
+        "lifecycle_total_ms": {
+          "median": 846.967626,
+          "mad": 1.0712500000000773
+        }
+      }
+    },
+    {
+      "profile_id": "bq96-96-speed",
+      "security_target": "BQ96-96",
+      "optimization_goal": "speed",
+      "manifest_digest": "ca0359075cb694bc2e7ad113cc726549e8b7fd1d097bcc85760f68f3ce1e3c46",
+      "recorded_at": "2026-08-23T22:22:01.21214Z",
+      "report_sha256": "1c211b41e546df1b54af81ce59dae7e722c67ef38215f0d302602334076332e0",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1270.779791,
+          "mad": 10.836334000000079
+        },
+        "key_generation_ms": {
+          "median": 1237.527083,
+          "mad": 10.37412500000005
+        },
+        "message_signing_ms": {
+          "median": 282.879334,
+          "mad": 1.7718339999999557
+        },
+        "issuance_proving_ms": {
+          "median": 62.831542,
+          "mad": 0.6442499999999995
+        },
+        "issuance_verification_ms": {
+          "median": 183.149834,
+          "mad": 0.399626000000012
+        },
+        "showing_proving_ms": {
+          "median": 317.004583,
+          "mad": 2.592249000000038
+        },
+        "showing_verification_ms": {
+          "median": 106.656208,
+          "mad": 0.8241669999999885
+        },
+        "allocated_bytes": {
+          "median": 3620672768,
+          "mad": 11521984
+        },
+        "allocations": {
+          "median": 121789482,
+          "mad": 132434
+        },
+        "peak_rss_bytes": {
+          "median": 119521280,
+          "mad": 5980160
+        },
+        "issuance_proof_bytes": {
+          "median": 31253,
+          "mad": 38
+        },
+        "presentation_bytes": {
+          "median": 59205,
+          "mad": 37
+        },
+        "showing_proof_bytes": {
+          "median": 59172,
+          "mad": 37
+        },
+        "proving_total_ms": {
+          "median": 378.774208,
+          "mad": 1.088374999999985
+        },
+        "lifecycle_total_ms": {
+          "median": 668.8899989999999,
+          "mad": 2.2612479999999096
+        }
+      }
+    },
+    {
+      "profile_id": "wf128-size",
+      "security_target": "WF128",
+      "optimization_goal": "size",
+      "manifest_digest": "079ec603295fa97346d05dc089df71921e03c117f30ba875139d5320e269c14a",
+      "recorded_at": "2026-08-23T22:22:23.871678Z",
+      "report_sha256": "e89ca2297ba4f4c4ae6bd4aca841f7cacce6184521f0989e8d4a00be5536949a",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1026.424459,
+          "mad": 7.656834000000117
+        },
+        "key_generation_ms": {
+          "median": 991.824583,
+          "mad": 6.783582999999908
+        },
+        "message_signing_ms": {
+          "median": 274.652958,
+          "mad": 0.33612499999998136
+        },
+        "issuance_proving_ms": {
+          "median": 249.801583,
+          "mad": 0.3439999999999941
+        },
+        "issuance_verification_ms": {
+          "median": 130.492916,
+          "mad": 0.1287499999999966
+        },
+        "showing_proving_ms": {
+          "median": 918.013542,
+          "mad": 1.8020420000000286
+        },
+        "showing_verification_ms": {
+          "median": 90.25475,
+          "mad": 0.39237500000000125
+        },
+        "allocated_bytes": {
+          "median": 3739473960,
+          "mad": 8040392
+        },
+        "allocations": {
+          "median": 105020873,
+          "mad": 105585
+        },
+        "peak_rss_bytes": {
+          "median": 328204288,
+          "mad": 966656
+        },
+        "issuance_proof_bytes": {
+          "median": 18072,
+          "mad": 64
+        },
+        "presentation_bytes": {
+          "median": 35310,
+          "mad": 32
+        },
+        "showing_proof_bytes": {
+          "median": 35269,
+          "mad": 32
+        },
+        "proving_total_ms": {
+          "median": 1167.38325,
+          "mad": 4.121082999999999
+        },
+        "lifecycle_total_ms": {
+          "median": 1388.0335,
+          "mad": 5.475957999999991
+        }
+      }
+    },
+    {
+      "profile_id": "wf128-balanced",
+      "security_target": "WF128",
+      "optimization_goal": "balanced",
+      "manifest_digest": "8818d6eefb9eed1bfbc398f41d4f4848655c1935ae93c2177d14f3bb1e5ea180",
+      "recorded_at": "2026-08-23T22:22:50.907887Z",
+      "report_sha256": "f4897409059ac6663ff54697ebc85a052c3fefb7ef622e72eabbcf0c4d28967e",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1261.878625,
+          "mad": 239.11374999999998
+        },
+        "key_generation_ms": {
+          "median": 1227.673125,
+          "mad": 238.79087500000003
+        },
+        "message_signing_ms": {
+          "median": 281.846542,
+          "mad": 0.9130420000000186
+        },
+        "issuance_proving_ms": {
+          "median": 70.102708,
+          "mad": 0.8689160000000129
+        },
+        "issuance_verification_ms": {
+          "median": 129.028167,
+          "mad": 0.2076669999999865
+        },
+        "showing_proving_ms": {
+          "median": 461.928958,
+          "mad": 1.140625
+        },
+        "showing_verification_ms": {
+          "median": 90.813041,
+          "mad": 0.15620900000000404
+        },
+        "allocated_bytes": {
+          "median": 3721612240,
+          "mad": 350666328
+        },
+        "allocations": {
+          "median": 121686075,
+          "mad": 16769592
+        },
+        "peak_rss_bytes": {
+          "median": 199294976,
+          "mad": 5554176
+        },
+        "issuance_proof_bytes": {
+          "median": 18643,
+          "mad": 64
+        },
+        "presentation_bytes": {
+          "median": 36326,
+          "mad": 33
+        },
+        "showing_proof_bytes": {
+          "median": 36285,
+          "mad": 33
+        },
+        "proving_total_ms": {
+          "median": 532.109792,
+          "mad": 2.2926669999999376
+        },
+        "lifecycle_total_ms": {
+          "median": 753.0422070000001,
+          "mad": 0.9885400000000573
+        }
+      }
+    },
+    {
+      "profile_id": "wf128-speed",
+      "security_target": "WF128",
+      "optimization_goal": "speed",
+      "manifest_digest": "cd898781c6ca63e27f407bf1e0eece57fa6c9b309869880a263e455ecbf09d0b",
+      "recorded_at": "2026-08-23T22:23:13.991301Z",
+      "report_sha256": "b4033a1f2d742ba7144423fdd6102715f14c5cea02ddb271814d4efb2293a0cd",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1497.037542,
+          "mad": 458.749376
+        },
+        "key_generation_ms": {
+          "median": 1464.207041,
+          "mad": 460.3767499999999
+        },
+        "message_signing_ms": {
+          "median": 284.615542,
+          "mad": 1.5372500000000286
+        },
+        "issuance_proving_ms": {
+          "median": 45.034709,
+          "mad": 0.4470839999999967
+        },
+        "issuance_verification_ms": {
+          "median": 129.719916,
+          "mad": 0.43500099999999975
+        },
+        "showing_proving_ms": {
+          "median": 284.1135,
+          "mad": 1.614040999999986
+        },
+        "showing_verification_ms": {
+          "median": 92.240959,
+          "mad": 0.4661260000000027
+        },
+        "allocated_bytes": {
+          "median": 3954091728,
+          "mad": 668507944
+        },
+        "allocations": {
+          "median": 138384251,
+          "mad": 33109078
+        },
+        "peak_rss_bytes": {
+          "median": 122667008,
+          "mad": 4194304
+        },
+        "issuance_proof_bytes": {
+          "median": 19699,
+          "mad": 192
+        },
+        "presentation_bytes": {
+          "median": 38604,
+          "mad": 95
+        },
+        "showing_proof_bytes": {
+          "median": 38563,
+          "mad": 95
+        },
+        "proving_total_ms": {
+          "median": 329.68008299999997,
+          "mad": 1.2092069999999353
+        },
+        "lifecycle_total_ms": {
+          "median": 551.640958,
+          "mad": 1.2782499999998436
+        }
+      }
+    },
+    {
+      "profile_id": "wf128-high-grinding",
+      "security_target": "WF128",
+      "optimization_goal": "high-grinding",
+      "manifest_digest": "28ec7b651060f5942a94a4806c1c92b21974dcedd47445790993259b4715e415",
+      "recorded_at": "2026-08-23T22:23:36.929048Z",
+      "report_sha256": "d5b8954a6f100ade81727ad059ae18c022e0e4b406080452dde3529cd0a1c2cb",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1038.526,
+          "mad": 17.74579200000005
+        },
+        "key_generation_ms": {
+          "median": 997.178458,
+          "mad": 8.784250000000043
+        },
+        "message_signing_ms": {
+          "median": 276.173959,
+          "mad": 1.7362909999999943
+        },
+        "issuance_proving_ms": {
+          "median": 221.517333,
+          "mad": 6.152625999999998
+        },
+        "issuance_verification_ms": {
+          "median": 112.284083,
+          "mad": 0.12745900000000177
+        },
+        "showing_proving_ms": {
+          "median": 724.248042,
+          "mad": 7.989417000000003
+        },
+        "showing_verification_ms": {
+          "median": 87.7065,
+          "mad": 0.13979199999999992
+        },
+        "allocated_bytes": {
+          "median": 3601653312,
+          "mad": 18261232
+        },
+        "allocations": {
+          "median": 105242402,
+          "mad": 230771
+        },
+        "peak_rss_bytes": {
+          "median": 263045120,
+          "mad": 327680
+        },
+        "issuance_proof_bytes": {
+          "median": 16594,
+          "mad": 32
+        },
+        "presentation_bytes": {
+          "median": 32439,
+          "mad": 32
+        },
+        "showing_proof_bytes": {
+          "median": 32398,
+          "mad": 32
+        },
+        "proving_total_ms": {
+          "median": 938.114251,
+          "mad": 6.1645849999998745
+        },
+        "lifecycle_total_ms": {
+          "median": 1138.498126,
+          "mad": 5.8676259999997455
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-64-size",
+      "security_target": "BQ128-64",
+      "optimization_goal": "size",
+      "manifest_digest": "e1a7a3f85eaf089e523695d432c60a7c3750e3a414108c8444dac91abfb19e26",
+      "recorded_at": "2026-08-23T22:24:01.695271Z",
+      "report_sha256": "01ba042628f655f196bf90d8fb9859f334e98f9116205543f4bc630a1dce224a",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1023.960583,
+          "mad": 4.821042000000034
+        },
+        "key_generation_ms": {
+          "median": 990.397458,
+          "mad": 4.355666999999926
+        },
+        "message_signing_ms": {
+          "median": 275.737125,
+          "mad": 1.2144999999999868
+        },
+        "issuance_proving_ms": {
+          "median": 235.292459,
+          "mad": 1.1907489999999825
+        },
+        "issuance_verification_ms": {
+          "median": 182.329958,
+          "mad": 1.061125000000004
+        },
+        "showing_proving_ms": {
+          "median": 897.292834,
+          "mad": 4.808124000000021
+        },
+        "showing_verification_ms": {
+          "median": 103.51225,
+          "mad": 0.37145900000000154
+        },
+        "allocated_bytes": {
+          "median": 3688919728,
+          "mad": 4179688
+        },
+        "allocations": {
+          "median": 105083611,
+          "mad": 66198
+        },
+        "peak_rss_bytes": {
+          "median": 302202880,
+          "mad": 376832
+        },
+        "issuance_proof_bytes": {
+          "median": 27857,
+          "mad": 164
+        },
+        "presentation_bytes": {
+          "median": 52936,
+          "mad": 132
+        },
+        "showing_proof_bytes": {
+          "median": 52895,
+          "mad": 132
+        },
+        "proving_total_ms": {
+          "median": 1133.574042,
+          "mad": 3.8193750000000364
+        },
+        "lifecycle_total_ms": {
+          "median": 1418.993251,
+          "mad": 4.251708999999892
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-64-balanced",
+      "security_target": "BQ128-64",
+      "optimization_goal": "balanced",
+      "manifest_digest": "0897f916e6531301dde5259f796d46de26014e9e545d7412b185f00532c4314c",
+      "recorded_at": "2026-08-23T22:24:28.321741Z",
+      "report_sha256": "84c84de1a6abb3d42468722162e8b84738170665f6c89fa2d00f65aed4bebbb4",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1027.756875,
+          "mad": 8.663917000000083
+        },
+        "key_generation_ms": {
+          "median": 993.985958,
+          "mad": 10.528373999999985
+        },
+        "message_signing_ms": {
+          "median": 278.408833,
+          "mad": 1.055374000000029
+        },
+        "issuance_proving_ms": {
+          "median": 100.360333,
+          "mad": 0.5685420000000079
+        },
+        "issuance_verification_ms": {
+          "median": 183.040041,
+          "mad": 0.20370900000000347
+        },
+        "showing_proving_ms": {
+          "median": 457.896583,
+          "mad": 1.201041000000032
+        },
+        "showing_verification_ms": {
+          "median": 104.5055,
+          "mad": 0.3854999999999933
+        },
+        "allocated_bytes": {
+          "median": 3385699256,
+          "mad": 9644312
+        },
+        "allocations": {
+          "median": 105140668,
+          "mad": 107501
+        },
+        "peak_rss_bytes": {
+          "median": 179650560,
+          "mad": 6717440
+        },
+        "issuance_proof_bytes": {
+          "median": 28676,
+          "mad": 66
+        },
+        "presentation_bytes": {
+          "median": 54629,
+          "mad": 100
+        },
+        "showing_proof_bytes": {
+          "median": 54588,
+          "mad": 100
+        },
+        "proving_total_ms": {
+          "median": 557.9467910000001,
+          "mad": 1.576249999999959
+        },
+        "lifecycle_total_ms": {
+          "median": 847.111875,
+          "mad": 1.3580819999999676
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-64-speed",
+      "security_target": "BQ128-64",
+      "optimization_goal": "speed",
+      "manifest_digest": "ae83f6673fca2f8bb4efbb67d8e52606009f5365968aa225d622ff533dd00610",
+      "recorded_at": "2026-08-23T22:24:51.274899Z",
+      "report_sha256": "f15b15a608eadd367bbea2281e0e453fde99b53b831c50f317f536f219fbbc5f",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1035.724583,
+          "mad": 10.619001000000026
+        },
+        "key_generation_ms": {
+          "median": 1001.79025,
+          "mad": 9.785583999999972
+        },
+        "message_signing_ms": {
+          "median": 283.4115,
+          "mad": 2.9483749999999986
+        },
+        "issuance_proving_ms": {
+          "median": 65.111333,
+          "mad": 0.5619580000000042
+        },
+        "issuance_verification_ms": {
+          "median": 184.277792,
+          "mad": 0.8932499999999948
+        },
+        "showing_proving_ms": {
+          "median": 328.461458,
+          "mad": 2.5736249999999927
+        },
+        "showing_verification_ms": {
+          "median": 106.401667,
+          "mad": 0.17020800000000236
+        },
+        "allocated_bytes": {
+          "median": 3292148632,
+          "mad": 9117440
+        },
+        "allocations": {
+          "median": 105124802,
+          "mad": 144446
+        },
+        "peak_rss_bytes": {
+          "median": 126500864,
+          "mad": 16367616
+        },
+        "issuance_proof_bytes": {
+          "median": 30038,
+          "mad": 198
+        },
+        "presentation_bytes": {
+          "median": 57811,
+          "mad": 133
+        },
+        "showing_proof_bytes": {
+          "median": 57770,
+          "mad": 133
+        },
+        "proving_total_ms": {
+          "median": 392.86525,
+          "mad": 3.610666999999978
+        },
+        "lifecycle_total_ms": {
+          "median": 683.2655430000001,
+          "mad": 3.4556649999999536
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-128-size",
+      "security_target": "BQ128-128",
+      "optimization_goal": "size",
+      "manifest_digest": "1b4a84068c052e051ce693e42893e92cc0113fb2774b5a666a97d5f3bf170275",
+      "recorded_at": "2026-08-23T22:25:12.883031Z",
+      "report_sha256": "8bc4ee1232d3bc81f034699bed6fc1694346f3fe4f885504353fdf284db623ba",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1036.887792,
+          "mad": 14.687833000000069
+        },
+        "key_generation_ms": {
+          "median": 1003.9945,
+          "mad": 16.32766700000002
+        },
+        "message_signing_ms": {
+          "median": 274.8745,
+          "mad": 1.140375000000006
+        },
+        "issuance_proving_ms": {
+          "median": 383.131833,
+          "mad": 2.4865420000000427
+        },
+        "issuance_verification_ms": {
+          "median": 242.399125,
+          "mad": 0.8225840000000062
+        },
+        "showing_proving_ms": {
+          "median": 930.709167,
+          "mad": 3.3988749999999754
+        },
+        "showing_verification_ms": {
+          "median": 124.303875,
+          "mad": 0.533332999999999
+        },
+        "allocated_bytes": {
+          "median": 3817963728,
+          "mad": 28556296
+        },
+        "allocations": {
+          "median": 105439451,
+          "mad": 395155
+        },
+        "peak_rss_bytes": {
+          "median": 382435328,
+          "mad": 360448
+        },
+        "issuance_proof_bytes": {
+          "median": 41863,
+          "mad": 147
+        },
+        "presentation_bytes": {
+          "median": 75609,
+          "mad": 147
+        },
+        "showing_proof_bytes": {
+          "median": 75568,
+          "mad": 147
+        },
+        "proving_total_ms": {
+          "median": 1313.053833,
+          "mad": 2.6117079999999078
+        },
+        "lifecycle_total_ms": {
+          "median": 1681.1015,
+          "mad": 3.18816599999991
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-128-balanced",
+      "security_target": "BQ128-128",
+      "optimization_goal": "balanced",
+      "manifest_digest": "843e0d7d1e14fc0bbf615970a1ae37e5e328d2ad4401cc4603b7fd9497c2f174",
+      "recorded_at": "2026-08-23T22:25:42.531886Z",
+      "report_sha256": "eeee74b982454ccece9542cf3e560f851e81f77ad78352f5a97c73bbbbfdb042",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1268.039,
+          "mad": 235.55658300000005
+        },
+        "key_generation_ms": {
+          "median": 1233.102375,
+          "mad": 237.30220899999995
+        },
+        "message_signing_ms": {
+          "median": 277.27975,
+          "mad": 1.173166999999978
+        },
+        "issuance_proving_ms": {
+          "median": 179.151584,
+          "mad": 0.38049999999998363
+        },
+        "issuance_verification_ms": {
+          "median": 239.514041,
+          "mad": 1.2299989999999923
+        },
+        "showing_proving_ms": {
+          "median": 569.301084,
+          "mad": 2.8865410000000793
+        },
+        "showing_verification_ms": {
+          "median": 126.562459,
+          "mad": 0.9928740000000005
+        },
+        "allocated_bytes": {
+          "median": 3846182760,
+          "mad": 352311504
+        },
+        "allocations": {
+          "median": 122011048,
+          "mad": 16776164
+        },
+        "peak_rss_bytes": {
+          "median": 213385216,
+          "mad": 1343488
+        },
+        "issuance_proof_bytes": {
+          "median": 43141,
+          "mad": 293
+        },
+        "presentation_bytes": {
+          "median": 77729,
+          "mad": 147
+        },
+        "showing_proof_bytes": {
+          "median": 77688,
+          "mad": 147
+        },
+        "proving_total_ms": {
+          "median": 747.790709,
+          "mad": 3.0695839999999635
+        },
+        "lifecycle_total_ms": {
+          "median": 1112.71325,
+          "mad": 3.7639580000000024
+        }
+      }
+    },
+    {
+      "profile_id": "bq128-128-speed",
+      "security_target": "BQ128-128",
+      "optimization_goal": "speed",
+      "manifest_digest": "264a654f0ce172d47c73772624c8498d1851a243ef89ad052faadad1d5372b1f",
+      "recorded_at": "2026-08-23T22:26:08.978674Z",
+      "report_sha256": "967ffb4ceb9357ffe2371f59ec647e242ad0d103432fe4ab62482b0efc963057",
+      "runs": 7,
+      "summary": {
+        "setup_ms": {
+          "median": 1514.786584,
+          "mad": 250.56070899999986
+        },
+        "key_generation_ms": {
+          "median": 1481.22475,
+          "mad": 250.67666700000018
+        },
+        "message_signing_ms": {
+          "median": 281.800542,
+          "mad": 1.640833999999984
+        },
+        "issuance_proving_ms": {
+          "median": 93.121583,
+          "mad": 0.3516249999999985
+        },
+        "issuance_verification_ms": {
+          "median": 240.16825,
+          "mad": 0.8770419999999888
+        },
+        "showing_proving_ms": {
+          "median": 374.641458,
+          "mad": 2.053541999999993
+        },
+        "showing_verification_ms": {
+          "median": 126.602333,
+          "mad": 0.4122079999999926
+        },
+        "allocated_bytes": {
+          "median": 4017441224,
+          "mad": 365488488
+        },
+        "allocations": {
+          "median": 138663023,
+          "mad": 16956938
+        },
+        "peak_rss_bytes": {
+          "median": 130695168,
+          "mad": 8634368
+        },
+        "issuance_proof_bytes": {
+          "median": 45811,
+          "mad": 294
+        },
+        "presentation_bytes": {
+          "median": 83035,
+          "mad": 48
+        },
+        "showing_proof_bytes": {
+          "median": 82994,
+          "mad": 48
+        },
+        "proving_total_ms": {
+          "median": 467.86125,
+          "mad": 2.568667000000005
+        },
+        "lifecycle_total_ms": {
+          "median": 833.0546659999999,
+          "mad": 2.211623999999915
+        }
+      }
+    }
+  ]
+}
