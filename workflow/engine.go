@@ -355,6 +355,7 @@ func (e *Engine) ProveIssuance(ctx context.Context, request ProveRequest) (Proof
 type SignRequest struct {
 	ProfileID credential.ProfileID
 	Workspace string
+	Workers   int
 }
 
 // SignIssuance verifies the pre-sign proof and creates the issuer response.
@@ -373,6 +374,10 @@ func (e *Engine) SignIssuance(ctx context.Context, request SignRequest) (Artifac
 	if err := requireAvailableOutputs(workspace.Response, workspace.NTRUSignature, workspace.VerifierKey); err != nil {
 		return ArtifactResult{}, usageFailure(err)
 	}
+	policy, err := e.executionForWorkers(request.Workers)
+	if err != nil {
+		return ArtifactResult{}, err
+	}
 	start := time.Now()
 	paths := signverify.SignPaths{ParamsPath: workspace.NTRUParams, PublicKeyPath: workspace.NTRUPublic, PrivatePath: workspace.NTRUPrivate, SignaturePath: workspace.NTRUSignature}
 	random, err := entropyReader(e.entropy, "workflow.issuer-signature")
@@ -381,7 +386,7 @@ func (e *Engine) SignIssuance(ctx context.Context, request SignRequest) (Artifac
 	}
 	var proofVerification time.Duration
 	var messageSigning time.Duration
-	if err := issuerVerifySign(ctx, workspace.CommitRequest, workspace.Submission, workspace.Response, paths, workspace.VerifierKey, random, &proofVerification, &messageSigning); err != nil {
+	if err := issuerVerifySign(ctx, workspace.CommitRequest, workspace.Submission, workspace.Response, paths, workspace.VerifierKey, policy, random, &proofVerification, &messageSigning); err != nil {
 		return ArtifactResult{}, internalFailure(err)
 	}
 	result := artifactResult(profile.ID, start, map[string]string{"response": workspace.Response, "signature": workspace.NTRUSignature, "verifier_key": workspace.VerifierKey})

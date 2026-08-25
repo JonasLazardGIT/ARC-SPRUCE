@@ -16,7 +16,7 @@ import (
 	"arc-spruce.invalid/artifact/piop"
 )
 
-func issuerVerifySign(ctx context.Context, commitRequestPath, submissionPath, responsePath string, ntruPaths signverify.SignPaths, verifierKeyOut string, random io.Reader, verificationDuration, messageSigningDuration *time.Duration) error {
+func issuerVerifySign(ctx context.Context, commitRequestPath, submissionPath, responsePath string, ntruPaths signverify.SignPaths, verifierKeyOut string, execution piop.ExecutionPolicy, random io.Reader, verificationDuration, messageSigningDuration *time.Duration) error {
 	if responsePath == "" || ntruPaths.SignaturePath == "" || verifierKeyOut == "" {
 		return fmt.Errorf("issuer response, NTRU signature, and verifier-key outputs are required")
 	}
@@ -59,6 +59,10 @@ func issuerVerifySign(ctx context.Context, commitRequestPath, submissionPath, re
 	rt, err := loadIssuanceRuntime(req.CredentialPublicPath, prfPath)
 	if err != nil {
 		return artifactFailure(err)
+	}
+	rt.opts, err = rt.opts.WithExecution(piop.ProofExecution{Policy: execution})
+	if err != nil {
+		return fmt.Errorf("configure issuance verification execution: %w", err)
 	}
 	if err := validatePersistedOmega("issuance request", req.Omega, rt.omega); err != nil {
 		return artifactFailure(err)

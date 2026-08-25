@@ -129,7 +129,7 @@ func verifyCredentialProof(proof *Proof, pub publicInputs, opts proofConfig, pre
 		}
 		eval = cfgPre.CoreEvaluator()
 		if proof.Theta > 1 && K != nil {
-			relation, err := cfgPre.SemanticKRelation(K)
+			relation, err := cfgPre.SemanticKRelation(K, opts.ExecutionPolicy)
 			if err != nil {
 				return false, err
 			}

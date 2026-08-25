@@ -49,6 +49,12 @@ func TestFixedEntropyProtocolIdentityBQ96Q32Size(t *testing.T) {
 		if runErr != nil {
 			t.Fatalf("%s lifecycle: %v", label, runErr)
 		}
+		if result.Issuance.Status != "pass" || result.Showing.Status != "pass" ||
+			!result.Security.TamperRejected || !result.Security.ReplayRejected {
+			t.Fatalf("%s lifecycle was not fully accepted: issuance=%s showing=%s tamper_rejected=%v replay_rejected=%v",
+				label, result.Issuance.Status, result.Showing.Status,
+				result.Security.TamperRejected, result.Security.ReplayRejected)
+		}
 		return captureFixedEntropyLifecycle(t, result)
 	}
 
@@ -56,7 +62,7 @@ func TestFixedEntropyProtocolIdentityBQ96Q32Size(t *testing.T) {
 	if err := os.RemoveAll(workspace); err != nil {
 		t.Fatalf("remove one-worker artifacts: %v", err)
 	}
-	parallel := run("parallel", 4)
+	parallel := run("parallel-15", 15)
 	compareFixedEntropyLifecycles(t, oneWorker, parallel)
 	if parallel.identity != fixedEntropyBQ96Q32SizeIdentity {
 		t.Fatalf("fixed-entropy protocol identity=%s want %s components=%v",

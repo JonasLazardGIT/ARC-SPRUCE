@@ -123,7 +123,7 @@ func (e *Engine) RunProfile(ctx context.Context, request RunProfileRequest) (Run
 	if err != nil {
 		return RunProfileResult{}, err
 	}
-	signed, err := runEngine.SignIssuance(ctx, SignRequest{ProfileID: profile.ID, Workspace: paths.Root})
+	signed, err := runEngine.SignIssuance(ctx, SignRequest{ProfileID: profile.ID, Workspace: paths.Root, Workers: request.Workers})
 	if err != nil {
 		return RunProfileResult{}, err
 	}
