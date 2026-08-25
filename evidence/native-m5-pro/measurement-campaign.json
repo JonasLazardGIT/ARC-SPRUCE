@@ -1,14 +1,14 @@
 {
   "schema": "spruce.measurement-campaign",
-  "campaign_id": "publication-native-leaf-m5-pro-a9f8754",
-  "started_at": "2026-08-23T22:19:37.232432Z",
-  "completed_at": "2026-08-23T22:26:34.525837Z",
+  "campaign_id": "publication-native-leaf-m5-pro-2dc8b76",
+  "started_at": "2026-08-25T23:05:12.686725Z",
+  "completed_at": "2026-08-25T23:11:53.211761Z",
   "source": {
-    "commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
-    "digest": "6af571a6e2015fcff7b057612090fd835f23e31858f43c126855a85f041028cd",
+    "commit": "2dc8b76cad1468ea5f8f2c5fcd4e92f070aff97d",
+    "digest": "bfedc126c61c93bf806562d61c723bf38c61dd1891791c7341ec2c90b7229dab",
     "git_modified": false
   },
-  "build_digest": "7aa3ec279dfc5b7443f66df4f70b5f8e768c9d6a2428268063bf035b3282d339",
+  "build_digest": "2342f694fbdb692477d32adea9ded191b362c0463375585f4514a54b40cecadb",
   "machine": {
     "digest": "e0722b98f0a3911473719bd6af4f05b6dea1c26d51c504f4bf9a216ae63bc733",
     "description": "darwin/arm64 · 15 CPUs · GOMAXPROCS=15"
@@ -27,18 +27,18 @@
     {
       "profile_id": "bq96-32-size",
       "manifest_digest": "4da7176ffe1628774741a7d58b0fb326616f0072ff89c5c91e4e1b4b4a5e6b25",
-      "report_sha256": "b1ada56bd38c45eaa1221173f5d12439a87d11acaecc428f9aba4ddfa0d50774",
-      "started_at": "2026-08-23T22:19:37.261510Z",
-      "completed_at": "2026-08-23T22:20:03.663028Z",
+      "report_sha256": "2476f21d1440cca57401406860c86979608eb9789ca617bddfbbfa8756646a20",
+      "started_at": "2026-08-25T23:05:12.714786Z",
+      "completed_at": "2026-08-25T23:05:37.592382Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:19:37.261469Z",
+        "recorded_at": "2026-08-25T23:05:12.714752Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:20:03.691820Z",
+        "recorded_at": "2026-08-25T23:05:37.620987Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -48,18 +48,18 @@
     {
       "profile_id": "bq96-32-balanced",
       "manifest_digest": "3c2525907556c18edd8e2daaad41294d710827f9de2e39839a338583bcb8eab9",
-      "report_sha256": "dfd4975cd9694a8e250e69f306de0f6613cb28ff44e625279597ce6eca3d6c94",
-      "started_at": "2026-08-23T22:20:03.734356Z",
-      "completed_at": "2026-08-23T22:20:25.270274Z",
+      "report_sha256": "d3deb6ed8f272133d17ebfce3699d8cf8e8e2f2fe2a6921843081d28f338eebf",
+      "started_at": "2026-08-25T23:05:37.676690Z",
+      "completed_at": "2026-08-25T23:05:58.820167Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:20:03.734310Z",
+        "recorded_at": "2026-08-25T23:05:37.676663Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:20:25.299862Z",
+        "recorded_at": "2026-08-25T23:05:58.848005Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -69,18 +69,18 @@
     {
       "profile_id": "bq96-32-speed",
       "manifest_digest": "d833937082d96e1cbbc7885f7f675ae8f48effdd00e69b927e252ec7c6b94b22",
-      "report_sha256": "48c4501a37f48a5c6f2bba57cc7f7b7f564604694c2413f57525cf813f4b628f",
-      "started_at": "2026-08-23T22:20:25.342622Z",
-      "completed_at": "2026-08-23T22:20:46.608174Z",
+      "report_sha256": "b7e18d8470c97175b5ee94db9564dd5f16fbe9d5efd3e1be0a9fc7572338ac29",
+      "started_at": "2026-08-25T23:05:58.890584Z",
+      "completed_at": "2026-08-25T23:06:18.994068Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:20:25.342581Z",
+        "recorded_at": "2026-08-25T23:05:58.890553Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:20:46.637361Z",
+        "recorded_at": "2026-08-25T23:06:19.022221Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -90,18 +90,18 @@
     {
       "profile_id": "bq96-32-high-grinding",
       "manifest_digest": "d2cc53dd4c31772e2805a625832c5db4cb3498e2f2cfed2cae1f3cfff0b0fc8a",
-      "report_sha256": "363f5cc9b75ddf1da3f5af4b22cea978cbd9fcb15b7990096b58383a33cbbf07",
-      "started_at": "2026-08-23T22:20:46.680014Z",
-      "completed_at": "2026-08-23T22:21:10.715342Z",
+      "report_sha256": "bcaf880aa9c902d9111393a0d81fa1e36904933aa49ad39c924d3b1ce16df537",
+      "started_at": "2026-08-25T23:06:19.060582Z",
+      "completed_at": "2026-08-25T23:06:42.838477Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:20:46.679971Z",
+        "recorded_at": "2026-08-25T23:06:19.060549Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:21:10.743085Z",
+        "recorded_at": "2026-08-25T23:06:42.866677Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -111,18 +111,18 @@
     {
       "profile_id": "bq96-96-size",
       "manifest_digest": "b449ff81bb363b5701fafb895615c9c2e1d34b74c85ffb22dbe4a5a3f782888d",
-      "report_sha256": "fcaa97904bb189ba2239939a75abb5588cf05191f1b218fdf55bca0c28c88cb4",
-      "started_at": "2026-08-23T22:21:10.783710Z",
-      "completed_at": "2026-08-23T22:21:38.386267Z",
+      "report_sha256": "032b4c1f18a96f8b8cc7e19b645b14889a7347cb0e5e7d218d7a7d776f68ceed",
+      "started_at": "2026-08-25T23:06:42.908037Z",
+      "completed_at": "2026-08-25T23:07:08.273547Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:21:10.783664Z",
+        "recorded_at": "2026-08-25T23:06:42.908008Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:21:38.414634Z",
+        "recorded_at": "2026-08-25T23:07:08.301718Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -132,18 +132,18 @@
     {
       "profile_id": "bq96-96-balanced",
       "manifest_digest": "a1cd2631c373cac1c4f067baab6c27489fbad4bab84b3b1d3505704dfa0e7021",
-      "report_sha256": "2896e4fbe59d883e02bc16c09d5a2ffbd63c56327abed36d6d29e5af2fd00e17",
-      "started_at": "2026-08-23T22:21:38.458522Z",
-      "completed_at": "2026-08-23T22:22:01.122567Z",
+      "report_sha256": "7d338b04fad66de5547abd4cd7972a47bc44d69d719a9a72b559d54a26fc0e60",
+      "started_at": "2026-08-25T23:07:08.346627Z",
+      "completed_at": "2026-08-25T23:07:30.290440Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:21:38.458476Z",
+        "recorded_at": "2026-08-25T23:07:08.346598Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:22:01.150349Z",
+        "recorded_at": "2026-08-25T23:07:30.319586Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -153,18 +153,18 @@
     {
       "profile_id": "bq96-96-speed",
       "manifest_digest": "ca0359075cb694bc2e7ad113cc726549e8b7fd1d097bcc85760f68f3ce1e3c46",
-      "report_sha256": "1c211b41e546df1b54af81ce59dae7e722c67ef38215f0d302602334076332e0",
-      "started_at": "2026-08-23T22:22:01.193208Z",
-      "completed_at": "2026-08-23T22:22:23.782135Z",
+      "report_sha256": "52538c1a569267b4c2f3d9a5fa8c504c52620e0e130480e6dcaeae3f72ab5949",
+      "started_at": "2026-08-25T23:07:30.358861Z",
+      "completed_at": "2026-08-25T23:07:51.529512Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:22:01.193164Z",
+        "recorded_at": "2026-08-25T23:07:30.358831Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:22:23.809886Z",
+        "recorded_at": "2026-08-25T23:07:51.556509Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -174,18 +174,18 @@
     {
       "profile_id": "wf128-size",
       "manifest_digest": "079ec603295fa97346d05dc089df71921e03c117f30ba875139d5320e269c14a",
-      "report_sha256": "e89ca2297ba4f4c4ae6bd4aca841f7cacce6184521f0989e8d4a00be5536949a",
-      "started_at": "2026-08-23T22:22:23.853243Z",
-      "completed_at": "2026-08-23T22:22:50.816998Z",
+      "report_sha256": "26479fe325a537a87db9d128f525d49ba76f6ed8a2ecf80d0ea771431bc3a0ac",
+      "started_at": "2026-08-25T23:07:51.599522Z",
+      "completed_at": "2026-08-25T23:08:17.975302Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:22:23.853198Z",
+        "recorded_at": "2026-08-25T23:07:51.599493Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:22:50.847258Z",
+        "recorded_at": "2026-08-25T23:08:18.003699Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -195,18 +195,18 @@
     {
       "profile_id": "wf128-balanced",
       "manifest_digest": "8818d6eefb9eed1bfbc398f41d4f4848655c1935ae93c2177d14f3bb1e5ea180",
-      "report_sha256": "f4897409059ac6663ff54697ebc85a052c3fefb7ef622e72eabbcf0c4d28967e",
-      "started_at": "2026-08-23T22:22:50.890352Z",
-      "completed_at": "2026-08-23T22:23:13.898968Z",
+      "report_sha256": "d1878d441e0c81ca5b77f2c57558ed10ece9a4ec56512f05245d2b833f6c9d77",
+      "started_at": "2026-08-25T23:08:18.047258Z",
+      "completed_at": "2026-08-25T23:08:38.990618Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:22:50.890311Z",
+        "recorded_at": "2026-08-25T23:08:18.047229Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:23:13.927789Z",
+        "recorded_at": "2026-08-25T23:08:39.018997Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -216,18 +216,18 @@
     {
       "profile_id": "wf128-speed",
       "manifest_digest": "cd898781c6ca63e27f407bf1e0eece57fa6c9b309869880a263e455ecbf09d0b",
-      "report_sha256": "b4033a1f2d742ba7144423fdd6102715f14c5cea02ddb271814d4efb2293a0cd",
-      "started_at": "2026-08-23T22:23:13.973203Z",
-      "completed_at": "2026-08-23T22:23:36.840585Z",
+      "report_sha256": "9d7a360f63a781c30a9983f1517a895b0b87ca5163198b24ebf26ff9c4d304c5",
+      "started_at": "2026-08-25T23:08:39.061576Z",
+      "completed_at": "2026-08-25T23:08:58.852827Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:23:13.973157Z",
+        "recorded_at": "2026-08-25T23:08:39.061550Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:23:36.869775Z",
+        "recorded_at": "2026-08-25T23:08:58.880199Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -237,18 +237,18 @@
     {
       "profile_id": "wf128-high-grinding",
       "manifest_digest": "28ec7b651060f5942a94a4806c1c92b21974dcedd47445790993259b4715e415",
-      "report_sha256": "d5b8954a6f100ade81727ad059ae18c022e0e4b406080452dde3529cd0a1c2cb",
-      "started_at": "2026-08-23T22:23:36.911565Z",
-      "completed_at": "2026-08-23T22:24:01.600411Z",
+      "report_sha256": "8d2df8c894f68d02ab2da7dafebb4df2a443c323c5b0a5f48e63b5a78b32955d",
+      "started_at": "2026-08-25T23:08:58.919104Z",
+      "completed_at": "2026-08-25T23:09:23.408304Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:23:36.911523Z",
+        "recorded_at": "2026-08-25T23:08:58.919077Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:24:01.629942Z",
+        "recorded_at": "2026-08-25T23:09:23.440478Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -258,18 +258,18 @@
     {
       "profile_id": "bq128-64-size",
       "manifest_digest": "e1a7a3f85eaf089e523695d432c60a7c3750e3a414108c8444dac91abfb19e26",
-      "report_sha256": "01ba042628f655f196bf90d8fb9859f334e98f9116205543f4bc630a1dce224a",
-      "started_at": "2026-08-23T22:24:01.671933Z",
-      "completed_at": "2026-08-23T22:24:28.231459Z",
+      "report_sha256": "8d51f82e8fb8ec358b772a152d7ba7d76907ba03fd6b1316b030c1145e07df9b",
+      "started_at": "2026-08-25T23:09:23.483856Z",
+      "completed_at": "2026-08-25T23:09:51.256647Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:24:01.671887Z",
+        "recorded_at": "2026-08-25T23:09:23.483827Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:24:28.260480Z",
+        "recorded_at": "2026-08-25T23:09:51.283135Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -279,18 +279,18 @@
     {
       "profile_id": "bq128-64-balanced",
       "manifest_digest": "0897f916e6531301dde5259f796d46de26014e9e545d7412b185f00532c4314c",
-      "report_sha256": "84c84de1a6abb3d42468722162e8b84738170665f6c89fa2d00f65aed4bebbb4",
-      "started_at": "2026-08-23T22:24:28.304732Z",
-      "completed_at": "2026-08-23T22:24:51.186158Z",
+      "report_sha256": "3ac2a6605da298a6a027bdc3ab3d5a3b26e5e0bf7902edaed0bc3cb8655d887d",
+      "started_at": "2026-08-25T23:09:51.324910Z",
+      "completed_at": "2026-08-25T23:10:14.389165Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:24:28.304685Z",
+        "recorded_at": "2026-08-25T23:09:51.324883Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:24:51.214600Z",
+        "recorded_at": "2026-08-25T23:10:14.418304Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -300,18 +300,18 @@
     {
       "profile_id": "bq128-64-speed",
       "manifest_digest": "ae83f6673fca2f8bb4efbb67d8e52606009f5365968aa225d622ff533dd00610",
-      "report_sha256": "f15b15a608eadd367bbea2281e0e453fde99b53b831c50f317f536f219fbbc5f",
-      "started_at": "2026-08-23T22:24:51.257939Z",
-      "completed_at": "2026-08-23T22:25:12.796899Z",
+      "report_sha256": "0b56bd1ef1104ff6ca306fbcb8dd2141e22b9c63956b9f5952a5359d92f678a4",
+      "started_at": "2026-08-25T23:10:14.461550Z",
+      "completed_at": "2026-08-25T23:10:35.543665Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:24:51.257900Z",
+        "recorded_at": "2026-08-25T23:10:14.461525Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:25:12.824886Z",
+        "recorded_at": "2026-08-25T23:10:35.570558Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -321,18 +321,18 @@
     {
       "profile_id": "bq128-128-size",
       "manifest_digest": "1b4a84068c052e051ce693e42893e92cc0113fb2774b5a666a97d5f3bf170275",
-      "report_sha256": "8bc4ee1232d3bc81f034699bed6fc1694346f3fe4f885504353fdf284db623ba",
-      "started_at": "2026-08-23T22:25:12.865802Z",
-      "completed_at": "2026-08-23T22:25:42.438957Z",
+      "report_sha256": "8d1d72fdf24e74797846d8c77f092a985e865a93c170be897ad4080f540fe71a",
+      "started_at": "2026-08-25T23:10:35.612389Z",
+      "completed_at": "2026-08-25T23:11:04.662376Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:25:12.865752Z",
+        "recorded_at": "2026-08-25T23:10:35.612362Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:25:42.468501Z",
+        "recorded_at": "2026-08-25T23:11:04.689072Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -342,18 +342,18 @@
     {
       "profile_id": "bq128-128-balanced",
       "manifest_digest": "843e0d7d1e14fc0bbf615970a1ae37e5e328d2ad4401cc4603b7fd9497c2f174",
-      "report_sha256": "eeee74b982454ccece9542cf3e560f851e81f77ad78352f5a97c73bbbbfdb042",
-      "started_at": "2026-08-23T22:25:42.514166Z",
-      "completed_at": "2026-08-23T22:26:08.888434Z",
+      "report_sha256": "8a35ef27480d9b5269d47b30291f5ddc714c1e2a4c764c844292a7893d99a8cb",
+      "started_at": "2026-08-25T23:11:04.734036Z",
+      "completed_at": "2026-08-25T23:11:29.800035Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:25:42.514102Z",
+        "recorded_at": "2026-08-25T23:11:04.734011Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:26:08.916210Z",
+        "recorded_at": "2026-08-25T23:11:29.829157Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
@@ -363,18 +363,18 @@
     {
       "profile_id": "bq128-128-speed",
       "manifest_digest": "264a654f0ce172d47c73772624c8498d1851a243ef89ad052faadad1d5372b1f",
-      "report_sha256": "967ffb4ceb9357ffe2371f59ec647e242ad0d103432fe4ab62482b0efc963057",
-      "started_at": "2026-08-23T22:26:08.960668Z",
-      "completed_at": "2026-08-23T22:26:34.481745Z",
+      "report_sha256": "352d007446d04543868d0dd0d2c838904e080259fc49cc7e5ed5190fceeeff87",
+      "started_at": "2026-08-25T23:11:29.875564Z",
+      "completed_at": "2026-08-25T23:11:53.162097Z",
       "environment_before": {
-        "recorded_at": "2026-08-23T22:26:08.960630Z",
+        "recorded_at": "2026-08-25T23:11:29.875537Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",
         "quiet_workload": true
       },
       "environment_after": {
-        "recorded_at": "2026-08-23T22:26:34.509632Z",
+        "recorded_at": "2026-08-25T23:11:53.191221Z",
         "power_source": "ac",
         "low_power_mode": false,
         "thermal_state": "nominal",

@@ -24,7 +24,7 @@ const (
 	pathRelativizationKind           = "absolute-campaign-root-to-relative"
 	pathRelativizationBase           = "campaign-root"
 	pathRelativizationDescription    = "Each listed string is the original absolute path expressed relative to the campaign root with '/' separators."
-	measurementReportSchema          = "spruce.measurement-report"
+	measurementReportSchema          = "spruce.benchmark-report"
 )
 
 var pathRelativizedJSONPointers = []string{
@@ -139,40 +139,74 @@ type measurementSizes struct {
 	PresentationBytes  int `json:"presentation_bytes"`
 }
 
+type measurementLeafCounters struct {
+	NativeBatches    int64 `json:"native_batches"`
+	ScalarTailLeaves int64 `json:"scalar_tail_leaves"`
+	FallbackCommits  int64 `json:"fallback_commits"`
+}
+
+type measurementBackendCounters struct {
+	Issuance measurementLeafCounters `json:"issuance"`
+	Showing  measurementLeafCounters `json:"showing"`
+}
+
+type measurementBackend struct {
+	BuildMode       string `json:"build_mode"`
+	SHA3            string `json:"sha3"`
+	Formal          string `json:"formal_evaluation"`
+	DECSLeaves      string `json:"decs_leaves"`
+	LeafBatchWidth  int    `json:"leaf_batch_width"`
+	LeafChunkLeaves int    `json:"leaf_chunk_leaves"`
+	FallbackPolicy  string `json:"fallback_policy"`
+}
+
 type measurementRun struct {
-	Run                    int               `json:"run"`
-	SetupMS                float64           `json:"setup_ms"`
-	KeyGenerationMS        float64           `json:"key_generation_ms"`
-	MessageSigningMS       float64           `json:"message_signing_ms"`
-	IssuanceProvingMS      float64           `json:"issuance_proving_ms"`
-	IssuanceVerificationMS float64           `json:"issuance_verification_ms"`
-	ShowingProvingMS       float64           `json:"showing_proving_ms"`
-	ShowingVerificationMS  float64           `json:"showing_verification_ms"`
-	AllocatedBytes         uint64            `json:"allocated_bytes"`
-	Allocations            uint64            `json:"allocations"`
-	PeakRSSBytes           uint64            `json:"peak_rss_bytes"`
-	CanonicalSizes         measurementSizes  `json:"canonical_sizes"`
-	ArtifactHashes         map[string]string `json:"artifact_hashes"`
+	Run                                int                        `json:"run"`
+	Verified                           bool                       `json:"verified"`
+	SetupMS                            float64                    `json:"setup_ms"`
+	KeyGenerationMS                    float64                    `json:"key_generation_ms"`
+	MessageSigningMS                   float64                    `json:"message_signing_ms"`
+	IssuanceConstructionMS             float64                    `json:"issuance_construction_ms"`
+	IssuanceVerificationMS             float64                    `json:"issuance_verification_ms"`
+	ShowingPreparationMS               float64                    `json:"showing_preparation_ms"`
+	ShowingConstructionMS              float64                    `json:"showing_construction_ms"`
+	ShowingSelfVerificationMS          float64                    `json:"showing_self_verification_ms"`
+	ShowingCanonicalEncodeMS           float64                    `json:"showing_canonical_encode_ms"`
+	ShowingCanonicalDecodeMS           float64                    `json:"showing_canonical_decode_ms"`
+	ShowingCanonicalSelfVerificationMS float64                    `json:"showing_canonical_self_verification_ms"`
+	ShowingExternalVerificationMS      float64                    `json:"showing_external_verification_ms"`
+	AllocatedBytes                     uint64                     `json:"allocated_bytes"`
+	Allocations                        uint64                     `json:"allocations"`
+	PeakRSSBytes                       uint64                     `json:"peak_rss_bytes"`
+	CanonicalSizes                     measurementSizes           `json:"canonical_sizes"`
+	BackendCounters                    measurementBackendCounters `json:"backend_counters"`
+	ArtifactHashes                     map[string]string          `json:"artifact_hashes"`
 }
 
 type measurementSummary struct {
-	SetupMS                statistic `json:"setup_ms"`
-	KeyGenerationMS        statistic `json:"key_generation_ms"`
-	MessageSigningMS       statistic `json:"message_signing_ms"`
-	IssuanceProvingMS      statistic `json:"issuance_proving_ms"`
-	IssuanceVerificationMS statistic `json:"issuance_verification_ms"`
-	ShowingProvingMS       statistic `json:"showing_proving_ms"`
-	ShowingVerificationMS  statistic `json:"showing_verification_ms"`
-	AllocatedBytes         statistic `json:"allocated_bytes"`
-	Allocations            statistic `json:"allocations"`
-	PeakRSSBytes           statistic `json:"peak_rss_bytes"`
-	IssuanceProofBytes     statistic `json:"issuance_proof_bytes"`
-	ShowingProofBytes      statistic `json:"showing_proof_bytes"`
-	PresentationBytes      statistic `json:"presentation_bytes"`
+	SetupMS                            statistic `json:"setup_ms"`
+	KeyGenerationMS                    statistic `json:"key_generation_ms"`
+	MessageSigningMS                   statistic `json:"message_signing_ms"`
+	IssuanceConstructionMS             statistic `json:"issuance_construction_ms"`
+	IssuanceVerificationMS             statistic `json:"issuance_verification_ms"`
+	ShowingPreparationMS               statistic `json:"showing_preparation_ms"`
+	ShowingConstructionMS              statistic `json:"showing_construction_ms"`
+	ShowingSelfVerificationMS          statistic `json:"showing_self_verification_ms"`
+	ShowingCanonicalEncodeMS           statistic `json:"showing_canonical_encode_ms"`
+	ShowingCanonicalDecodeMS           statistic `json:"showing_canonical_decode_ms"`
+	ShowingCanonicalSelfVerificationMS statistic `json:"showing_canonical_self_verification_ms"`
+	ShowingExternalVerificationMS      statistic `json:"showing_external_verification_ms"`
+	AllocatedBytes                     statistic `json:"allocated_bytes"`
+	Allocations                        statistic `json:"allocations"`
+	PeakRSSBytes                       statistic `json:"peak_rss_bytes"`
+	IssuanceProofBytes                 statistic `json:"issuance_proof_bytes"`
+	ShowingProofBytes                  statistic `json:"showing_proof_bytes"`
+	PresentationBytes                  statistic `json:"presentation_bytes"`
 }
 
 type measurementReport struct {
 	Schema           string                      `json:"schema"`
+	Paper            json.RawMessage             `json:"paper"`
 	ProfileID        credential.ProfileID        `json:"profile_id"`
 	SecurityTarget   credential.SecurityTarget   `json:"security_target"`
 	OptimizationGoal credential.OptimizationGoal `json:"optimization_goal"`
@@ -182,12 +216,9 @@ type measurementReport struct {
 	BuildDigest      string                      `json:"build_digest"`
 	Machine          machine                     `json:"machine"`
 	GoVersion        string                      `json:"go_version"`
-	Backend          string                      `json:"backend"`
+	Backend          measurementBackend          `json:"backend"`
 	Workers          int                         `json:"workers"`
 	Execution        string                      `json:"execution"`
-	CacheScope       string                      `json:"cache_scope"`
-	CacheState       string                      `json:"cache_state"`
-	WarmupRuns       int                         `json:"warmup_runs"`
 	Runs             []measurementRun            `json:"runs"`
 	Summary          measurementSummary          `json:"summary"`
 }
@@ -258,12 +289,13 @@ func PublishPathRelativizedEvidence(repository, sourceRoot, destination string) 
 		return err
 	}
 	for index, profile := range accepted.Profiles {
-		relative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/measurement.json", index+1, profile.ProfileID)
-		if err := copyEvidenceFile(sourceRoot, destination, relative, profile.ReportSHA256); err != nil {
+		sourceRelative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/benchmark.json", index+1, profile.ProfileID)
+		publishedRelative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/measurement.json", index+1, profile.ProfileID)
+		if err := copyEvidenceFileAs(sourceRoot, destination, sourceRelative, publishedRelative, profile.ReportSHA256); err != nil {
 			return err
 		}
 		manifest.MeasurementReports = append(manifest.MeasurementReports, measurementEvidenceFile{
-			ProfileID: profile.ProfileID, Path: relative, SHA256: profile.ReportSHA256,
+			ProfileID: profile.ProfileID, Path: publishedRelative, SHA256: profile.ReportSHA256,
 		})
 	}
 	for _, profile := range supplement.Profiles {
@@ -316,18 +348,25 @@ func PublishPathRelativizedEvidence(repository, sourceRoot, destination string) 
 }
 
 func copyEvidenceFile(sourceRoot, destination, relative, expectedDigest string) error {
-	if err := requireSafeRelative(relative); err != nil {
+	return copyEvidenceFileAs(sourceRoot, destination, relative, relative, expectedDigest)
+}
+
+func copyEvidenceFileAs(sourceRoot, destination, sourceRelative, publishedRelative, expectedDigest string) error {
+	if err := requireSafeRelative(sourceRelative); err != nil {
 		return err
 	}
-	raw, err := artifactio.ReadRegularFile(filepath.Join(sourceRoot, filepath.FromSlash(relative)), 4<<20)
+	if err := requireSafeRelative(publishedRelative); err != nil {
+		return err
+	}
+	raw, err := artifactio.ReadRegularFile(filepath.Join(sourceRoot, filepath.FromSlash(sourceRelative)), 4<<20)
 	if err != nil {
-		return fmt.Errorf("read exact evidence file %s: %w", relative, err)
+		return fmt.Errorf("read exact evidence file %s: %w", sourceRelative, err)
 	}
 	if digestBytes(raw) != expectedDigest {
-		return fmt.Errorf("exact evidence file %s has the wrong digest", relative)
+		return fmt.Errorf("exact evidence file %s has the wrong digest", sourceRelative)
 	}
-	if err := artifactio.WriteFile(filepath.Join(destination, filepath.FromSlash(relative)), raw, 0o644, artifactio.CreateOnly); err != nil {
-		return fmt.Errorf("publish exact evidence file %s: %w", relative, err)
+	if err := artifactio.WriteFile(filepath.Join(destination, filepath.FromSlash(publishedRelative)), raw, 0o644, artifactio.CreateOnly); err != nil {
+		return fmt.Errorf("publish exact evidence file %s: %w", publishedRelative, err)
 	}
 	return nil
 }
@@ -475,15 +514,17 @@ func validateMeasurementEvidence(root string, accepted acceptedResults, entries 
 	}
 	reports := make([]measurementReport, 0, len(accepted.Profiles))
 	for index, acceptedProfile := range accepted.Profiles {
-		relative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/measurement.json", index+1, acceptedProfile.ProfileID)
+		relative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/benchmark.json", index+1, acceptedProfile.ProfileID)
+		publishedRelative := fmt.Sprintf("workspaces/%02d-%s/attempt-1/reports/measurement.json", index+1, acceptedProfile.ProfileID)
 		campaignProfile := campaign.Profiles[index]
 		if campaignProfile.ProfileID != acceptedProfile.ProfileID || campaignProfile.ManifestDigest != acceptedProfile.ManifestDigest ||
 			campaignProfile.ReportSHA256 != acceptedProfile.ReportSHA256 {
 			return nil, fmt.Errorf("campaign measurement entry %d does not match accepted results", index+1)
 		}
 		if entries != nil {
+			relative = publishedRelative
 			entry := entries[index]
-			if entry != (measurementEvidenceFile{ProfileID: acceptedProfile.ProfileID, Path: relative, SHA256: acceptedProfile.ReportSHA256}) {
+			if entry != (measurementEvidenceFile{ProfileID: acceptedProfile.ProfileID, Path: publishedRelative, SHA256: acceptedProfile.ReportSHA256}) {
 				return nil, fmt.Errorf("path-relativization measurement entry %d is invalid", index+1)
 			}
 		}
@@ -508,17 +549,23 @@ func validateMeasurementReport(report measurementReport, acceptedProfile accepte
 		report.SecurityTarget != acceptedProfile.SecurityTarget || report.OptimizationGoal != acceptedProfile.OptimizationGoal ||
 		report.ManifestDigest != acceptedProfile.ManifestDigest || report.RecordedAt != acceptedProfile.RecordedAt ||
 		report.Source != accepted.Source || report.BuildDigest != accepted.BuildDigest || report.Machine != accepted.Machine ||
-		report.GoVersion != accepted.GoVersion || report.Backend != accepted.Backend || report.Workers != accepted.Workers ||
-		report.Execution != accepted.Execution || report.CacheScope != accepted.CacheScope || report.CacheState != accepted.CacheState ||
-		report.WarmupRuns != accepted.WarmupRuns || len(report.Runs) != acceptedProfile.Runs {
+		report.GoVersion != accepted.GoVersion || measurementBackendIdentity(report.Backend) != accepted.Backend || report.Workers != accepted.Workers ||
+		report.Execution != "fresh-process-lifecycle" || len(report.Paper) == 0 || len(report.Runs) != acceptedProfile.Runs {
 		return fmt.Errorf("measurement report identity mismatch for %s", acceptedProfile.ProfileID)
 	}
 	for index, run := range report.Runs {
-		if run.Run != index+1 || run.SetupMS <= 0 || run.KeyGenerationMS <= 0 || run.MessageSigningMS <= 0 ||
-			run.IssuanceProvingMS <= 0 || run.IssuanceVerificationMS <= 0 || run.ShowingProvingMS <= 0 || run.ShowingVerificationMS <= 0 ||
+		if run.Run != index+1 || !run.Verified || run.SetupMS <= 0 || run.KeyGenerationMS <= 0 || run.MessageSigningMS <= 0 ||
+			run.IssuanceConstructionMS <= 0 || run.IssuanceVerificationMS <= 0 || run.ShowingPreparationMS <= 0 || run.ShowingConstructionMS <= 0 ||
+			run.ShowingSelfVerificationMS <= 0 || run.ShowingCanonicalEncodeMS <= 0 || run.ShowingCanonicalDecodeMS <= 0 ||
+			run.ShowingCanonicalSelfVerificationMS <= 0 || run.ShowingExternalVerificationMS <= 0 ||
 			run.AllocatedBytes == 0 || run.Allocations == 0 || run.PeakRSSBytes == 0 || run.CanonicalSizes.IssuanceProofBytes <= 0 ||
 			run.CanonicalSizes.ShowingProofBytes <= 0 || run.CanonicalSizes.PresentationBytes <= 0 || len(run.ArtifactHashes) != 15 {
 			return fmt.Errorf("measurement report %s run %d is incomplete", acceptedProfile.ProfileID, index+1)
+		}
+		for phase, counters := range map[string]measurementLeafCounters{"issuance": run.BackendCounters.Issuance, "showing": run.BackendCounters.Showing} {
+			if counters.NativeBatches <= 0 || counters.ScalarTailLeaves < 0 || counters.FallbackCommits != 0 {
+				return fmt.Errorf("measurement report %s run %d has invalid %s native counters", acceptedProfile.ProfileID, index+1, phase)
+			}
 		}
 		for _, pointer := range pathRelativizedJSONPointers[:15] {
 			name := strings.TrimPrefix(pointer, "/result/artifacts/")
@@ -533,16 +580,20 @@ func validateMeasurementReport(report measurementReport, acceptedProfile accepte
 	}
 	expectedAccepted := acceptedSummary{
 		SetupMS: recomputed.SetupMS, KeyGenerationMS: recomputed.KeyGenerationMS, MessageSigningMS: recomputed.MessageSigningMS,
-		IssuanceProvingMS: recomputed.IssuanceProvingMS, IssuanceVerificationMS: recomputed.IssuanceVerificationMS,
-		ShowingProvingMS: recomputed.ShowingProvingMS, ShowingVerificationMS: recomputed.ShowingVerificationMS,
+		IssuanceProvingMS: recomputed.IssuanceConstructionMS, IssuanceVerificationMS: recomputed.IssuanceVerificationMS,
+		ShowingProvingMS: measurementStatistic(report.Runs, func(run measurementRun) float64 {
+			return run.ShowingPreparationMS + run.ShowingConstructionMS
+		}), ShowingVerificationMS: recomputed.ShowingExternalVerificationMS,
 		AllocatedBytes: recomputed.AllocatedBytes, Allocations: recomputed.Allocations, PeakRSSBytes: recomputed.PeakRSSBytes,
 		IssuanceProofBytes: recomputed.IssuanceProofBytes, ShowingProofBytes: recomputed.ShowingProofBytes,
 		PresentationBytes: recomputed.PresentationBytes,
 		ProvingTotalMS: measurementStatistic(report.Runs, func(run measurementRun) float64 {
-			return run.IssuanceProvingMS + run.ShowingProvingMS
+			showing := run.ShowingPreparationMS + run.ShowingConstructionMS
+			return run.IssuanceConstructionMS + showing
 		}),
 		LifecycleTotalMS: measurementStatistic(report.Runs, func(run measurementRun) float64 {
-			return run.IssuanceProvingMS + run.IssuanceVerificationMS + run.ShowingProvingMS + run.ShowingVerificationMS
+			showing := run.ShowingPreparationMS + run.ShowingConstructionMS
+			return run.IssuanceConstructionMS + run.IssuanceVerificationMS + showing + run.ShowingExternalVerificationMS
 		}),
 	}
 	if acceptedProfile.Summary != expectedAccepted {
@@ -553,20 +604,34 @@ func validateMeasurementReport(report measurementReport, acceptedProfile accepte
 
 func summarizeMeasurementRuns(runs []measurementRun) measurementSummary {
 	return measurementSummary{
-		SetupMS:                measurementStatistic(runs, func(run measurementRun) float64 { return run.SetupMS }),
-		KeyGenerationMS:        measurementStatistic(runs, func(run measurementRun) float64 { return run.KeyGenerationMS }),
-		MessageSigningMS:       measurementStatistic(runs, func(run measurementRun) float64 { return run.MessageSigningMS }),
-		IssuanceProvingMS:      measurementStatistic(runs, func(run measurementRun) float64 { return run.IssuanceProvingMS }),
-		IssuanceVerificationMS: measurementStatistic(runs, func(run measurementRun) float64 { return run.IssuanceVerificationMS }),
-		ShowingProvingMS:       measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingProvingMS }),
-		ShowingVerificationMS:  measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingVerificationMS }),
-		AllocatedBytes:         measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.AllocatedBytes) }),
-		Allocations:            measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.Allocations) }),
-		PeakRSSBytes:           measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.PeakRSSBytes) }),
-		IssuanceProofBytes:     measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.IssuanceProofBytes) }),
-		ShowingProofBytes:      measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.ShowingProofBytes) }),
-		PresentationBytes:      measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.PresentationBytes) }),
+		SetupMS:                            measurementStatistic(runs, func(run measurementRun) float64 { return run.SetupMS }),
+		KeyGenerationMS:                    measurementStatistic(runs, func(run measurementRun) float64 { return run.KeyGenerationMS }),
+		MessageSigningMS:                   measurementStatistic(runs, func(run measurementRun) float64 { return run.MessageSigningMS }),
+		IssuanceConstructionMS:             measurementStatistic(runs, func(run measurementRun) float64 { return run.IssuanceConstructionMS }),
+		IssuanceVerificationMS:             measurementStatistic(runs, func(run measurementRun) float64 { return run.IssuanceVerificationMS }),
+		ShowingPreparationMS:               measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingPreparationMS }),
+		ShowingConstructionMS:              measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingConstructionMS }),
+		ShowingSelfVerificationMS:          measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingSelfVerificationMS }),
+		ShowingCanonicalEncodeMS:           measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingCanonicalEncodeMS }),
+		ShowingCanonicalDecodeMS:           measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingCanonicalDecodeMS }),
+		ShowingCanonicalSelfVerificationMS: measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingCanonicalSelfVerificationMS }),
+		ShowingExternalVerificationMS:      measurementStatistic(runs, func(run measurementRun) float64 { return run.ShowingExternalVerificationMS }),
+		AllocatedBytes:                     measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.AllocatedBytes) }),
+		Allocations:                        measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.Allocations) }),
+		PeakRSSBytes:                       measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.PeakRSSBytes) }),
+		IssuanceProofBytes:                 measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.IssuanceProofBytes) }),
+		ShowingProofBytes:                  measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.ShowingProofBytes) }),
+		PresentationBytes:                  measurementStatistic(runs, func(run measurementRun) float64 { return float64(run.CanonicalSizes.PresentationBytes) }),
 	}
+}
+
+func measurementBackendIdentity(backend measurementBackend) string {
+	if backend.BuildMode != "native-arm64" || backend.SHA3 != "arm64-sha3" || backend.Formal != "arm64-neon-u32x4" ||
+		backend.DECSLeaves != "arm64-neon+xkcp-shake256x4" || backend.LeafBatchWidth != 4 || backend.LeafChunkLeaves != 256 ||
+		backend.FallbackPolicy != "scalar-for-unsupported-plan-or-tail" {
+		return ""
+	}
+	return fmt.Sprintf("sha3=%s;formal=%s;decs-leaf=%s", backend.SHA3, backend.Formal, backend.DECSLeaves)
 }
 
 func measurementStatistic(runs []measurementRun, selectValue func(measurementRun) float64) statistic {
@@ -588,12 +653,13 @@ func lifecycleMatches(profileID credential.ProfileID, manifestDigest string, tim
 	result := report.Result
 	if result.ProfileID != profileID || measured.Run != timing.Run || result.ManifestDigest != manifestDigest ||
 		result.SetupMS != measured.SetupMS || result.KeyGenerationMS != measured.KeyGenerationMS || result.MessageSigningMS != measured.MessageSigningMS ||
-		result.Issuance.ProvingMS != measured.IssuanceProvingMS || result.Issuance.VerificationMS != measured.IssuanceVerificationMS ||
-		result.Showing.ProvingMS != measured.ShowingProvingMS || result.Showing.VerificationMS != measured.ShowingVerificationMS ||
+		result.Issuance.ProvingMS != measured.IssuanceConstructionMS || result.Issuance.VerificationMS != measured.IssuanceVerificationMS ||
+		result.Showing.ProvingMS <= 0 || result.Showing.VerificationMS != measured.ShowingExternalVerificationMS ||
 		result.Issuance.ProofBytes != measured.CanonicalSizes.IssuanceProofBytes || result.Showing.ProofBytes != measured.CanonicalSizes.ShowingProofBytes ||
 		result.PresentationBytes != measured.CanonicalSizes.PresentationBytes ||
 		result.Showing.ComponentsMS["proof_prepare"] != timing.ShowingPreparationMS ||
-		result.Showing.ComponentsMS["proof_core"] != timing.ShowingConstructionMS || len(result.Artifacts) != 15 {
+		result.Showing.ComponentsMS["proof_core"] != timing.ShowingConstructionMS ||
+		result.Showing.ComponentsMS["external_verifier_core"] != timing.ShowingVerificationCoreMS || len(result.Artifacts) != 15 {
 		return false
 	}
 	for _, pointer := range pathRelativizedJSONPointers[:15] {

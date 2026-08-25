@@ -4,20 +4,20 @@
   "status": "accepted",
   "campaign_manifest": {
     "schema": "spruce.measurement-campaign",
-    "campaign_id": "publication-native-leaf-m5-pro-a9f8754",
-    "sha256": "8bae902c9b24a33ce236c54f0af4a9a76c5d0c2177ace38529c695a7be695b14",
-    "started_at": "2026-08-23T22:19:37.232432Z",
-    "completed_at": "2026-08-23T22:26:34.525837Z",
+    "campaign_id": "publication-native-leaf-m5-pro-2dc8b76",
+    "sha256": "d721550deda3a0ffa1e6fdfcdb375b3f58279d1dac3031d858a2559a54ab3a91",
+    "started_at": "2026-08-25T23:05:12.686725Z",
+    "completed_at": "2026-08-25T23:11:53.211761Z",
     "host_model": "Apple M5 Pro",
     "environment_checks": "per-profile-before-and-after",
     "quiet_workload_attestation": "No intentional competing benchmark workload was active; incidental macOS and endpoint-security services were recorded but were not rejection gates."
   },
   "source": {
-    "commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
-    "digest": "6af571a6e2015fcff7b057612090fd835f23e31858f43c126855a85f041028cd",
+    "commit": "2dc8b76cad1468ea5f8f2c5fcd4e92f070aff97d",
+    "digest": "bfedc126c61c93bf806562d61c723bf38c61dd1891791c7341ec2c90b7229dab",
     "git_modified": false
   },
-  "build_digest": "7aa3ec279dfc5b7443f66df4f70b5f8e768c9d6a2428268063bf035b3282d339",
+  "build_digest": "2342f694fbdb692477d32adea9ded191b362c0463375585f4514a54b40cecadb",
   "machine": {
     "digest": "e0722b98f0a3911473719bd6af4f05b6dea1c26d51c504f4bf9a216ae63bc733",
     "description": "darwin/arm64 · 15 CPUs · GOMAXPROCS=15"
@@ -32,76 +32,76 @@
   "warmup_runs": 0,
   "runs_per_profile": 7,
   "total_runs": 119,
-  "reports_digest": "cd6ea652759da00697278c597b3ec62ec51c0047556a69aac338f393a1cd7eab",
+  "reports_digest": "2531636e89b908f00f4f237c1afc4d5bcd5b63259facf630cb43008bae6af030",
   "profiles": [
     {
       "profile_id": "bq96-32-size",
       "security_target": "BQ96-32",
       "optimization_goal": "size",
       "manifest_digest": "4da7176ffe1628774741a7d58b0fb326616f0072ff89c5c91e4e1b4b4a5e6b25",
-      "recorded_at": "2026-08-23T22:19:37.278672Z",
-      "report_sha256": "b1ada56bd38c45eaa1221173f5d12439a87d11acaecc428f9aba4ddfa0d50774",
+      "recorded_at": "2026-08-25T23:05:12.731108Z",
+      "report_sha256": "2476f21d1440cca57401406860c86979608eb9789ca617bddfbbfa8756646a20",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1025.020916,
-          "mad": 11.706290999999965
+          "median": 1022.480999,
+          "mad": 42.01708299999996
         },
         "key_generation_ms": {
-          "median": 991.199583,
-          "mad": 10.68120799999997
+          "median": 988.12975,
+          "mad": 38.06866699999989
         },
         "message_signing_ms": {
-          "median": 273.533875,
-          "mad": 2.273208000000011
+          "median": 271.71025,
+          "mad": 2.045332999999971
         },
         "issuance_proving_ms": {
-          "median": 241.2775,
-          "mad": 2.6054579999999987
+          "median": 240.469417,
+          "mad": 1.382000000000005
         },
         "issuance_verification_ms": {
-          "median": 128.841375,
-          "mad": 1.3647090000000048
+          "median": 22.194,
+          "mad": 0.8547909999999987
         },
         "showing_proving_ms": {
-          "median": 892.874125,
-          "mad": 4.084542000000056
+          "median": 890.789124,
+          "mad": 5.417543000000023
         },
         "showing_verification_ms": {
-          "median": 90.782542,
-          "mad": 0.1958750000000009
+          "median": 89.500292,
+          "mad": 0.8031250000000085
         },
         "allocated_bytes": {
-          "median": 3703780056,
-          "mad": 5272776
+          "median": 3733968552,
+          "mad": 25262896
         },
         "allocations": {
-          "median": 105061745,
-          "mad": 104905
+          "median": 105394199,
+          "mad": 314207
         },
         "peak_rss_bytes": {
-          "median": 318570496,
-          "mad": 540672
+          "median": 319193088,
+          "mad": 1245184
         },
         "issuance_proof_bytes": {
-          "median": 16737,
-          "mad": 21
+          "median": 16758,
+          "mad": 43
         },
         "presentation_bytes": {
-          "median": 33732,
-          "mad": 42
+          "median": 33816,
+          "mad": 63
         },
         "showing_proof_bytes": {
-          "median": 33699,
-          "mad": 42
+          "median": 33783,
+          "mad": 63
         },
         "proving_total_ms": {
-          "median": 1135.492875,
-          "mad": 2.295708000000104
+          "median": 1130.5647490000001,
+          "mad": 3.619916000000103
         },
         "lifecycle_total_ms": {
-          "median": 1354.133792,
-          "mad": 2.040292000000136
+          "median": 1243.040292,
+          "mad": 4.5867500000001655
         }
       }
     },
@@ -110,69 +110,69 @@
       "security_target": "BQ96-32",
       "optimization_goal": "balanced",
       "manifest_digest": "3c2525907556c18edd8e2daaad41294d710827f9de2e39839a338583bcb8eab9",
-      "recorded_at": "2026-08-23T22:20:03.752751Z",
-      "report_sha256": "dfd4975cd9694a8e250e69f306de0f6613cb28ff44e625279597ce6eca3d6c94",
+      "recorded_at": "2026-08-25T23:05:37.694765Z",
+      "report_sha256": "d3deb6ed8f272133d17ebfce3699d8cf8e8e2f2fe2a6921843081d28f338eebf",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1032.573957,
-          "mad": 8.600749000000064
+          "median": 1021.0013739999999,
+          "mad": 11.643914999999879
         },
         "key_generation_ms": {
-          "median": 999.184042,
-          "mad": 8.10791699999993
+          "median": 986.1855,
+          "mad": 9.614542000000029
         },
         "message_signing_ms": {
-          "median": 281.628625,
-          "mad": 0.5157909999999788
+          "median": 275.602125,
+          "mad": 2.108249999999998
         },
         "issuance_proving_ms": {
-          "median": 69.016833,
-          "mad": 0.8881240000000048
+          "median": 68.759875,
+          "mad": 0.9514159999999947
         },
         "issuance_verification_ms": {
-          "median": 128.956542,
-          "mad": 0.45162500000000705
+          "median": 22.020333,
+          "mad": 0.32112499999999855
         },
         "showing_proving_ms": {
-          "median": 457.503125,
-          "mad": 2.0272919999999885
+          "median": 457.523959,
+          "mad": 0.45525099999997565
         },
         "showing_verification_ms": {
-          "median": 90.620542,
-          "mad": 0.2912500000000051
+          "median": 90.454792,
+          "mad": 0.327541999999994
         },
         "allocated_bytes": {
-          "median": 3392261304,
-          "mad": 23845648
+          "median": 3374437432,
+          "mad": 5680888
         },
         "allocations": {
-          "median": 105314535,
-          "mad": 294907
+          "median": 105038450,
+          "mad": 74827
         },
         "peak_rss_bytes": {
-          "median": 176226304,
-          "mad": 4718592
+          "median": 188678144,
+          "mad": 4423680
         },
         "issuance_proof_bytes": {
-          "median": 17190,
+          "median": 17169,
           "mad": 42
         },
         "presentation_bytes": {
-          "median": 34896,
-          "mad": 63
+          "median": 34876,
+          "mad": 62
         },
         "showing_proof_bytes": {
-          "median": 34863,
-          "mad": 63
+          "median": 34843,
+          "mad": 62
         },
         "proving_total_ms": {
-          "median": 526.420833,
-          "mad": 1.4854579999999942
+          "median": 527.2152090000001,
+          "mad": 1.060126000000082
         },
         "lifecycle_total_ms": {
-          "median": 745.820625,
-          "mad": 0.8128759999998465
+          "median": 639.463167,
+          "mad": 0.9581680000000006
         }
       }
     },
@@ -181,69 +181,69 @@
       "security_target": "BQ96-32",
       "optimization_goal": "speed",
       "manifest_digest": "d833937082d96e1cbbc7885f7f675ae8f48effdd00e69b927e252ec7c6b94b22",
-      "recorded_at": "2026-08-23T22:20:25.360658Z",
-      "report_sha256": "48c4501a37f48a5c6f2bba57cc7f7b7f564604694c2413f57525cf813f4b628f",
+      "recorded_at": "2026-08-25T23:05:58.908313Z",
+      "report_sha256": "b7e18d8470c97175b5ee94db9564dd5f16fbe9d5efd3e1be0a9fc7572338ac29",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1027.552917,
-          "mad": 7.837458000000083
+          "median": 1257.831832,
+          "mad": 242.70983200000012
         },
         "key_generation_ms": {
-          "median": 993.432959,
-          "mad": 6.331667000000039
+          "median": 1221.075292,
+          "mad": 238.515584
         },
         "message_signing_ms": {
-          "median": 285.228166,
-          "mad": 1.3529159999999933
+          "median": 278.711792,
+          "mad": 1.1189170000000104
         },
         "issuance_proving_ms": {
-          "median": 45.28425,
-          "mad": 0.392667000000003
+          "median": 44.78625,
+          "mad": 0.2907080000000022
         },
         "issuance_verification_ms": {
-          "median": 129.525875,
-          "mad": 0.9519159999999829
+          "median": 22.447042,
+          "mad": 0.39945900000000023
         },
         "showing_proving_ms": {
-          "median": 286.48925,
-          "mad": 0.6859580000000278
+          "median": 288.02866700000004,
+          "mad": 0.9506250000000591
         },
         "showing_verification_ms": {
-          "median": 89.297959,
-          "mad": 0.36166800000000876
+          "median": 89.382458,
+          "mad": 0.3002910000000014
         },
         "allocated_bytes": {
-          "median": 3277129576,
-          "mad": 25440192
+          "median": 3614473080,
+          "mad": 347770560
         },
         "allocations": {
-          "median": 105255733,
-          "mad": 354651
+          "median": 121805175,
+          "mad": 16706924
         },
         "peak_rss_bytes": {
-          "median": 130465792,
-          "mad": 2670592
+          "median": 132562944,
+          "mad": 4358144
         },
         "issuance_proof_bytes": {
-          "median": 18310,
-          "mad": 22
+          "median": 18269,
+          "mad": 63
         },
         "presentation_bytes": {
-          "median": 36378,
-          "mad": 63
+          "median": 36420,
+          "mad": 21
         },
         "showing_proof_bytes": {
-          "median": 36345,
-          "mad": 63
+          "median": 36387,
+          "mad": 21
         },
         "proving_total_ms": {
-          "median": 331.655125,
-          "mad": 0.5892920000000004
+          "median": 333.07470900000004,
+          "mad": 1.8982500000000755
         },
         "lifecycle_total_ms": {
-          "median": 551.143084,
-          "mad": 1.7745409999999993
+          "median": 444.90420900000004,
+          "mad": 2.0500410000000784
         }
       }
     },
@@ -252,69 +252,69 @@
       "security_target": "BQ96-32",
       "optimization_goal": "high-grinding",
       "manifest_digest": "d2cc53dd4c31772e2805a625832c5db4cb3498e2f2cfed2cae1f3cfff0b0fc8a",
-      "recorded_at": "2026-08-23T22:20:46.697774Z",
-      "report_sha256": "363f5cc9b75ddf1da3f5af4b22cea978cbd9fcb15b7990096b58383a33cbbf07",
+      "recorded_at": "2026-08-25T23:06:19.077222Z",
+      "report_sha256": "bcaf880aa9c902d9111393a0d81fa1e36904933aa49ad39c924d3b1ce16df537",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1021.53475,
-          "mad": 5.710417000000007
+          "median": 1038.707291,
+          "mad": 28.391539999999964
         },
         "key_generation_ms": {
-          "median": 987.970959,
-          "mad": 5.636458999999945
+          "median": 1007.241167,
+          "mad": 30.375584000000003
         },
         "message_signing_ms": {
-          "median": 273.931959,
-          "mad": 0.9477909999999952
+          "median": 274.570459,
+          "mad": 1.527749999999969
         },
         "issuance_proving_ms": {
-          "median": 217.711458,
-          "mad": 8.565751000000006
+          "median": 208.01425,
+          "mad": 8.142541999999992
         },
         "issuance_verification_ms": {
-          "median": 112.375208,
-          "mad": 0.1454169999999948
+          "median": 21.305375,
+          "mad": 0.43420799999999815
         },
         "showing_proving_ms": {
-          "median": 706.430125,
-          "mad": 15.304583999999977
+          "median": 720.2366669999999,
+          "mad": 12.556625000000054
         },
         "showing_verification_ms": {
-          "median": 87.256542,
-          "mad": 0.10558399999999324
+          "median": 86.513625,
+          "mad": 0.5115420000000057
         },
         "allocated_bytes": {
-          "median": 3559282728,
-          "mad": 6538496
+          "median": 3563947040,
+          "mad": 10089296
         },
         "allocations": {
-          "median": 105052588,
-          "mad": 80856
+          "median": 105072824,
+          "mad": 171777
         },
         "peak_rss_bytes": {
-          "median": 234291200,
-          "mad": 344064
+          "median": 255836160,
+          "mad": 1277952
         },
         "issuance_proof_bytes": {
-          "median": 15219,
-          "mad": 21
+          "median": 15303,
+          "mad": 41
         },
         "presentation_bytes": {
-          "median": 31023,
+          "median": 31107,
           "mad": 62
         },
         "showing_proof_bytes": {
-          "median": 30990,
+          "median": 31074,
           "mad": 62
         },
         "proving_total_ms": {
-          "median": 915.97925,
-          "mad": 7.874208999999951
+          "median": 935.77225,
+          "mad": 20.20466799999997
         },
         "lifecycle_total_ms": {
-          "median": 1117.148291,
-          "mad": 9.435958000000028
+          "median": 1041.3642080000002,
+          "mad": 22.43170999999984
         }
       }
     },
@@ -323,69 +323,69 @@
       "security_target": "BQ96-96",
       "optimization_goal": "size",
       "manifest_digest": "b449ff81bb363b5701fafb895615c9c2e1d34b74c85ffb22dbe4a5a3f782888d",
-      "recorded_at": "2026-08-23T22:21:10.801853Z",
-      "report_sha256": "fcaa97904bb189ba2239939a75abb5588cf05191f1b218fdf55bca0c28c88cb4",
+      "recorded_at": "2026-08-25T23:06:42.924767Z",
+      "report_sha256": "032b4c1f18a96f8b8cc7e19b645b14889a7347cb0e5e7d218d7a7d776f68ceed",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1266.232083,
-          "mad": 225.15991799999983
+          "median": 1026.202333,
+          "mad": 8.333792000000017
         },
         "key_generation_ms": {
-          "median": 1232.801041,
-          "mad": 226.3631680000001
+          "median": 993.830333,
+          "mad": 10.585541000000035
         },
         "message_signing_ms": {
-          "median": 276.459416,
-          "mad": 0.7704989999999725
+          "median": 272.507708,
+          "mad": 0.9767499999999814
         },
         "issuance_proving_ms": {
-          "median": 232.340791,
-          "mad": 0.9284590000000037
+          "median": 236.882667,
+          "mad": 1.51724999999999
         },
         "issuance_verification_ms": {
-          "median": 183.076916,
-          "mad": 0.3677509999999984
+          "median": 29.459291,
+          "mad": 0.5256250000000016
         },
         "showing_proving_ms": {
-          "median": 890.273542,
-          "mad": 4.626708000000008
+          "median": 918.400875,
+          "mad": 0.9180830000000242
         },
         "showing_verification_ms": {
-          "median": 102.717917,
-          "mad": 0.21333300000000577
+          "median": 102.829166,
+          "mad": 0.4734590000000054
         },
         "allocated_bytes": {
-          "median": 4048238968,
-          "mad": 346922000
+          "median": 3723091624,
+          "mad": 16021424
         },
         "allocations": {
-          "median": 121806902,
-          "mad": 16707326
+          "median": 105319794,
+          "mad": 187155
         },
         "peak_rss_bytes": {
-          "median": 316243968,
-          "mad": 458752
+          "median": 315883520,
+          "mad": 720896
         },
         "issuance_proof_bytes": {
-          "median": 28542,
-          "mad": 111
+          "median": 28727,
+          "mad": 37
         },
         "presentation_bytes": {
-          "median": 53790,
-          "mad": 37
+          "median": 53680,
+          "mad": 75
         },
         "showing_proof_bytes": {
-          "median": 53757,
-          "mad": 37
+          "median": 53647,
+          "mad": 75
         },
         "proving_total_ms": {
-          "median": 1126.595334,
-          "mad": 5.525959000000057
+          "median": 1153.766292,
+          "mad": 5.789666000000125
         },
         "lifecycle_total_ms": {
-          "median": 1411.872666,
-          "mad": 5.008458000000019
+          "median": 1285.72525,
+          "mad": 6.804541999999856
         }
       }
     },
@@ -394,69 +394,69 @@
       "security_target": "BQ96-96",
       "optimization_goal": "balanced",
       "manifest_digest": "a1cd2631c373cac1c4f067baab6c27489fbad4bab84b3b1d3505704dfa0e7021",
-      "recorded_at": "2026-08-23T22:21:38.476864Z",
-      "report_sha256": "2896e4fbe59d883e02bc16c09d5a2ffbd63c56327abed36d6d29e5af2fd00e17",
+      "recorded_at": "2026-08-25T23:07:08.370405Z",
+      "report_sha256": "7d338b04fad66de5547abd4cd7972a47bc44d69d719a9a72b559d54a26fc0e60",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1249.0891669999999,
-          "mad": 20.259209000000055
+          "median": 1245.449292,
+          "mad": 213.45304299999998
         },
         "key_generation_ms": {
-          "median": 1214.671708,
-          "mad": 20.39691700000003
+          "median": 1214.665041,
+          "mad": 215.01370699999995
         },
         "message_signing_ms": {
-          "median": 280.289042,
-          "mad": 0.9279169999999795
+          "median": 278.292083,
+          "mad": 3.1183340000000044
         },
         "issuance_proving_ms": {
-          "median": 101.120667,
-          "mad": 0.8895009999999957
+          "median": 103.837417,
+          "mad": 1.4501240000000024
         },
         "issuance_verification_ms": {
-          "median": 183.46775,
-          "mad": 0.750124999999997
+          "median": 30.135125,
+          "mad": 0.5884169999999997
         },
         "showing_proving_ms": {
-          "median": 458.722834,
-          "mad": 1.2095820000000117
+          "median": 463.403709,
+          "mad": 2.0266659999999774
         },
         "showing_verification_ms": {
-          "median": 104.552375,
-          "mad": 1.1027079999999927
+          "median": 104.377167,
+          "mad": 0.5400419999999997
         },
         "allocated_bytes": {
-          "median": 3720388688,
-          "mad": 20968248
+          "median": 3723393872,
+          "mad": 316622648
         },
         "allocations": {
-          "median": 121681334,
-          "mad": 269387
+          "median": 121678647,
+          "mad": 16414565
         },
         "peak_rss_bytes": {
-          "median": 181207040,
-          "mad": 2637824
+          "median": 170950656,
+          "mad": 7405568
         },
         "issuance_proof_bytes": {
-          "median": 29391,
-          "mad": 112
+          "median": 29502,
+          "mad": 74
         },
         "presentation_bytes": {
-          "median": 55441,
-          "mad": 74
+          "median": 55552,
+          "mad": 37
         },
         "showing_proof_bytes": {
-          "median": 55408,
-          "mad": 74
+          "median": 55519,
+          "mad": 37
         },
         "proving_total_ms": {
-          "median": 560.163582,
-          "mad": 0.95116500000006
+          "median": 567.4265409999999,
+          "mad": 1.8161229999999478
         },
         "lifecycle_total_ms": {
-          "median": 846.967626,
-          "mad": 1.0712500000000773
+          "median": 701.3504159999999,
+          "mad": 0.7767059999998764
         }
       }
     },
@@ -465,69 +465,69 @@
       "security_target": "BQ96-96",
       "optimization_goal": "speed",
       "manifest_digest": "ca0359075cb694bc2e7ad113cc726549e8b7fd1d097bcc85760f68f3ce1e3c46",
-      "recorded_at": "2026-08-23T22:22:01.21214Z",
-      "report_sha256": "1c211b41e546df1b54af81ce59dae7e722c67ef38215f0d302602334076332e0",
+      "recorded_at": "2026-08-25T23:07:30.37694Z",
+      "report_sha256": "52538c1a569267b4c2f3d9a5fa8c504c52620e0e130480e6dcaeae3f72ab5949",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1270.779791,
-          "mad": 10.836334000000079
+          "median": 1258.591833,
+          "mad": 229.01308399999994
         },
         "key_generation_ms": {
-          "median": 1237.527083,
-          "mad": 10.37412500000005
+          "median": 1219.463,
+          "mad": 224.969791
         },
         "message_signing_ms": {
-          "median": 282.879334,
-          "mad": 1.7718339999999557
+          "median": 278.967875,
+          "mad": 0.8419999999999845
         },
         "issuance_proving_ms": {
-          "median": 62.831542,
-          "mad": 0.6442499999999995
+          "median": 62.588708,
+          "mad": 1.6562079999999995
         },
         "issuance_verification_ms": {
-          "median": 183.149834,
-          "mad": 0.399626000000012
+          "median": 31.146,
+          "mad": 0.5437919999999998
         },
         "showing_proving_ms": {
-          "median": 317.004583,
-          "mad": 2.592249000000038
+          "median": 320.82829200000003,
+          "mad": 1.3673319999999194
         },
         "showing_verification_ms": {
-          "median": 106.656208,
-          "mad": 0.8241669999999885
+          "median": 105.39675,
+          "mad": 0.37129199999999685
         },
         "allocated_bytes": {
-          "median": 3620672768,
-          "mad": 11521984
+          "median": 3629115648,
+          "mad": 352482496
         },
         "allocations": {
-          "median": 121789482,
-          "mad": 132434
+          "median": 121851787,
+          "mad": 16802306
         },
         "peak_rss_bytes": {
-          "median": 119521280,
-          "mad": 5980160
+          "median": 120045568,
+          "mad": 4014080
         },
         "issuance_proof_bytes": {
-          "median": 31253,
-          "mad": 38
+          "median": 31254,
+          "mad": 73
         },
         "presentation_bytes": {
-          "median": 59205,
-          "mad": 37
+          "median": 59243,
+          "mad": 221
         },
         "showing_proof_bytes": {
-          "median": 59172,
-          "mad": 37
+          "median": 59210,
+          "mad": 221
         },
         "proving_total_ms": {
-          "median": 378.774208,
-          "mad": 1.088374999999985
+          "median": 386.4565,
+          "mad": 3.3283760000000484
         },
         "lifecycle_total_ms": {
-          "median": 668.8899989999999,
-          "mad": 2.2612479999999096
+          "median": 521.418167,
+          "mad": 3.030333000000155
         }
       }
     },
@@ -536,69 +536,69 @@
       "security_target": "WF128",
       "optimization_goal": "size",
       "manifest_digest": "079ec603295fa97346d05dc089df71921e03c117f30ba875139d5320e269c14a",
-      "recorded_at": "2026-08-23T22:22:23.871678Z",
-      "report_sha256": "e89ca2297ba4f4c4ae6bd4aca841f7cacce6184521f0989e8d4a00be5536949a",
+      "recorded_at": "2026-08-25T23:07:51.616558Z",
+      "report_sha256": "26479fe325a537a87db9d128f525d49ba76f6ed8a2ecf80d0ea771431bc3a0ac",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1026.424459,
-          "mad": 7.656834000000117
+          "median": 1258.233916,
+          "mad": 232.55066599999986
         },
         "key_generation_ms": {
-          "median": 991.824583,
-          "mad": 6.783582999999908
+          "median": 1225.232833,
+          "mad": 232.99237500000004
         },
         "message_signing_ms": {
-          "median": 274.652958,
-          "mad": 0.33612499999998136
+          "median": 273.700667,
+          "mad": 1.2975829999999746
         },
         "issuance_proving_ms": {
-          "median": 249.801583,
-          "mad": 0.3439999999999941
+          "median": 261.215167,
+          "mad": 2.9025419999999826
         },
         "issuance_verification_ms": {
-          "median": 130.492916,
-          "mad": 0.1287499999999966
+          "median": 23.2685,
+          "mad": 0.8006659999999997
         },
         "showing_proving_ms": {
-          "median": 918.013542,
-          "mad": 1.8020420000000286
+          "median": 948.347792,
+          "mad": 5.505667000000017
         },
         "showing_verification_ms": {
-          "median": 90.25475,
-          "mad": 0.39237500000000125
+          "median": 90.072958,
+          "mad": 1.0224170000000044
         },
         "allocated_bytes": {
-          "median": 3739473960,
-          "mad": 8040392
+          "median": 4085276336,
+          "mad": 337342216
         },
         "allocations": {
-          "median": 105020873,
-          "mad": 105585
+          "median": 121688153,
+          "mad": 16589255
         },
         "peak_rss_bytes": {
-          "median": 328204288,
-          "mad": 966656
+          "median": 327696384,
+          "mad": 524288
         },
         "issuance_proof_bytes": {
-          "median": 18072,
-          "mad": 64
+          "median": 18136,
+          "mad": 32
         },
         "presentation_bytes": {
-          "median": 35310,
-          "mad": 32
+          "median": 35150,
+          "mad": 97
         },
         "showing_proof_bytes": {
-          "median": 35269,
-          "mad": 32
+          "median": 35109,
+          "mad": 97
         },
         "proving_total_ms": {
-          "median": 1167.38325,
-          "mad": 4.121082999999999
+          "median": 1213.065292,
+          "mad": 8.695334000000003
         },
         "lifecycle_total_ms": {
-          "median": 1388.0335,
-          "mad": 5.475957999999991
+          "median": 1326.231876,
+          "mad": 8.763126000000057
         }
       }
     },
@@ -607,69 +607,69 @@
       "security_target": "WF128",
       "optimization_goal": "balanced",
       "manifest_digest": "8818d6eefb9eed1bfbc398f41d4f4848655c1935ae93c2177d14f3bb1e5ea180",
-      "recorded_at": "2026-08-23T22:22:50.907887Z",
-      "report_sha256": "f4897409059ac6663ff54697ebc85a052c3fefb7ef622e72eabbcf0c4d28967e",
+      "recorded_at": "2026-08-25T23:08:18.064933Z",
+      "report_sha256": "d1878d441e0c81ca5b77f2c57558ed10ece9a4ec56512f05245d2b833f6c9d77",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1261.878625,
-          "mad": 239.11374999999998
+          "median": 1021.842499,
+          "mad": 12.438832000000048
         },
         "key_generation_ms": {
-          "median": 1227.673125,
-          "mad": 238.79087500000003
+          "median": 987.836667,
+          "mad": 11.950667000000067
         },
         "message_signing_ms": {
-          "median": 281.846542,
-          "mad": 0.9130420000000186
+          "median": 279.763375,
+          "mad": 2.5489579999999705
         },
         "issuance_proving_ms": {
-          "median": 70.102708,
-          "mad": 0.8689160000000129
+          "median": 69.786584,
+          "mad": 0.3247089999999986
         },
         "issuance_verification_ms": {
-          "median": 129.028167,
-          "mad": 0.2076669999999865
+          "median": 21.98625,
+          "mad": 0.15616599999999892
         },
         "showing_proving_ms": {
-          "median": 461.928958,
-          "mad": 1.140625
+          "median": 472.033251,
+          "mad": 0.5799579999999764
         },
         "showing_verification_ms": {
-          "median": 90.813041,
-          "mad": 0.15620900000000404
+          "median": 91.703375,
+          "mad": 0.6503749999999968
         },
         "allocated_bytes": {
-          "median": 3721612240,
-          "mad": 350666328
+          "median": 3386225792,
+          "mad": 5814152
         },
         "allocations": {
-          "median": 121686075,
-          "mad": 16769592
+          "median": 105084225,
+          "mad": 92450
         },
         "peak_rss_bytes": {
-          "median": 199294976,
-          "mad": 5554176
+          "median": 186728448,
+          "mad": 10207232
         },
         "issuance_proof_bytes": {
-          "median": 18643,
-          "mad": 64
+          "median": 18418,
+          "mad": 192
         },
         "presentation_bytes": {
-          "median": 36326,
-          "mad": 33
+          "median": 36389,
+          "mad": 32
         },
         "showing_proof_bytes": {
-          "median": 36285,
-          "mad": 33
+          "median": 36348,
+          "mad": 32
         },
         "proving_total_ms": {
-          "median": 532.109792,
-          "mad": 2.2926669999999376
+          "median": 541.480084,
+          "mad": 0.8969180000000279
         },
         "lifecycle_total_ms": {
-          "median": 753.0422070000001,
-          "mad": 0.9885400000000573
+          "median": 656.192918,
+          "mad": 2.5705019999999195
         }
       }
     },
@@ -678,69 +678,69 @@
       "security_target": "WF128",
       "optimization_goal": "speed",
       "manifest_digest": "cd898781c6ca63e27f407bf1e0eece57fa6c9b309869880a263e455ecbf09d0b",
-      "recorded_at": "2026-08-23T22:23:13.991301Z",
-      "report_sha256": "b4033a1f2d742ba7144423fdd6102715f14c5cea02ddb271814d4efb2293a0cd",
+      "recorded_at": "2026-08-25T23:08:39.078333Z",
+      "report_sha256": "9d7a360f63a781c30a9983f1517a895b0b87ca5163198b24ebf26ff9c4d304c5",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1497.037542,
-          "mad": 458.749376
+          "median": 1026.836959,
+          "mad": 13.692875999999956
         },
         "key_generation_ms": {
-          "median": 1464.207041,
-          "mad": 460.3767499999999
+          "median": 994.760042,
+          "mad": 15.050958000000037
         },
         "message_signing_ms": {
-          "median": 284.615542,
-          "mad": 1.5372500000000286
+          "median": 280.313125,
+          "mad": 1.359375
         },
         "issuance_proving_ms": {
-          "median": 45.034709,
-          "mad": 0.4470839999999967
+          "median": 44.788917,
+          "mad": 0.4011250000000004
         },
         "issuance_verification_ms": {
-          "median": 129.719916,
-          "mad": 0.43500099999999975
+          "median": 22.909542,
+          "mad": 0.632833999999999
         },
         "showing_proving_ms": {
-          "median": 284.1135,
-          "mad": 1.614040999999986
+          "median": 287.793375,
+          "mad": 2.029708000000028
         },
         "showing_verification_ms": {
-          "median": 92.240959,
-          "mad": 0.4661260000000027
+          "median": 91.427583,
+          "mad": 0.6833330000000046
         },
         "allocated_bytes": {
-          "median": 3954091728,
-          "mad": 668507944
+          "median": 3297876104,
+          "mad": 29105288
         },
         "allocations": {
-          "median": 138384251,
-          "mad": 33109078
+          "median": 105395115,
+          "mad": 375611
         },
         "peak_rss_bytes": {
-          "median": 122667008,
-          "mad": 4194304
+          "median": 121946112,
+          "mad": 1146880
         },
         "issuance_proof_bytes": {
-          "median": 19699,
-          "mad": 192
+          "median": 19731,
+          "mad": 32
         },
         "presentation_bytes": {
-          "median": 38604,
-          "mad": 95
+          "median": 38571,
+          "mad": 160
         },
         "showing_proof_bytes": {
-          "median": 38563,
-          "mad": 95
+          "median": 38530,
+          "mad": 160
         },
         "proving_total_ms": {
-          "median": 329.68008299999997,
-          "mad": 1.2092069999999353
+          "median": 331.681375,
+          "mad": 1.0681249999999523
         },
         "lifecycle_total_ms": {
-          "median": 551.640958,
-          "mad": 1.2782499999998436
+          "median": 448.046457,
+          "mad": 2.3610010000000443
         }
       }
     },
@@ -749,69 +749,69 @@
       "security_target": "WF128",
       "optimization_goal": "high-grinding",
       "manifest_digest": "28ec7b651060f5942a94a4806c1c92b21974dcedd47445790993259b4715e415",
-      "recorded_at": "2026-08-23T22:23:36.929048Z",
-      "report_sha256": "d5b8954a6f100ade81727ad059ae18c022e0e4b406080452dde3529cd0a1c2cb",
+      "recorded_at": "2026-08-25T23:08:58.935752Z",
+      "report_sha256": "8d2df8c894f68d02ab2da7dafebb4df2a443c323c5b0a5f48e63b5a78b32955d",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1038.526,
-          "mad": 17.74579200000005
+          "median": 1031.264084,
+          "mad": 20.83058399999993
         },
         "key_generation_ms": {
-          "median": 997.178458,
-          "mad": 8.784250000000043
+          "median": 997.677167,
+          "mad": 19.6723760000001
         },
         "message_signing_ms": {
-          "median": 276.173959,
-          "mad": 1.7362909999999943
+          "median": 271.104625,
+          "mad": 0.546875
         },
         "issuance_proving_ms": {
-          "median": 221.517333,
-          "mad": 6.152625999999998
+          "median": 209.599666,
+          "mad": 8.562957000000011
         },
         "issuance_verification_ms": {
-          "median": 112.284083,
-          "mad": 0.12745900000000177
+          "median": 20.515667,
+          "mad": 0.8770009999999999
         },
         "showing_proving_ms": {
-          "median": 724.248042,
-          "mad": 7.989417000000003
+          "median": 725.087084,
+          "mad": 11.967333000000053
         },
         "showing_verification_ms": {
-          "median": 87.7065,
-          "mad": 0.13979199999999992
+          "median": 86.469417,
+          "mad": 0.6346659999999957
         },
         "allocated_bytes": {
-          "median": 3601653312,
-          "mad": 18261232
+          "median": 3609367632,
+          "mad": 26441104
         },
         "allocations": {
-          "median": 105242402,
-          "mad": 230771
+          "median": 105306595,
+          "mad": 361274
         },
         "peak_rss_bytes": {
-          "median": 263045120,
-          "mad": 327680
+          "median": 263536640,
+          "mad": 720896
         },
         "issuance_proof_bytes": {
-          "median": 16594,
-          "mad": 32
+          "median": 16561,
+          "mad": 129
         },
         "presentation_bytes": {
-          "median": 32439,
-          "mad": 32
+          "median": 32471,
+          "mad": 96
         },
         "showing_proof_bytes": {
-          "median": 32398,
-          "mad": 32
+          "median": 32430,
+          "mad": 96
         },
         "proving_total_ms": {
-          "median": 938.114251,
-          "mad": 6.1645849999998745
+          "median": 944.450168,
+          "mad": 16.394127000000026
         },
         "lifecycle_total_ms": {
-          "median": 1138.498126,
-          "mad": 5.8676259999997455
+          "median": 1050.93425,
+          "mad": 14.08745900000008
         }
       }
     },
@@ -820,69 +820,69 @@
       "security_target": "BQ128-64",
       "optimization_goal": "size",
       "manifest_digest": "e1a7a3f85eaf089e523695d432c60a7c3750e3a414108c8444dac91abfb19e26",
-      "recorded_at": "2026-08-23T22:24:01.695271Z",
-      "report_sha256": "01ba042628f655f196bf90d8fb9859f334e98f9116205543f4bc630a1dce224a",
+      "recorded_at": "2026-08-25T23:09:23.5008Z",
+      "report_sha256": "8d51f82e8fb8ec358b772a152d7ba7d76907ba03fd6b1316b030c1145e07df9b",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1023.960583,
-          "mad": 4.821042000000034
+          "median": 1266.003124,
+          "mad": 214.96454199999994
         },
         "key_generation_ms": {
-          "median": 990.397458,
-          "mad": 4.355666999999926
+          "median": 1231.601209,
+          "mad": 215.30266600000004
         },
         "message_signing_ms": {
-          "median": 275.737125,
-          "mad": 1.2144999999999868
+          "median": 271.162375,
+          "mad": 1.6605829999999742
         },
         "issuance_proving_ms": {
-          "median": 235.292459,
-          "mad": 1.1907489999999825
+          "median": 238.382292,
+          "mad": 1.0613749999999982
         },
         "issuance_verification_ms": {
-          "median": 182.329958,
-          "mad": 1.061125000000004
+          "median": 29.57225,
+          "mad": 0.1529999999999987
         },
         "showing_proving_ms": {
-          "median": 897.292834,
-          "mad": 4.808124000000021
+          "median": 919.864833,
+          "mad": 6.613000000000056
         },
         "showing_verification_ms": {
-          "median": 103.51225,
-          "mad": 0.37145900000000154
+          "median": 101.909666,
+          "mad": 0.28237400000000434
         },
         "allocated_bytes": {
-          "median": 3688919728,
-          "mad": 4179688
+          "median": 4050916536,
+          "mad": 333765600
         },
         "allocations": {
-          "median": 105083611,
-          "mad": 66198
+          "median": 121966848,
+          "mad": 16509039
         },
         "peak_rss_bytes": {
-          "median": 302202880,
-          "mad": 376832
+          "median": 301924352,
+          "mad": 507904
         },
         "issuance_proof_bytes": {
-          "median": 27857,
-          "mad": 164
+          "median": 27889,
+          "mad": 132
         },
         "presentation_bytes": {
-          "median": 52936,
-          "mad": 132
+          "median": 53002,
+          "mad": 33
         },
         "showing_proof_bytes": {
-          "median": 52895,
-          "mad": 132
+          "median": 52961,
+          "mad": 33
         },
         "proving_total_ms": {
-          "median": 1133.574042,
-          "mad": 3.8193750000000364
+          "median": 1159.777333,
+          "mad": 5.109124999999949
         },
         "lifecycle_total_ms": {
-          "median": 1418.993251,
-          "mad": 4.251708999999892
+          "median": 1291.320332,
+          "mad": 7.058750999999802
         }
       }
     },
@@ -891,69 +891,69 @@
       "security_target": "BQ128-64",
       "optimization_goal": "balanced",
       "manifest_digest": "0897f916e6531301dde5259f796d46de26014e9e545d7412b185f00532c4314c",
-      "recorded_at": "2026-08-23T22:24:28.321741Z",
-      "report_sha256": "84c84de1a6abb3d42468722162e8b84738170665f6c89fa2d00f65aed4bebbb4",
+      "recorded_at": "2026-08-25T23:09:51.341808Z",
+      "report_sha256": "3ac2a6605da298a6a027bdc3ab3d5a3b26e5e0bf7902edaed0bc3cb8655d887d",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1027.756875,
-          "mad": 8.663917000000083
+          "median": 1490.775875,
+          "mad": 264.786709
         },
         "key_generation_ms": {
-          "median": 993.985958,
-          "mad": 10.528373999999985
+          "median": 1459.027459,
+          "mad": 264.8664160000001
         },
         "message_signing_ms": {
-          "median": 278.408833,
-          "mad": 1.055374000000029
+          "median": 277.69275,
+          "mad": 2.356208000000038
         },
         "issuance_proving_ms": {
-          "median": 100.360333,
-          "mad": 0.5685420000000079
+          "median": 103.634583,
+          "mad": 1.4659169999999904
         },
         "issuance_verification_ms": {
-          "median": 183.040041,
-          "mad": 0.20370900000000347
+          "median": 30.254209,
+          "mad": 0.5026660000000014
         },
         "showing_proving_ms": {
-          "median": 457.896583,
-          "mad": 1.201041000000032
+          "median": 469.04224899999997,
+          "mad": 5.739872999999989
         },
         "showing_verification_ms": {
-          "median": 104.5055,
-          "mad": 0.3854999999999933
+          "median": 104.31125,
+          "mad": 1.1861669999999975
         },
         "allocated_bytes": {
-          "median": 3385699256,
-          "mad": 9644312
+          "median": 4072377888,
+          "mad": 404931280
         },
         "allocations": {
-          "median": 105140668,
-          "mad": 107501
+          "median": 138449725,
+          "mad": 17483760
         },
         "peak_rss_bytes": {
-          "median": 179650560,
-          "mad": 6717440
+          "median": 180813824,
+          "mad": 7323648
         },
         "issuance_proof_bytes": {
           "median": 28676,
-          "mad": 66
+          "mad": 132
         },
         "presentation_bytes": {
-          "median": 54629,
-          "mad": 100
+          "median": 54662,
+          "mad": 34
         },
         "showing_proof_bytes": {
-          "median": 54588,
-          "mad": 100
+          "median": 54621,
+          "mad": 34
         },
         "proving_total_ms": {
-          "median": 557.9467910000001,
-          "mad": 1.576249999999959
+          "median": 571.975583,
+          "mad": 3.5727070000000367
         },
         "lifecycle_total_ms": {
-          "median": 847.111875,
-          "mad": 1.3580819999999676
+          "median": 705.9422500000001,
+          "mad": 3.4025430000001506
         }
       }
     },
@@ -962,69 +962,69 @@
       "security_target": "BQ128-64",
       "optimization_goal": "speed",
       "manifest_digest": "ae83f6673fca2f8bb4efbb67d8e52606009f5365968aa225d622ff533dd00610",
-      "recorded_at": "2026-08-23T22:24:51.274899Z",
-      "report_sha256": "f15b15a608eadd367bbea2281e0e453fde99b53b831c50f317f536f219fbbc5f",
+      "recorded_at": "2026-08-25T23:10:14.478681Z",
+      "report_sha256": "0b56bd1ef1104ff6ca306fbcb8dd2141e22b9c63956b9f5952a5359d92f678a4",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1035.724583,
-          "mad": 10.619001000000026
+          "median": 1029.692833,
+          "mad": 9.804083000000105
         },
         "key_generation_ms": {
-          "median": 1001.79025,
-          "mad": 9.785583999999972
+          "median": 996.98,
+          "mad": 10.421334000000002
         },
         "message_signing_ms": {
-          "median": 283.4115,
-          "mad": 2.9483749999999986
+          "median": 281.590167,
+          "mad": 1.559000000000026
         },
         "issuance_proving_ms": {
-          "median": 65.111333,
-          "mad": 0.5619580000000042
+          "median": 65.696833,
+          "mad": 0.897584000000009
         },
         "issuance_verification_ms": {
-          "median": 184.277792,
-          "mad": 0.8932499999999948
+          "median": 30.355917,
+          "mad": 0.1423749999999977
         },
         "showing_proving_ms": {
-          "median": 328.461458,
-          "mad": 2.5736249999999927
+          "median": 332.36366699999996,
+          "mad": 2.3750400000000127
         },
         "showing_verification_ms": {
-          "median": 106.401667,
-          "mad": 0.17020800000000236
+          "median": 106.74875,
+          "mad": 0.2710000000000008
         },
         "allocated_bytes": {
-          "median": 3292148632,
-          "mad": 9117440
+          "median": 3307735256,
+          "mad": 15755112
         },
         "allocations": {
-          "median": 105124802,
-          "mad": 144446
+          "median": 105261224,
+          "mad": 203669
         },
         "peak_rss_bytes": {
-          "median": 126500864,
-          "mad": 16367616
+          "median": 132366336,
+          "mad": 11026432
         },
         "issuance_proof_bytes": {
-          "median": 30038,
-          "mad": 198
+          "median": 29972,
+          "mad": 99
         },
         "presentation_bytes": {
-          "median": 57811,
-          "mad": 133
+          "median": 57876,
+          "mad": 132
         },
         "showing_proof_bytes": {
-          "median": 57770,
-          "mad": 133
+          "median": 57835,
+          "mad": 132
         },
         "proving_total_ms": {
-          "median": 392.86525,
-          "mad": 3.610666999999978
+          "median": 398.182667,
+          "mad": 1.948458999999957
         },
         "lifecycle_total_ms": {
-          "median": 683.2655430000001,
-          "mad": 3.4556649999999536
+          "median": 535.475458,
+          "mad": 1.494416000000001
         }
       }
     },
@@ -1033,69 +1033,69 @@
       "security_target": "BQ128-128",
       "optimization_goal": "size",
       "manifest_digest": "1b4a84068c052e051ce693e42893e92cc0113fb2774b5a666a97d5f3bf170275",
-      "recorded_at": "2026-08-23T22:25:12.883031Z",
-      "report_sha256": "8bc4ee1232d3bc81f034699bed6fc1694346f3fe4f885504353fdf284db623ba",
+      "recorded_at": "2026-08-25T23:10:35.62997Z",
+      "report_sha256": "8d1d72fdf24e74797846d8c77f092a985e865a93c170be897ad4080f540fe71a",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1036.887792,
-          "mad": 14.687833000000069
+          "median": 1243.951042,
+          "mad": 239.05633399999988
         },
         "key_generation_ms": {
-          "median": 1003.9945,
-          "mad": 16.32766700000002
+          "median": 1211.946167,
+          "mad": 239.55008400000008
         },
         "message_signing_ms": {
-          "median": 274.8745,
-          "mad": 1.140375000000006
+          "median": 273.18875,
+          "mad": 1.205791999999974
         },
         "issuance_proving_ms": {
-          "median": 383.131833,
-          "mad": 2.4865420000000427
+          "median": 396.70075,
+          "mad": 3.007541999999944
         },
         "issuance_verification_ms": {
-          "median": 242.399125,
-          "mad": 0.8225840000000062
+          "median": 40.369875,
+          "mad": 0.08045800000000014
         },
         "showing_proving_ms": {
-          "median": 930.709167,
-          "mad": 3.3988749999999754
+          "median": 957.9288740000001,
+          "mad": 2.2774990000000344
         },
         "showing_verification_ms": {
-          "median": 124.303875,
-          "mad": 0.533332999999999
+          "median": 122.883708,
+          "mad": 1.1646659999999969
         },
         "allocated_bytes": {
-          "median": 3817963728,
-          "mad": 28556296
+          "median": 4133689720,
+          "mad": 340429096
         },
         "allocations": {
-          "median": 105439451,
-          "mad": 395155
+          "median": 121700663,
+          "mad": 16647353
         },
         "peak_rss_bytes": {
-          "median": 382435328,
-          "mad": 360448
+          "median": 383057920,
+          "mad": 425984
         },
         "issuance_proof_bytes": {
-          "median": 41863,
-          "mad": 147
+          "median": 42108,
+          "mad": 98
         },
         "presentation_bytes": {
-          "median": 75609,
-          "mad": 147
+          "median": 75462,
+          "mad": 50
         },
         "showing_proof_bytes": {
-          "median": 75568,
-          "mad": 147
+          "median": 75421,
+          "mad": 50
         },
         "proving_total_ms": {
-          "median": 1313.053833,
-          "mad": 2.6117079999999078
+          "median": 1355.359667,
+          "mad": 5.551458000000139
         },
         "lifecycle_total_ms": {
-          "median": 1681.1015,
-          "mad": 3.18816599999991
+          "median": 1519.945376,
+          "mad": 5.853999000000158
         }
       }
     },
@@ -1104,69 +1104,69 @@
       "security_target": "BQ128-128",
       "optimization_goal": "balanced",
       "manifest_digest": "843e0d7d1e14fc0bbf615970a1ae37e5e328d2ad4401cc4603b7fd9497c2f174",
-      "recorded_at": "2026-08-23T22:25:42.531886Z",
-      "report_sha256": "eeee74b982454ccece9542cf3e560f851e81f77ad78352f5a97c73bbbbfdb042",
+      "recorded_at": "2026-08-25T23:11:04.751305Z",
+      "report_sha256": "8a35ef27480d9b5269d47b30291f5ddc714c1e2a4c764c844292a7893d99a8cb",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1268.039,
-          "mad": 235.55658300000005
+          "median": 1021.076292,
+          "mad": 11.023165999999947
         },
         "key_generation_ms": {
-          "median": 1233.102375,
-          "mad": 237.30220899999995
+          "median": 988.064167,
+          "mad": 11.145624999999995
         },
         "message_signing_ms": {
-          "median": 277.27975,
-          "mad": 1.173166999999978
+          "median": 276.40975,
+          "mad": 3.0012910000000375
         },
         "issuance_proving_ms": {
-          "median": 179.151584,
-          "mad": 0.38049999999998363
+          "median": 185.357167,
+          "mad": 0.7433330000000069
         },
         "issuance_verification_ms": {
-          "median": 239.514041,
-          "mad": 1.2299989999999923
+          "median": 40.708416,
+          "mad": 0.3677509999999984
         },
         "showing_proving_ms": {
-          "median": 569.301084,
-          "mad": 2.8865410000000793
+          "median": 583.201375,
+          "mad": 2.981667000000016
         },
         "showing_verification_ms": {
-          "median": 126.562459,
-          "mad": 0.9928740000000005
+          "median": 125.395625,
+          "mad": 0.6910829999999919
         },
         "allocated_bytes": {
-          "median": 3846182760,
-          "mad": 352311504
+          "median": 3511071976,
+          "mad": 28072528
         },
         "allocations": {
-          "median": 122011048,
-          "mad": 16776164
+          "median": 105404369,
+          "mad": 378480
         },
         "peak_rss_bytes": {
-          "median": 213385216,
-          "mad": 1343488
+          "median": 214401024,
+          "mad": 7553024
         },
         "issuance_proof_bytes": {
-          "median": 43141,
-          "mad": 293
+          "median": 43288,
+          "mad": 244
         },
         "presentation_bytes": {
-          "median": 77729,
+          "median": 77827,
           "mad": 147
         },
         "showing_proof_bytes": {
-          "median": 77688,
+          "median": 77786,
           "mad": 147
         },
         "proving_total_ms": {
-          "median": 747.790709,
-          "mad": 3.0695839999999635
+          "median": 769.2535,
+          "mad": 3.1322079999999914
         },
         "lifecycle_total_ms": {
-          "median": 1112.71325,
-          "mad": 3.7639580000000024
+          "median": 935.401667,
+          "mad": 4.651917000000026
         }
       }
     },
@@ -1175,69 +1175,69 @@
       "security_target": "BQ128-128",
       "optimization_goal": "speed",
       "manifest_digest": "264a654f0ce172d47c73772624c8498d1851a243ef89ad052faadad1d5372b1f",
-      "recorded_at": "2026-08-23T22:26:08.978674Z",
-      "report_sha256": "967ffb4ceb9357ffe2371f59ec647e242ad0d103432fe4ab62482b0efc963057",
+      "recorded_at": "2026-08-25T23:11:29.893468Z",
+      "report_sha256": "352d007446d04543868d0dd0d2c838904e080259fc49cc7e5ed5190fceeeff87",
       "runs": 7,
       "summary": {
         "setup_ms": {
-          "median": 1514.786584,
-          "mad": 250.56070899999986
+          "median": 1250.544667,
+          "mad": 231.5603749999999
         },
         "key_generation_ms": {
-          "median": 1481.22475,
-          "mad": 250.67666700000018
+          "median": 1217.178625,
+          "mad": 231.04937500000005
         },
         "message_signing_ms": {
-          "median": 281.800542,
-          "mad": 1.640833999999984
+          "median": 282.304,
+          "mad": 1.8029169999999795
         },
         "issuance_proving_ms": {
-          "median": 93.121583,
-          "mad": 0.3516249999999985
+          "median": 93.796834,
+          "mad": 0.6073319999999995
         },
         "issuance_verification_ms": {
-          "median": 240.16825,
-          "mad": 0.8770419999999888
+          "median": 39.895458,
+          "mad": 0.3760420000000053
         },
         "showing_proving_ms": {
-          "median": 374.641458,
-          "mad": 2.053541999999993
+          "median": 380.53274999999996,
+          "mad": 1.7280000000000086
         },
         "showing_verification_ms": {
-          "median": 126.602333,
-          "mad": 0.4122079999999926
+          "median": 124.338541,
+          "mad": 1.3143750000000125
         },
         "allocated_bytes": {
-          "median": 4017441224,
-          "mad": 365488488
+          "median": 4020077104,
+          "mad": 346684464
         },
         "allocations": {
-          "median": 138663023,
-          "mad": 16956938
+          "median": 138624607,
+          "mad": 16702267
         },
         "peak_rss_bytes": {
-          "median": 130695168,
-          "mad": 8634368
+          "median": 148553728,
+          "mad": 6881280
         },
         "issuance_proof_bytes": {
-          "median": 45811,
-          "mad": 294
+          "median": 45713,
+          "mad": 196
         },
         "presentation_bytes": {
-          "median": 83035,
-          "mad": 48
+          "median": 82888,
+          "mad": 342
         },
         "showing_proof_bytes": {
-          "median": 82994,
-          "mad": 48
+          "median": 82847,
+          "mad": 342
         },
         "proving_total_ms": {
-          "median": 467.86125,
-          "mad": 2.568667000000005
+          "median": 474.689125,
+          "mad": 3.3759149999999636
         },
         "lifecycle_total_ms": {
-          "median": 833.0546659999999,
-          "mad": 2.211623999999915
+          "median": 640.610542,
+          "mad": 3.772709000000077
         }
       }
     }

@@ -20,11 +20,11 @@ import (
 )
 
 const (
-	acceptedDigest        = "7b4d8cd95cc8ceda8b6f2dac5456354b2e67e42a04396873f46c57c0c82a7577"
-	campaignDigest        = "8bae902c9b24a33ce236c54f0af4a9a76c5d0c2177ace38529c695a7be695b14"
-	supplementDigest      = "2b9cc56b5be3040a84765d8ce87091c771dc117068e2e87b097eafa849a0f0a8"
-	acceptedSourceCommit  = "a9f8754c382130e8a1c14a6035c291121d7ff671"
-	acceptedCampaignID    = "publication-native-leaf-m5-pro-a9f8754"
+	acceptedDigest        = "544a0c278904640430db8f49e072d44737eb845d204d108ee561494cfce6a135"
+	campaignDigest        = "d721550deda3a0ffa1e6fdfcdb375b3f58279d1dac3031d858a2559a54ab3a91"
+	supplementDigest      = "dfaebfc51e9cd5e498851062b4f5342a8e8650c0bd10e3377f07fe366802bff8"
+	acceptedSourceCommit  = "2dc8b76cad1468ea5f8f2c5fcd4e92f070aff97d"
+	acceptedCampaignID    = "publication-native-leaf-m5-pro-2dc8b76"
 	acceptedBackend       = "sha3=arm64-sha3;formal=arm64-neon-u32x4;decs-leaf=arm64-neon+xkcp-shake256x4"
 	supplementSchema      = "spruce.accepted-timing-boundaries"
 	acceptedSchema        = "spruce.accepted-results"
@@ -138,11 +138,12 @@ type acceptedResults struct {
 }
 
 type timingRun struct {
-	Run                   int     `json:"run"`
-	Report                string  `json:"report"`
-	SHA256                string  `json:"sha256"`
-	ShowingPreparationMS  float64 `json:"showing_preparation_ms"`
-	ShowingConstructionMS float64 `json:"showing_construction_ms"`
+	Run                       int     `json:"run"`
+	Report                    string  `json:"report"`
+	SHA256                    string  `json:"sha256"`
+	ShowingPreparationMS      float64 `json:"showing_preparation_ms"`
+	ShowingConstructionMS     float64 `json:"showing_construction_ms"`
+	ShowingVerificationCoreMS float64 `json:"showing_verification_core_ms"`
 }
 
 type timingProfile struct {
@@ -287,7 +288,7 @@ func validateSupplement(supplement timingSupplement, accepted acceptedResults) e
 		}
 		for runIndex, run := range profile.Runs {
 			if run.Run != runIndex+1 || run.Report == "" || filepath.IsAbs(run.Report) || !validDigest(run.SHA256) ||
-				run.ShowingPreparationMS <= 0 || run.ShowingConstructionMS <= 0 {
+				run.ShowingPreparationMS <= 0 || run.ShowingConstructionMS <= 0 || run.ShowingVerificationCoreMS <= 0 {
 				return fmt.Errorf("timing supplement %s run %d is invalid", profile.ProfileID, runIndex+1)
 			}
 		}
@@ -299,8 +300,8 @@ func validateSupplement(supplement timingSupplement, accepted acceptedResults) e
 			return fmt.Errorf("timing supplement %s does not reproduce the legacy combined showing boundary", profile.ProfileID)
 		}
 	}
-	if math.Abs(supplement.SupportingAveragesMS.IssuerKeyGenerationMS-1214.5) > .05 ||
-		math.Abs(supplement.SupportingAveragesMS.MessageSigningMS-281.5) > .05 {
+	if math.Abs(supplement.SupportingAveragesMS.IssuerKeyGenerationMS-1218.4) > .05 ||
+		math.Abs(supplement.SupportingAveragesMS.MessageSigningMS-281.0) > .05 {
 		return fmt.Errorf("supporting lifecycle averages do not match the accepted values")
 	}
 	return nil
@@ -323,7 +324,7 @@ func buildSupplement(evidence string, accepted acceptedResults) (timingSupplemen
 	var keyGenerationTotal, signingTotal float64
 	var total int
 	for index, acceptedProfile := range accepted.Profiles {
-		workspacePattern := filepath.Join(root, "workspaces", fmt.Sprintf("%02d-%s", index+1, acceptedProfile.ProfileID), "attempt-1", "measurement-runs", "run-*-attempt-*", "reports", "profile-run.json")
+		workspacePattern := filepath.Join(root, "workspaces", fmt.Sprintf("%02d-%s", index+1, acceptedProfile.ProfileID), "attempt-1", "benchmark-runs", "run-*-attempt-*", "reports", "profile-run.json")
 		paths, err := filepath.Glob(workspacePattern)
 		if err != nil || len(paths) != 7 {
 			return timingSupplement{}, fmt.Errorf("external profile %s has %d lifecycle reports, want 7", acceptedProfile.ProfileID, len(paths))
@@ -344,8 +345,9 @@ func buildSupplement(evidence string, accepted acceptedResults) (timingSupplemen
 			}
 			profile.Runs = append(profile.Runs, timingRun{
 				Run: runIndex + 1, Report: filepath.ToSlash(relative), SHA256: digestBytes(raw),
-				ShowingPreparationMS:  report.Result.Showing.ComponentsMS["proof_prepare"],
-				ShowingConstructionMS: report.Result.Showing.ComponentsMS["proof_core"],
+				ShowingPreparationMS:      report.Result.Showing.ComponentsMS["proof_prepare"],
+				ShowingConstructionMS:     report.Result.Showing.ComponentsMS["proof_core"],
+				ShowingVerificationCoreMS: report.Result.Showing.ComponentsMS["external_verifier_core"],
 			})
 			keyGenerationTotal += report.Result.KeyGenerationMS
 			signingTotal += report.Result.MessageSigningMS
@@ -387,16 +389,17 @@ func renderMarkdown(accepted acceptedResults, supplement timingSupplement) strin
 	fmt.Fprintf(&builder, "- Machine: %s; %s\n", accepted.HostModel, accepted.Machine.Description)
 	fmt.Fprintf(&builder, "- Runtime: %s; backend `%s`; %d workers\n", accepted.GoVersion, accepted.Backend, accepted.Workers)
 	fmt.Fprintf(&builder, "- Runs: %d fresh-process, cold-start lifecycles per profile (%d total); no warm-ups\n\n", accepted.RunsPerProfile, accepted.TotalRuns)
-	builder.WriteString("Medians are shown with median absolute deviation (MAD). Issuance construction is the issuance proof-building call. Showing preparation is `proof_prepare`; showing construction is `proof_core`. Setup, key generation, signing, encoding, decoding, and verification are not included in the construction columns.\n\n")
-	builder.WriteString("| Profile | Issuance construction | Issuance verification | Showing preparation | Showing construction | Showing verification | Issuance proof | Showing proof | Presentation |\n")
-	builder.WriteString("| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n")
+	builder.WriteString("Medians are shown with median absolute deviation (MAD). Issuance construction is the issuance proof-building call. Showing preparation is `proof_prepare`; showing construction is `proof_core`. The showing proof-verification core is separated from the complete external-verifier total. Setup, key generation, signing, encoding, and decoding are not included in proof-core columns.\n\n")
+	builder.WriteString("| Profile | Issuance construction | Issuance verification core | Showing preparation | Showing construction | Showing verification core | Showing verifier total | Issuance proof | Showing proof | Presentation |\n")
+	builder.WriteString("| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n")
 	for index, profile := range accepted.Profiles {
 		preparation := timingStatistic(supplement.Profiles[index].Runs, func(run timingRun) float64 { return run.ShowingPreparationMS })
 		construction := timingStatistic(supplement.Profiles[index].Runs, func(run timingRun) float64 { return run.ShowingConstructionMS })
-		fmt.Fprintf(&builder, "| `%s` | %s | %s | %s | %s | %s | %s | %s | %s |\n",
+		verificationCore := timingStatistic(supplement.Profiles[index].Runs, func(run timingRun) float64 { return run.ShowingVerificationCoreMS })
+		fmt.Fprintf(&builder, "| `%s` | %s | %s | %s | %s | %s | %s | %s | %s | %s |\n",
 			profile.ProfileID,
 			formatMS(profile.Summary.IssuanceProvingMS), formatMS(profile.Summary.IssuanceVerificationMS),
-			formatMS(preparation), formatMS(construction), formatMS(profile.Summary.ShowingVerificationMS),
+			formatMS(preparation), formatMS(construction), formatMS(verificationCore), formatMS(profile.Summary.ShowingVerificationMS),
 			formatKB(profile.Summary.IssuanceProofBytes), formatKB(profile.Summary.ShowingProofBytes), formatKB(profile.Summary.PresentationBytes))
 	}
 	builder.WriteString("\nSupporting lifecycle averages across all 119 runs:\n\n")

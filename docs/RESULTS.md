@@ -27,10 +27,10 @@ Signatures and Anonymous Rate-Limiting Credentials.”**
 
 ## Accepted provenance
 
-- Source commit: `a9f8754c382130e8a1c14a6035c291121d7ff671`
-- Campaign: `publication-native-leaf-m5-pro-a9f8754`
-- Campaign manifest SHA-256: `8bae902c9b24a33ce236c54f0af4a9a76c5d0c2177ace38529c695a7be695b14`
-- Accepted JSON SHA-256: `7b4d8cd95cc8ceda8b6f2dac5456354b2e67e42a04396873f46c57c0c82a7577`
+- Source commit: `2dc8b76cad1468ea5f8f2c5fcd4e92f070aff97d`
+- Campaign: `publication-native-leaf-m5-pro-2dc8b76`
+- Campaign manifest SHA-256: `d721550deda3a0ffa1e6fdfcdb375b3f58279d1dac3031d858a2559a54ab3a91`
+- Accepted JSON SHA-256: `544a0c278904640430db8f49e072d44737eb845d204d108ee561494cfce6a135`
 - Machine: Apple M5 Pro; 15 workers; Go 1.26.5
 - Backends: `arm64-sha3`, `arm64-neon-u32x4`,
   `arm64-neon+xkcp-shake256x4`
@@ -39,9 +39,11 @@ Signatures and Anonymous Rate-Limiting Credentials.”**
 
 `results/accepted.json` remains byte-identical to the accepted campaign and
 primarily stores the older combined showing boundary.
-`results/accepted-timing-boundaries.json` supplies exact `proof_prepare` and
-`proof_core` values, relative evidence paths, and report hashes. It is bound
-to the accepted JSON, campaign manifest, source commit, and campaign ID.
+`results/accepted-timing-boundaries.json` supplies exact `proof_prepare`,
+`proof_core`, and `external_verifier_core` values, relative evidence paths,
+and report hashes. It is bound to the accepted JSON, campaign manifest, source
+commit, and campaign ID. The complete external-verifier measurement remains a
+separately labelled operational boundary in the accepted aggregates.
 
 `evidence/native-m5-pro/path-relativization-manifest.json` identifies the 17
 transformed JSON fields (15 artifact locators, `result.output_dir`, and
@@ -51,7 +53,7 @@ The original bytes are not present, so the anonymous artifact cannot by itself
 prove that a derivative differs from its original only in those fields.
 
 The supplement also records supporting averages across all 119 runs:
-1,214.5 ms for issuer NTRU key generation and 281.5 ms for the message-signing
+1,218.4 ms for issuer NTRU key generation and 281.0 ms for the message-signing
 call. These are supporting lifecycle values, not profile-dependent SmallWood
 construction metrics.
 

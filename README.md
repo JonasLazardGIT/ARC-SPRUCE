@@ -109,8 +109,9 @@ Validate the checked-in accepted aggregates and timing-boundary supplement:
 ```
 
 The included anonymous-review evidence rehashes the byte-identical campaign
-manifest and 17 measurement reports, then rederives the detailed timing split
-from all 119 path-relativized lifecycle derivatives:
+manifest and 17 measurement reports, then rederives the detailed construction
+and proof-verification timing split from all 119 path-relativized lifecycle
+derivatives. Complete external-verifier timings remain separately labelled:
 
 ```sh
 ./bin/spruce results validate \

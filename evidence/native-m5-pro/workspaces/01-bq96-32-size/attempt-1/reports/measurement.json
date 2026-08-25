@@ -1,326 +1,486 @@
 {
-  "schema": "spruce.measurement-report",
+  "schema": "spruce.benchmark-report",
+  "paper": {
+    "title": "ARC-SPRUCE: Post-Quantum Blind Signatures and Anonymous Rate-Limiting Credentials",
+    "sections": [
+      "Section 5: Encoding Relations for SmallWood",
+      "Section 6: Concrete Parameters and Implementation"
+    ],
+    "implementation_scope": "Section 5 compiled hidden-nonce statement",
+    "measurement_scope": "live measurement; not accepted Section 6 evidence"
+  },
   "profile_id": "bq96-32-size",
   "security_target": "BQ96-32",
   "optimization_goal": "size",
   "manifest_digest": "4da7176ffe1628774741a7d58b0fb326616f0072ff89c5c91e4e1b4b4a5e6b25",
-  "recorded_at": "2026-08-23T22:19:37.278672Z",
+  "recorded_at": "2026-08-25T23:05:12.731108Z",
   "source": {
-    "commit": "a9f8754c382130e8a1c14a6035c291121d7ff671",
-    "digest": "6af571a6e2015fcff7b057612090fd835f23e31858f43c126855a85f041028cd",
+    "commit": "2dc8b76cad1468ea5f8f2c5fcd4e92f070aff97d",
+    "digest": "bfedc126c61c93bf806562d61c723bf38c61dd1891791c7341ec2c90b7229dab",
     "git_modified": false
   },
-  "build_digest": "7aa3ec279dfc5b7443f66df4f70b5f8e768c9d6a2428268063bf035b3282d339",
+  "build_digest": "2342f694fbdb692477d32adea9ded191b362c0463375585f4514a54b40cecadb",
   "machine": {
     "digest": "e0722b98f0a3911473719bd6af4f05b6dea1c26d51c504f4bf9a216ae63bc733",
     "description": "darwin/arm64 · 15 CPUs · GOMAXPROCS=15"
   },
   "go_version": "go1.26.5",
-  "backend": "sha3=arm64-sha3;formal=arm64-neon-u32x4;decs-leaf=arm64-neon+xkcp-shake256x4",
+  "backend": {
+    "build_mode": "native-arm64",
+    "sha3": "arm64-sha3",
+    "formal_evaluation": "arm64-neon-u32x4",
+    "decs_leaves": "arm64-neon+xkcp-shake256x4",
+    "leaf_batch_width": 4,
+    "leaf_chunk_leaves": 256,
+    "fallback_policy": "scalar-for-unsupported-plan-or-tail"
+  },
   "workers": 15,
-  "execution": "optimized",
-  "cache_scope": "lifecycle-start",
-  "cache_state": "cold",
-  "warmup_runs": 0,
+  "execution": "fresh-process-lifecycle",
   "runs": [
     {
       "run": 1,
-      "setup_ms": 1482.3785,
-      "key_generation_ms": 1447.568459,
-      "message_signing_ms": 270.898625,
-      "issuance_proving_ms": 253.983833,
-      "issuance_verification_ms": 126.889167,
-      "showing_proving_ms": 883.891875,
-      "showing_verification_ms": 89.355,
-      "allocated_bytes": 4397982880,
-      "allocations": 138481733,
-      "peak_rss_bytes": 319078400,
+      "verified": true,
+      "setup_ms": 980.463916,
+      "key_generation_ms": 950.061083,
+      "message_signing_ms": 275.578,
+      "issuance_construction_ms": 241.851417,
+      "issuance_verification_ms": 21.339209,
+      "showing_preparation_ms": 138.585666,
+      "showing_construction_ms": 746.50775,
+      "showing_self_verification_ms": 29.88975,
+      "showing_canonical_encode_ms": 6.207792,
+      "showing_canonical_decode_ms": 6.308459,
+      "showing_canonical_self_verification_ms": 29.424458,
+      "showing_external_verification_ms": 89.548916,
+      "allocated_bytes": 3708705656,
+      "allocations": 105079992,
+      "peak_rss_bytes": 320471040,
       "canonical_sizes": {
-        "issuance_proof_bytes": 16737,
-        "showing_proof_bytes": 33658,
-        "presentation_bytes": 33691
+        "issuance_proof_bytes": 16801,
+        "showing_proof_bytes": 33701,
+        "presentation_bytes": 33734
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "6183671539c3b8c76de8ac052ad8639d0ba7bf5dff44a97e8d5dfc1b60304332",
-        "commit_request": "90d90dd8af9bb132451eba15b6b85e78f06cd186266fcbeed06a1906007d0f7c",
-        "holder_nonce_usage": "62eb2507e9393b6c4d39914eacd51706d9a7ebe05ab06658075c2c71f81cac9e",
-        "holder_secret": "30831cf67d250f89749ec069930d5d756d199f630b62d9696ce483a5922b3097",
+        "b_matrix": "e66890f00b75f15e75fcc00899aa97a119b4ea48a98c4b723aa891c4d876edec",
+        "commit_request": "ddbdb388c6d009754471ea45a3efaf5100252b18e8deaa7b5fa48eaa3d486d81",
+        "holder_nonce_usage": "89ee9de45d0d0c789a8d218b8f528eeb9efe0605276ca46b30433734709efc9e",
+        "holder_secret": "025e8189231842a3be6b46b925962629dc930a87699cf920f23dd6d1d5655297",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "007a75f35eb031b0af97d2bfb17915153fa871e45603651896f896d083e04d8a",
-        "private_key": "e7a5ede649e5bf6dbd29480b9cae2bc0c3d053accbf9711c6e9bbe5e0fa1dba2",
-        "public_key": "148569797535fa7b725ff0fe48a4a8c5d22bbf09700ec0a74ca56c054e64f7a0",
-        "public_params": "8920d7cadbea0e8b44ec3a7c234a79c463f7d75271d577387e8424a28d6f4592",
-        "response": "fd7dd2838ef64190a74c26fa3b7705539a392a88f0933230153f4ec9b9f577b3",
-        "signature": "d44b03b25e44c455162d65128201b42b17cfefd915a04464c7e0f145fc352f5c",
-        "state": "ad5ca5a6611e111a217d7d58129042a8f4ace934c50e4ae4366a78cc6a26db46",
-        "submission": "c3c217687e660f1fb5e652074c9339911d2e2b046a86fdf5230514d6b03d60a7",
-        "verifier_key": "ae8ca775557ebc1826946fe64e4d6914c08933ad41f962d6ed5b7f6e1479c302",
-        "verifier_state": "61f20c59cb094b0c4f070df404e29403040d5ed9868b3ca3b4abcd3bf9dc933a"
+        "presentation": "9942462066153d10b068fcc8afccb28a4f2be4b706f5271e47d87d532369a26c",
+        "private_key": "faa65b955df09b9e8f049ca071e6ea716e4e309fd5c2be445ce05867e6855986",
+        "public_key": "97e969fc56238343f5f165867ca611b5c8c2e50c9a9dfe69c8a7824862e6d06a",
+        "public_params": "b5e53e21d132f54aadf1632212d73de1b210647541972bb5dafd37978132f1ee",
+        "response": "0f790fa4b96e196efa0bb52d456789afe5bbac9dfe920344d653deaca0fd18af",
+        "signature": "ca6d6708886981a9b6cb1358bf677890bb351960320025bddda5f88ee76530b6",
+        "state": "02690541c25f3ba41412952fd8aad8cfc332619443e757ebbd118a635857cb01",
+        "submission": "0c0407c6fc06161e2cfef360970396129b8a82d1baaa1b1d87897810d450ba97",
+        "verifier_key": "2e8ddaf9528141d0ee6fac0bb341a4f68bcb140581a8550461a449f295fe9b5c",
+        "verifier_state": "d60a1cf71bfb68956629708c20c93a06fec2632910af3393d74fe08fc1e14cc9"
       }
     },
     {
       "run": 2,
-      "setup_ms": 1021.9875,
-      "key_generation_ms": 987.415833,
-      "message_signing_ms": 271.260667,
-      "issuance_proving_ms": 237.330583,
-      "issuance_verification_ms": 127.476666,
-      "showing_proving_ms": 879.774042,
-      "showing_verification_ms": 90.452625,
-      "allocated_bytes": 3699314208,
-      "allocations": 105003922,
-      "peak_rss_bytes": 319111168,
+      "verified": true,
+      "setup_ms": 1008.017959,
+      "key_generation_ms": 972.493584,
+      "message_signing_ms": 271.71025,
+      "issuance_construction_ms": 239.775625,
+      "issuance_verification_ms": 21.499667,
+      "showing_preparation_ms": 145.752083,
+      "showing_construction_ms": 745.037041,
+      "showing_self_verification_ms": 30.638167,
+      "showing_canonical_encode_ms": 6.28075,
+      "showing_canonical_decode_ms": 6.202208,
+      "showing_canonical_self_verification_ms": 29.432084,
+      "showing_external_verification_ms": 88.004583,
+      "allocated_bytes": 3726176776,
+      "allocations": 105262502,
+      "peak_rss_bytes": 318013440,
       "canonical_sizes": {
         "issuance_proof_bytes": 16758,
-        "showing_proof_bytes": 33657,
-        "presentation_bytes": 33690
+        "showing_proof_bytes": 33846,
+        "presentation_bytes": 33879
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "f1cd609814a365fc7cb3927632a7707f8e2da964b7f4442e3c5c33832392d6b2",
-        "commit_request": "fc8527e102d994b1e519b63e66faaff050ab00b5b7720618d257c00b841e21f2",
-        "holder_nonce_usage": "c36bc5cc7b76e91aa81638093212c8fe0405e6c545a35eccb0014fc0fdddb81d",
-        "holder_secret": "9eed4b9922b5ab41c997abca77768aadd2c13f8f1b5f385daa952b103ea73fd5",
+        "b_matrix": "a4494a01ebb34bde2c7a8811d1f49eade855ce133b69c698ec906c516a9a07d0",
+        "commit_request": "7e9e2d2b6df75e4d037d1536b4cbe6ce6883bf9c4eea9f6c000dac4f113eaf21",
+        "holder_nonce_usage": "771d25cfab4965465705bf361650e38aaf341fd281dafcaae4ff8d040c6331d1",
+        "holder_secret": "640c975c8ab735b5a3402055a503e73f97aece61b6f9ff858fc6f5be27699543",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "61abe1adc2f528d7027f057ccace14df66b7af1bfdaf0f7af7df8bd25c0dbc36",
-        "private_key": "0a8eb7fd788223b547605146b94a865d40b239b60d56dea0e84b6374845bc7c3",
-        "public_key": "24c6b85e16ea2e1dd54bb0b53b18f07a4b2c57c0585821616d2e4012c989e417",
-        "public_params": "cd6ab648690d7c27e051b64b1374c8d2dd538287aa33a991a28e5d276b823e27",
-        "response": "2f6bced82732b2df58eec06755de385d0647f116e63dd080358f5c894f3c8156",
-        "signature": "cb69f73413e475b09fbeab91f74d02f26ec751f0d8c20b75243f60dae799cc3f",
-        "state": "252fef062d1fee98b4390c9b825e125d43ec4bd39e7f51fa5688d8afdca8c1bb",
-        "submission": "a36c91059fa74b1535364a2af756720999bf27bae33d52864f4f1375a71f0cde",
-        "verifier_key": "9c552c8fcfbb012c8fbef02f148454c9d1a3eb9ddf9d6189ab489fe227749830",
-        "verifier_state": "6a0d4599a589d5430772cd55cabc530c158b432334ed3147a4baf050e5f0b654"
+        "presentation": "a48aa8d1195a0ee1db01813d10206ccf87e06b39936a4eba8f49737d6e233e12",
+        "private_key": "a07e987161059443c1d98ce722ea2e4365eb879d68e6e7accf4df4788d5d29b3",
+        "public_key": "e7d9cfc1fca7cc4166c3b149df501d4413a84cf459a6c0a3e67aa18fcb46465c",
+        "public_params": "fbb8499b8d5d5ae574b2e86c413cae91833477619aa717e675c665517256efd8",
+        "response": "20ab3e6309f0cf6dd2a49abf933aaa6c2f24304f3238624f9607e748b7f62aa1",
+        "signature": "ca4f2baa9d8db10e45386fe1b424d99efb3ee9d8ca941ce4649c89958e7b3f94",
+        "state": "4c5226a8035bb7993a6bd785ff88169b06842de853a99706eba8f6057edb6d2f",
+        "submission": "718c7b2df1918ea48dd1560949b69c86444dd05b13260a762357f5e09b072ef3",
+        "verifier_key": "a9f06dd3ba9a5e21be998c769f21975e189b75b7fb65460af40a2c253b59212a",
+        "verifier_state": "bdaed6d2fb36d1130cb7cdc34d7982cdf67089136bac48fd73c97988b1755e85"
       }
     },
     {
       "run": 3,
-      "setup_ms": 1255.182458,
-      "key_generation_ms": 1222.087875,
-      "message_signing_ms": 273.533875,
-      "issuance_proving_ms": 244.318167,
-      "issuance_verification_ms": 127.202708,
-      "showing_proving_ms": 888.789583,
-      "showing_verification_ms": 91.783042,
-      "allocated_bytes": 4040189400,
-      "allocations": 121647424,
-      "peak_rss_bytes": 319242240,
+      "verified": true,
+      "setup_ms": 1225.041584,
+      "key_generation_ms": 1193.373708,
+      "message_signing_ms": 269.907792,
+      "issuance_construction_ms": 238.925833,
+      "issuance_verification_ms": 23.381875,
+      "showing_preparation_ms": 151.745708,
+      "showing_construction_ms": 745.272791,
+      "showing_self_verification_ms": 30.312542,
+      "showing_canonical_encode_ms": 6.152125,
+      "showing_canonical_decode_ms": 6.310542,
+      "showing_canonical_self_verification_ms": 29.5195,
+      "showing_external_verification_ms": 88.697167,
+      "allocated_bytes": 4068589472,
+      "allocations": 121959563,
+      "peak_rss_bytes": 319193088,
       "canonical_sizes": {
-        "issuance_proof_bytes": 16758,
-        "showing_proof_bytes": 33722,
-        "presentation_bytes": 33755
+        "issuance_proof_bytes": 16549,
+        "showing_proof_bytes": 33700,
+        "presentation_bytes": 33733
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "d74618f16ad4436651c26cdd7353bc9cbad2f5fb81dcbc1cb318821bdef836a4",
-        "commit_request": "fc4adf6179f2bc33f50e64536a6914a3e96c495d4f71355190be3ce49cfbd6e0",
-        "holder_nonce_usage": "fbd1151ac312b94a6b87ca6df381e688ebc06cf03c1a21c3c7e580460731c9b2",
-        "holder_secret": "a43d79f9913ac41f78372d118b183cb28facb9562b6aab70b663ba8ca6bf30b3",
+        "b_matrix": "48cbf31ff7757594cec67c68b4cdc3e7d97fa6196cbd2bee45b9603424b0c6c4",
+        "commit_request": "53b9e95abd19bba4498d46fc2eae5b712d1ee8127d68d3bcd265143475576966",
+        "holder_nonce_usage": "fe27c52be44a3b1f85d3aac2acaf562664bf1c556fc2c0c56277664f4b84fba6",
+        "holder_secret": "df34a66c8302da26ebdd6f08ade1c266c197cba864d55e6cde5c0edc317f87d4",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "46a19dc1d9c73d9759f1eadd6f91843fc008ba8b7eed0e9924a5caa0c6247207",
-        "private_key": "899a1e648d8f1f3f7ac88e9c6a20f892cefd54da9c67cc0ab196b4baea4531d3",
-        "public_key": "15befab61a1d029c6f330841e7886875f0b7cc08a5eb35337b09a6f55efceb78",
-        "public_params": "cd1940b25808aa2940e8b633b6a899883596a60a3d1f3283c83f9f0d5d1fefe6",
-        "response": "4a42877987531950a6fbe6838e6a407f3b6c29930206ae849af63526c8f03235",
-        "signature": "28bda1cad362022a47c0a265dc9a6f8b066272c298e38c112f648491fa08949f",
-        "state": "023dbf0c2e72998f15944592b7f47bd9f8dcbcba20bf3e06074657557f8e530a",
-        "submission": "c9877869199e369665093339faa66506082053eafb388225bc802600d7ed2431",
-        "verifier_key": "54a6f14eacb8728f35436e2d70830f0d78242a7796bcf81cb7c05a7d5c6636c1",
-        "verifier_state": "c3da39a74eb1ea39e7885d7d088e093aa15b11010d83509333d5fd74ae81148a"
+        "presentation": "0c3ff51c64c6c0d28406f157c227027016c0333f5646b66eef8fe67d63b1628c",
+        "private_key": "d20fef483a2cf391923c2b860af6e77e1ef174ce9211ba264ca9fa2789edff0c",
+        "public_key": "e105cbba21e98d90ff6f783b548b6d37c1d54f13b5987ce02427d8ed34f7097f",
+        "public_params": "32e54bdfb2b6532e81f4a84a5832e28219bfd8ad780892b1bf55ab5c12a2c491",
+        "response": "e4c2c1738f9bdfcd19a749a626a5004cc39dfd4afce84ad0465bb4154d0527ac",
+        "signature": "27d6dc92b6deb135bd22a5fc5065b8a527b082451a98fd3b7fa44cdbb873d6f4",
+        "state": "17e52e869497f2bb09a058ac7dece42e4b2d2bffeddbf0de70bd0a5715719d2f",
+        "submission": "cc1765461889d5faff4c347f97315de9fcddea9f47f3589e31e155a4939c47a0",
+        "verifier_key": "ba5f8c2de9bb40f30a9261fae3bd6b025d9bc2d058ede071d95f0b2ac2a436f8",
+        "verifier_state": "a03b33f879e4809dcd977bbda9eb1acacf52f4ba8416f4922adf7746edc569a7"
       }
     },
     {
       "run": 4,
-      "setup_ms": 1016.3230420000001,
-      "key_generation_ms": 980.518375,
-      "message_signing_ms": 271.606917,
-      "issuance_proving_ms": 243.882958,
-      "issuance_verification_ms": 130.225917,
-      "showing_proving_ms": 892.874125,
-      "showing_verification_ms": 90.866167,
-      "allocated_bytes": 3703780056,
-      "allocations": 105061745,
-      "peak_rss_bytes": 286392320,
+      "verified": true,
+      "setup_ms": 1005.145542,
+      "key_generation_ms": 972.417417,
+      "message_signing_ms": 268.87775,
+      "issuance_construction_ms": 238.701583,
+      "issuance_verification_ms": 23.185375,
+      "showing_preparation_ms": 141.741,
+      "showing_construction_ms": 748.907125,
+      "showing_self_verification_ms": 31.022667,
+      "showing_canonical_encode_ms": 5.886416,
+      "showing_canonical_decode_ms": 6.255167,
+      "showing_canonical_self_verification_ms": 28.37275,
+      "showing_external_verification_ms": 89.500292,
+      "allocated_bytes": 3716906768,
+      "allocations": 105181449,
+      "peak_rss_bytes": 285802496,
       "canonical_sizes": {
-        "issuance_proof_bytes": 16758,
-        "showing_proof_bytes": 33763,
-        "presentation_bytes": 33796
+        "issuance_proof_bytes": 16801,
+        "showing_proof_bytes": 33783,
+        "presentation_bytes": 33816
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "ae384929f288ec8f4cc7e11a272d5acce02ecea4d7a7ed2f17a6ce251808e011",
-        "commit_request": "b704b4b23df924c2e1f77ecc911c0450e47a3c7bc1f32e1fcf998ef0b3e0b929",
-        "holder_nonce_usage": "cb0b3055a951884c5270ea10318a0a9119c35e32951013f503d7764e43cc1823",
-        "holder_secret": "5160e80bfa556434c7191447d5a2f7db5b0845d0dc01406693b6fe3cfea2cfe1",
+        "b_matrix": "c6dd4287a59ae581cf4395b67cb30135f5e708d7bc67fc7a5dfa0ad1a254f8e4",
+        "commit_request": "597534d63947413d8e79ae13bef20ad0f92067590db7a21b6b22bd111da4b5d4",
+        "holder_nonce_usage": "f2d90174e741876e7b95b7cecb68d97ed391a1e69c9f297c3ae8f887a5cfdfda",
+        "holder_secret": "08a969dd6c75309f27ad52e93ff1174a25d40a975e4c630ed5889e81a03793a6",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "e46d0aadf76a14c63519351c431a138756adf6abf156f172ef3528db60667deb",
-        "private_key": "efe22a025e5c437e1c6c9ad3dc4a8a9de3d04a54bbf4a8194f3f49008ed3a1c5",
-        "public_key": "71a2f1fe395390e1267492adb9fd553a935f24d0500601f033823adc05682df9",
-        "public_params": "e72a4535fda705eca892caca881a333db1f935c06b4affc9c7caa57c6edeb561",
-        "response": "c5ed3c67cf5dfa4b10a51d21cd72b7cddcdac072acff6ee2713ed75355b33940",
-        "signature": "3f5c9d8964ffd93207f258ef11242f31ffe822ea1ec7263f6e394cb790322ec6",
-        "state": "b4ae9dc5c40d50918c253f4ceb9ca36ecbc0306f2ca2a3b38883ea03d30f6a5b",
-        "submission": "b92814b6148666389a7bb6bf44efa56e486b296398fa42c6c39029bbc66959a6",
-        "verifier_key": "81673c3450cc8a2b891a082fd4ddae5606b34cad82ea29aeb77c66c4defbc9fc",
-        "verifier_state": "a78267ec62475c0975e13f4445686ffc523871cf008ce3a2cdfa74099c265a9e"
+        "presentation": "8358b5fde3b44ebfb3601615720d6671940c90b06394f2d2ca72d3cf9d43bd7c",
+        "private_key": "7593aa8a1990e6703a5eea7498a4772f0eb99e2d27376a0b8e3ad780da6d6008",
+        "public_key": "19cd22a827f423987cebc18454679a79aea7b1d2870fb0f941d56bf3a27f2cc6",
+        "public_params": "6dad6986bb397251fe763d80a42a53edc5c3dbf87e0ff2d101bcbd6aceb6bd2f",
+        "response": "c7cceff87d79b0efc75fc964024fde8d81eb7db603b85aebab79795fce6c19e1",
+        "signature": "dc493a3af3806346e27ef74779cb003eda922bbce1d33c3aa3848614c2ec5ac6",
+        "state": "2ac18b8474e99943e3a68ca1b7b26dda26828a74fce14261ee7fefba65542e4d",
+        "submission": "0e8e71b49a243ba74696181d481bc479d5d38bfe30a57a0162a86fb183f58f75",
+        "verifier_key": "c82d622a4e7ce184e2f5d713a4300da5d74f72a8f3c41ca2f8030b2361f3a0f0",
+        "verifier_state": "fd819dea9175688dcbc381ef568f1255ddc5fdd54f42da7e978aad3838c9cd25"
       }
     },
     {
       "run": 5,
-      "setup_ms": 1025.020916,
-      "key_generation_ms": 991.199583,
-      "message_signing_ms": 277.273875,
-      "issuance_proving_ms": 241.2775,
-      "issuance_verification_ms": 129.118917,
-      "showing_proving_ms": 894.215375,
-      "showing_verification_ms": 90.586667,
-      "allocated_bytes": 3698692328,
-      "allocations": 104956840,
-      "peak_rss_bytes": 286162944,
+      "verified": true,
+      "setup_ms": 1238.600583,
+      "key_generation_ms": 1206.111584,
+      "message_signing_ms": 275.082041,
+      "issuance_construction_ms": 240.473,
+      "issuance_verification_ms": 21.69675,
+      "showing_preparation_ms": 143.333667,
+      "showing_construction_ms": 746.309334,
+      "showing_self_verification_ms": 31.170291,
+      "showing_canonical_encode_ms": 6.464,
+      "showing_canonical_decode_ms": 6.484958,
+      "showing_canonical_self_verification_ms": 30.598209,
+      "showing_external_verification_ms": 91.227541,
+      "allocated_bytes": 4043487920,
+      "allocations": 121616515,
+      "peak_rss_bytes": 320438272,
       "canonical_sizes": {
         "issuance_proof_bytes": 16653,
-        "showing_proof_bytes": 33574,
-        "presentation_bytes": 33607
+        "showing_proof_bytes": 33868,
+        "presentation_bytes": 33901
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "007b84972a78d6d6cc8b5c34fea93c27363695974545750f8a17a8787045946e",
-        "commit_request": "b47276e59ba08c47966c58092b40bd2373dffc51495f0cb66c7222bf2a767ec7",
-        "holder_nonce_usage": "433bf473b8c92ed77f6087bdc66fd63ae2522b7aa6dfc1e7de89373b7fad3909",
-        "holder_secret": "63fdfc5814fa89409c094c450c109af2e13da24d8ac4747720433b6d7856ae98",
+        "b_matrix": "8f117e118d44cbbd53da97f07d300fad59c12a035b4869c26c10cb36a90d080d",
+        "commit_request": "2e9a9f1776ea50863070a983cdcc2b678ba5135b0bd8e86697c3ab3cdc53d2de",
+        "holder_nonce_usage": "f454f4b2c788b8fef6f34427d7557494989672f04a83747233c83ba53ebbcb0d",
+        "holder_secret": "d3d7549715f9735a84c10c19a46270f539c0d13c4094dc384309c29ed32157d6",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "a5c2f7ce8fbf0c4a29f524c65ea91963e119717218c62c07c8f348926700dfe4",
-        "private_key": "1dc7934d7969c95375fe134a5d13cdd9e57114153f93ee09bd744c2d461293f1",
-        "public_key": "70be79ecf6dcb450ae4ad985bb8dc90f0db015c59723aeff7dce71bcc598f1c5",
-        "public_params": "43f7e8e2e8b4e47f09481bd7c3919e3feae21d6306f6fa5b413adf76e0fafd6c",
-        "response": "6d160f24c0b1cc0b24246609b637594d9d4b5a326a6ae443cae055629155c0ed",
-        "signature": "f70d676e472942d6281e38eee2ddeeeb17670d9c642fe0d37297a2f663fd783a",
-        "state": "52404fb120cf968ff90d8c7bdd4558a7bdaed9a94e91b617acba3f1f3f9eecb1",
-        "submission": "5e98e617f1a6acdfe0a780f7be62d66ced7b34d71467fcec0ffc2560dc5c0ec6",
-        "verifier_key": "dee4c51c6bf9e7109f22724a9428864baebf1a18d810de905f0accc1dff42661",
-        "verifier_state": "0c98077bbd40fe295ae7112a934659deb18d19a24bec162e45b6103ac77b9d31"
+        "presentation": "7b24563664e00c5eb9818dae5c917ebde32e26f0a1952800c84774f883816087",
+        "private_key": "b53a410e481b380929639119c13cb768824466f1e48c289336cf5300fd358dde",
+        "public_key": "7aeafd37ce0f3bf4a3b5808f2aca8bab1220dd5a192a09149a4882632174aa63",
+        "public_params": "3a190d494c2db5d3f09fdc9f1671e5622c19e62bb5f29be28cc0c5714441a152",
+        "response": "d3fdd58393950764aa7c8b2ac1faa1a0325161c8e5df94578d9436547db01080",
+        "signature": "b1ad84b4494ae40f3ca9545f92b170861ad29b68179f768b77c1151ee380c463",
+        "state": "f2900a97c60c40ef2dfacfa27ee952312141fd9f86e08deb7e67fbf6255652ca",
+        "submission": "62c939d45d6e2f36c54acecd5053ff57d6170c63ae5425aeed6879f67a976fae",
+        "verifier_key": "a85c104326fc1f7dacf946c9dd1c884676e3bdc42a458bd2dc43c604e8c5aef1",
+        "verifier_state": "ccf74a7ad72c0d6f3034a7fd20e1bafbaa26dcbaacc467975e63c8588cf4a914"
       }
     },
     {
       "run": 6,
-      "setup_ms": 1013.314625,
-      "key_generation_ms": 981.543542,
-      "message_signing_ms": 274.912625,
-      "issuance_proving_ms": 239.10625,
-      "issuance_verification_ms": 128.841375,
-      "showing_proving_ms": 895.403625,
-      "showing_verification_ms": 90.782542,
-      "allocated_bytes": 3698507280,
-      "allocations": 104985053,
-      "peak_rss_bytes": 318373888,
+      "verified": true,
+      "setup_ms": 1022.480999,
+      "key_generation_ms": 988.12975,
+      "message_signing_ms": 271.975667,
+      "issuance_construction_ms": 240.469417,
+      "issuance_verification_ms": 22.194,
+      "showing_preparation_ms": 140.951417,
+      "showing_construction_ms": 755.25525,
+      "showing_self_verification_ms": 30.9625,
+      "showing_canonical_encode_ms": 6.399333,
+      "showing_canonical_decode_ms": 6.481541,
+      "showing_canonical_self_verification_ms": 30.020583,
+      "showing_external_verification_ms": 88.756958,
+      "allocated_bytes": 3733968552,
+      "allocations": 105394199,
+      "peak_rss_bytes": 319275008,
       "canonical_sizes": {
-        "issuance_proof_bytes": 16611,
-        "showing_proof_bytes": 33699,
-        "presentation_bytes": 33732
+        "issuance_proof_bytes": 16758,
+        "showing_proof_bytes": 33762,
+        "presentation_bytes": 33795
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "a90cc7359836809d9d24097dcf8ec1866c4410df793dcdb6b06735389c61f58d",
-        "commit_request": "647fb26aae007fc309a023e40bbdada7be287f38ac95f6dd3ab7f083580851e0",
-        "holder_nonce_usage": "42bf16372f0ebd99c8f9f8088495555c4d053f81b1544c0472e863c86c102bc5",
-        "holder_secret": "9984b9045a7f4d7dae531ed1f8c59775e8b5782fd304497ff72fb46bd7d6c8d6",
+        "b_matrix": "9267be3272faebacd31d47c8231a7e7d05ef6883178dc1f4ff67ccae5b07bd65",
+        "commit_request": "da3a830130b98bfaeaa7755ace682d5299d3247c565e3c89f5956b1ee05d9c30",
+        "holder_nonce_usage": "875a745932b8b21f17031cdde94299293d9d1adf8d3ec9612424f3c730b422fa",
+        "holder_secret": "6ba6d0ebe176f233db2f9c2c412997e57872ac1df70f87655b9bd25a770f3409",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "e55c963205b88685828b0ce21ef880762240615a6f61f6cbede87c1d7989fd82",
-        "private_key": "1cea68ec61653fc88342e04483771c5903b953b972e35faa9a719d8f8f84f8ac",
-        "public_key": "6f3507227633854f64b72fbc59084667f3957a75aa16fe0255c646831fcd45c3",
-        "public_params": "e5a97fc9736693e9ebfb040b62cb4d8c963902745b95797aa8256ed6bf4d3de3",
-        "response": "16da0758a7d60358aae3ea1cdaa2d2db153e67cd71e7fe6e568221bb154ebe45",
-        "signature": "26546278cea7770656780bbc60627fadf01cd8d777396b146bebb8b697d84dd4",
-        "state": "389e8b4a0857fcc6c3b5f006324a2914e53fdb62c0a8bb18cc7545b4bca85ee1",
-        "submission": "a03c82221c1b9ccab7cac9e35a09e06b9ba20d265cc77c03501665ea959ef138",
-        "verifier_key": "f6a7b000f6e09504bff883bb56c597ab401916dd265411238460075dd06cc7c1",
-        "verifier_state": "2be94279c540a621a9e5f7538a30478ea369285ecc847a1c40f0863403833a89"
+        "presentation": "dff47b911bed372ab5b6b782cc29cdff5e455dea6db1091bb14462f5cc8df1c4",
+        "private_key": "f4856a16e95a89af89a1cd2936dffab0c79b586136fa894bd7bb95125183c80b",
+        "public_key": "1082dea51302999b6d6d0ccf78d284807fb7392115019f287f99404ecb924909",
+        "public_params": "5c8b90bedc365f8eea115fd6d094ba6b995e1483670d666ef304788eb428f8d3",
+        "response": "11fedcb8921828088a3db683d702d361a6c4aadb0a2283b600593b0e5d70e7f4",
+        "signature": "effd8ea6b69e8089fbe8a80c210efc74761d9bb9d001b92e49ef96e74c45b1b2",
+        "state": "3e8515463f43583c26276f602103f579867bcd79ff0d0b0a7c63e0458e2e2cea",
+        "submission": "f7ecaf00e6318822a6593ef64b39cc336159df5461479ab08fdd7e5bf556111e",
+        "verifier_key": "2be2d1051615d74920da29980163300680ee165bd44bc51e2d5a0f68fa306f8d",
+        "verifier_state": "f945df13fa5bd38311b4bbbd5c29ecf4223cfa507e2bc9d48ec093ba334ae48e"
       }
     },
     {
       "run": 7,
-      "setup_ms": 1739.296209,
-      "key_generation_ms": 1705.867666,
-      "message_signing_ms": 277.103666,
-      "issuance_proving_ms": 240.609875,
-      "issuance_verification_ms": 129.022875,
-      "showing_proving_ms": 897.178708,
-      "showing_verification_ms": 90.816291,
-      "allocated_bytes": 4752609504,
-      "allocations": 155316724,
-      "peak_rss_bytes": 318570496,
+      "verified": true,
+      "setup_ms": 1467.408666,
+      "key_generation_ms": 1435.229166,
+      "message_signing_ms": 269.664917,
+      "issuance_construction_ms": 245.08125,
+      "issuance_verification_ms": 23.492375,
+      "showing_preparation_ms": 141.108583,
+      "showing_construction_ms": 763.166833,
+      "showing_self_verification_ms": 31.001375,
+      "showing_canonical_encode_ms": 5.975875,
+      "showing_canonical_decode_ms": 6.201083,
+      "showing_canonical_self_verification_ms": 28.203334,
+      "showing_external_verification_ms": 91.412291,
+      "allocated_bytes": 4385566272,
+      "allocations": 138287908,
+      "peak_rss_bytes": 285802496,
       "canonical_sizes": {
-        "issuance_proof_bytes": 16716,
-        "showing_proof_bytes": 33763,
-        "presentation_bytes": 33796
+        "issuance_proof_bytes": 16695,
+        "showing_proof_bytes": 33827,
+        "presentation_bytes": 33860
+      },
+      "backend_counters": {
+        "issuance": {
+          "native_batches": 188270,
+          "scalar_tail_leaves": 0,
+          "fallback_commits": 0
+        },
+        "showing": {
+          "native_batches": 236180,
+          "scalar_tail_leaves": 1,
+          "fallback_commits": 0
+        }
       },
       "artifact_hashes": {
-        "b_matrix": "7b883f097652e95c82c9dd8bc910be7fdeabeefcc3bf044005abb4f317599948",
-        "commit_request": "7147e397ee45a9d75ec0b33033d643dc7b7309476d62d1f883b2e75d22ec4f80",
-        "holder_nonce_usage": "9b2c7bc5602627cc30e06d852a296d29b0c257fb145dcaa6f630af8f8e9d6038",
-        "holder_secret": "56a176194da3fd97cc619ca0f7bbc706c556fe8b0c0609b9d8785e5dca923f80",
+        "b_matrix": "ae57e55bc6e8c81085964c5a94a19ed161e886bd906e25f465f7ba9766ba9e13",
+        "commit_request": "868e02d8a079ce1aa1d4fb72aae2c1e371ab69bbe6960cfc837890b8c32a9c4c",
+        "holder_nonce_usage": "c5a376127b18e430d4b8d37a8ad60c0818999958f7ec497cc76849072241c389",
+        "holder_secret": "f2844674b1cf6a154299a1e451963de2f46c06cf98ae98e98353b30604cd3cf3",
         "params": "4605670d9ea82bb7ee5ed9692edabdfe67af64e15066a65c17fe48751a796e5f",
-        "presentation": "baf37a86c2ccc73cfa5f7142285221639f01649b17b548e05d56f99d5d599172",
-        "private_key": "029c47e275118d85cadad8b36363b462814e3bb9c02a7ea0d911298737ab9426",
-        "public_key": "ad2fbe6727c004437dacbc9f92b16cb39a1dfa87177836843b19a43d1397d6c1",
-        "public_params": "b597c40908bb26a6132704087d6aa589d3ac05dcdbdbc359bb23184aca694d3c",
-        "response": "4a26f9071b7f0041b0440ec2b825e22c5e716c5d85311f2aeb333a9df38933db",
-        "signature": "3d4f2d8e485ac19d3031795fd2e0c176f1843a01914632284ff577bc970b26dc",
-        "state": "baeeb074537428a8649fe1b2a8c909897a66d8006928fef0cb96a41559910a1f",
-        "submission": "5808a4417b537f9684dc57e9985382572aecbcdedf04b4d44f3601f28972cec0",
-        "verifier_key": "2ad2b7fbccd316b183b1d10ce3bee7a6d186ebed42dc7b23ee3403d0d4a8ea65",
-        "verifier_state": "41442e3203fb0279894bb7fb9c9ae6f8b06a0a75ade2a0cb8a30a4d0823d7d26"
+        "presentation": "9fcf3dcd286c90e88cfd9890ff304ea1cb9b079424541a18ad5b0a6bb236287c",
+        "private_key": "619e77fa633c5cbb53e72c87a7cf45e8a6edd10f9c7fb7bf1be91c8d2b02f249",
+        "public_key": "4025a34eb820fe1daf4906799d8f0850df04484e8788f777539d3406f7daedd3",
+        "public_params": "b649722fe0b5345d1d4a1b03fb49567a77185b6daedacf1149497455982bdcfd",
+        "response": "198d5ca6af0ba33d1dcffe5d34ca25593519dca4551002db27c03539cf9c829a",
+        "signature": "32ce2f2f5f15ab5ec442e93ec7fb07d287cb9e5568b53ad711ae41dbf7f2f78d",
+        "state": "d1bedaf92de250d0aaf69757f4f281a132776e45de00c0ba0ccde69562bae639",
+        "submission": "81fdde007ba3ffbec19ba9dd1d67b4591114147aff544a7857c50706c08054c4",
+        "verifier_key": "71046536411a602fd9b639e0f3065ddacbad4bf4b7c9e17f9eb66b723786681c",
+        "verifier_state": "fc888e5870d3acbacda2bccd61991f65f95aba39fd41fa46387b3a502df4a98a"
       }
     }
   ],
   "summary": {
     "setup_ms": {
-      "median": 1025.020916,
-      "mad": 11.706290999999965
+      "median": 1022.480999,
+      "mad": 42.01708299999996
     },
     "key_generation_ms": {
-      "median": 991.199583,
-      "mad": 10.68120799999997
+      "median": 988.12975,
+      "mad": 38.06866699999989
     },
     "message_signing_ms": {
-      "median": 273.533875,
-      "mad": 2.273208000000011
+      "median": 271.71025,
+      "mad": 2.045332999999971
     },
-    "issuance_proving_ms": {
-      "median": 241.2775,
-      "mad": 2.6054579999999987
+    "issuance_construction_ms": {
+      "median": 240.469417,
+      "mad": 1.382000000000005
     },
     "issuance_verification_ms": {
-      "median": 128.841375,
-      "mad": 1.3647090000000048
+      "median": 22.194,
+      "mad": 0.8547909999999987
     },
-    "showing_proving_ms": {
-      "median": 892.874125,
-      "mad": 4.084542000000056
+    "showing_preparation_ms": {
+      "median": 141.741,
+      "mad": 1.5926669999999774
     },
-    "showing_verification_ms": {
-      "median": 90.782542,
-      "mad": 0.1958750000000009
+    "showing_construction_ms": {
+      "median": 746.50775,
+      "mad": 1.4707089999999425
+    },
+    "showing_self_verification_ms": {
+      "median": 30.9625,
+      "mad": 0.20779100000000028
+    },
+    "showing_canonical_encode_ms": {
+      "median": 6.207792,
+      "mad": 0.19154099999999996
+    },
+    "showing_canonical_decode_ms": {
+      "median": 6.308459,
+      "mad": 0.10625100000000032
+    },
+    "showing_canonical_self_verification_ms": {
+      "median": 29.432084,
+      "mad": 0.5884989999999988
+    },
+    "showing_external_verification_ms": {
+      "median": 89.500292,
+      "mad": 0.8031250000000085
     },
     "allocated_bytes": {
-      "median": 3703780056,
-      "mad": 5272776
+      "median": 3733968552,
+      "mad": 25262896
     },
     "allocations": {
-      "median": 105061745,
-      "mad": 104905
+      "median": 105394199,
+      "mad": 314207
     },
     "peak_rss_bytes": {
-      "median": 318570496,
-      "mad": 540672
+      "median": 319193088,
+      "mad": 1245184
     },
     "issuance_proof_bytes": {
-      "median": 16737,
-      "mad": 21
+      "median": 16758,
+      "mad": 43
     },
     "showing_proof_bytes": {
-      "median": 33699,
-      "mad": 42
+      "median": 33783,
+      "mad": 63
     },
     "presentation_bytes": {
-      "median": 33732,
-      "mad": 42
+      "median": 33816,
+      "mad": 63
     }
   }
 }
